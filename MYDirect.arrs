@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-11-28
+# UPDATED: 2026-11-29
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -69668,6 +69668,7 @@ routing = 1
 2, jq33.com
 2, jqahg.com
 2, jqbar.com
+2, jqcha.com
 2, jqgc.com
 2, jqhtml.com
 2, jqian8.cn
@@ -86845,7 +86846,6 @@ routing = 1
 2, newsing.com
 2, newskj.com
 2, newskj.org
-2, newskyunion.com
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23

@@ -1,12 +1,12 @@
 # NAME: MY🐲Direct
 # AUTHOR: hxl121023
 # REPO: https://github.com/hxl121023/ChinaRules
-# UPDATED: 2026-11-28
-# DOMAIN-SUFFIX: 144121
+# UPDATED: 2026-11-29
+# DOMAIN-SUFFIX: 144123
 # IP-CIDR: 8444
 # IP-CIDR6: 4718
 # DOMAIN-KEYWORD: 1
-# TOTAL: 157284
+# TOTAL: 157286
 payload:
   - DOMAIN-KEYWORD,381209
   - DOMAIN-SUFFIX,0.zone
@@ -69667,6 +69667,7 @@ payload:
   - DOMAIN-SUFFIX,jq33.com
   - DOMAIN-SUFFIX,jqahg.com
   - DOMAIN-SUFFIX,jqbar.com
+  - DOMAIN-SUFFIX,jqcha.com
   - DOMAIN-SUFFIX,jqgc.com
   - DOMAIN-SUFFIX,jqhtml.com
   - DOMAIN-SUFFIX,jqian8.cn
@@ -101406,6 +101407,7 @@ payload:
   - DOMAIN-SUFFIX,scyyxh.com
   - DOMAIN-SUFFIX,sczg.com
   - DOMAIN-SUFFIX,sczgzb.com
+  - DOMAIN-SUFFIX,sczhgx.com
   - DOMAIN-SUFFIX,sczht.com
   - DOMAIN-SUFFIX,sczlsgs.com
   - DOMAIN-SUFFIX,sczpzpw.com
