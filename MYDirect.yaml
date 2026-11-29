@@ -2,11 +2,11 @@
 # AUTHOR: hxl121023
 # REPO: https://github.com/hxl121023/ChinaRules
 # UPDATED: 2026-11-29
-# DOMAIN-SUFFIX: 144123
+# DOMAIN-SUFFIX: 144125
 # IP-CIDR: 8444
-# IP-CIDR6: 4718
+# IP-CIDR6: 4723
 # DOMAIN-KEYWORD: 1
-# TOTAL: 157286
+# TOTAL: 157293
 payload:
   - DOMAIN-KEYWORD,381209
   - DOMAIN-SUFFIX,0.zone
@@ -36897,6 +36897,7 @@ payload:
   - DOMAIN-SUFFIX,dobosc.com
   - DOMAIN-SUFFIX,dobunkan.com
   - DOMAIN-SUFFIX,doc-baidu.org
+  - DOMAIN-SUFFIX,doc110.com
   - DOMAIN-SUFFIX,doc163.com
   - DOMAIN-SUFFIX,doc361.net
   - DOMAIN-SUFFIX,doc366.com
@@ -61679,6 +61680,7 @@ payload:
   - DOMAIN-SUFFIX,hzhstb.com
   - DOMAIN-SUFFIX,hzhtlh.com
   - DOMAIN-SUFFIX,hzhua.cn
+  - DOMAIN-SUFFIX,hzhuanen.top
   - DOMAIN-SUFFIX,hzhuning.com
   - DOMAIN-SUFFIX,hzhuti.com
   - DOMAIN-SUFFIX,hzhwgd.com
@@ -155451,7 +155453,7 @@ payload:
   - IP-CIDR6,2a06:de02:48a::/48,no-resolve
   - IP-CIDR6,2a06:de02:4d2::/48,no-resolve
   - IP-CIDR6,2a06:de02:565::/48,no-resolve
-  - IP-CIDR6,2a06:de02:584::/48,no-resolve
+  - IP-CIDR6,2a06:de02:584::/47,no-resolve
   - IP-CIDR6,2a06:de02:586::/48,no-resolve
   - IP-CIDR6,2a06:de02:58c::/48,no-resolve
   - IP-CIDR6,2a06:de02:591::/48,no-resolve
@@ -155468,6 +155470,7 @@ payload:
   - IP-CIDR6,2a06:de02:600::/48,no-resolve
   - IP-CIDR6,2a06:de02:604::/48,no-resolve
   - IP-CIDR6,2a06:de02:606::/48,no-resolve
+  - IP-CIDR6,2a06:de02:60a::/48,no-resolve
   - IP-CIDR6,2a06:de02:610::/48,no-resolve
   - IP-CIDR6,2a06:de02:612::/47,no-resolve
   - IP-CIDR6,2a06:de02:615::/48,no-resolve
@@ -155488,6 +155491,7 @@ payload:
   - IP-CIDR6,2a06:de02:645::/48,no-resolve
   - IP-CIDR6,2a06:de02:647::/48,no-resolve
   - IP-CIDR6,2a06:de02:648::/47,no-resolve
+  - IP-CIDR6,2a06:de02:64d::/48,no-resolve
   - IP-CIDR6,2a06:de02:650::/48,no-resolve
   - IP-CIDR6,2a06:de02:653::/48,no-resolve
   - IP-CIDR6,2a06:de02:655::/48,no-resolve
@@ -155513,11 +155517,14 @@ payload:
   - IP-CIDR6,2a06:de02:725::/48,no-resolve
   - IP-CIDR6,2a06:de02:727::/48,no-resolve
   - IP-CIDR6,2a06:de02:732::/48,no-resolve
+  - IP-CIDR6,2a06:de02:73c::/48,no-resolve
+  - IP-CIDR6,2a06:de02:73e::/48,no-resolve
   - IP-CIDR6,2a06:de02:783::/48,no-resolve
   - IP-CIDR6,2a06:de02:785::/48,no-resolve
   - IP-CIDR6,2a06:de02:788::/48,no-resolve
   - IP-CIDR6,2a06:de02:78a::/48,no-resolve
   - IP-CIDR6,2a06:de02:78d::/48,no-resolve
+  - IP-CIDR6,2a06:de02:78e::/48,no-resolve
   - IP-CIDR6,2a06:de02:794::/47,no-resolve
   - IP-CIDR6,2a06:de02:799::/48,no-resolve
   - IP-CIDR6,2a06:de02:79b::/48,no-resolve
