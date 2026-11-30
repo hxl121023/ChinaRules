@@ -478,6 +478,7 @@ routing = 1
 2, 0379wan.com
 2, 037lcq08115.xin
 2, 038d0addd10241.beer
+2, 03917003.com
 2, 0391fc.com
 2, 03b2ef6fe1960045.com
 2, 03bcyh2069.xin
@@ -2179,6 +2180,7 @@ routing = 1
 2, 1665213d91017.beer
 2, 1666.com
 2, 1668.net
+2, 16688.store
 2, 1668hk.com
 2, 166cai.com
 2, 166cdn.com
@@ -9043,6 +9045,7 @@ routing = 1
 2, 7gugu.com
 2, 7gz0.cn
 2, 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+2, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 2, 7h1fg6b6kd.com
 2, 7hcn.com
 2, 7head.icu
@@ -25284,6 +25287,8 @@ routing = 1
 2, chaocanshu.cn
 2, chaodamould.com
 2, chaodavalves.com
+2, chaodingjizhi.com
+2, chaodingroi.com
 2, chaodu123.com
 2, chaoduogeng.com
 2, chaofan.com
@@ -45754,6 +45759,7 @@ routing = 1
 2, g63.fun
 2, g65z9.cn
 2, g6yhx.com
+2, g74.com
 2, g768r.com
 2, g7c3wqc.cc
 2, g80mx.com
@@ -61202,6 +61208,7 @@ routing = 1
 2, hxyzz.cn
 2, hxz.ink
 2, hxzf9.com
+2, hxzhyl.com
 2, hxzlsgs.com
 2, hxzpw8.com
 2, hxzq.cn
@@ -67232,6 +67239,7 @@ routing = 1
 2, jianq.com
 2, jianqiaochina.com
 2, jianqiaoedu.xyz
+2, jianqingtech.com
 2, jianqiyl.com
 2, jianshe99.com
 2, jiansheku.com
@@ -84013,6 +84021,7 @@ routing = 1
 2, mojitok-c.com
 2, mojiweather.com
 2, mojocube.com
+2, mojuedu.com
 2, mojusteel.com
 2, mojy.xyz
 2, mok8uptsmk19.com
@@ -86830,17 +86839,6 @@ routing = 1
 2, newrizon.com
 2, news-cdn.site
 2, news.cn
-2, news18a.com
-2, newsapp01.com
-2, newscartoon.cn
-2, newscctv.cn
-2, newscctv.net
-2, newscdn.cn
-2, newseasoft.com
-2, newsfm.cc
-2, newsfm.cn
-2, newsgd.com
-2, newsglobal.cn
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98169,10 +98167,11 @@ routing = 1
 1, 2a06:de02:5a1::/48
 1, 2a06:de02:5a7::/48
 1, 2a06:de02:5a9::/48
+1, 2a06:de02:5ab::/48
 1, 2a06:de02:5b1::/48
 1, 2a06:de02:5b2::/47
 1, 2a06:de02:5b8::/48
-1, 2a06:de02:5bb::/48
+1, 2a06:de02:5ba::/47
 1, 2a06:de02:5f7::/48
 1, 2a06:de02:600::/48
 1, 2a06:de02:604::/48
@@ -98207,6 +98206,7 @@ routing = 1
 1, 2a06:de02:660::/47
 1, 2a06:de02:662::/48
 1, 2a06:de02:664::/48
+1, 2a06:de02:666::/48
 1, 2a06:de02:66b::/48
 1, 2a06:de02:66c::/48
 1, 2a06:de02:66f::/48
@@ -98244,6 +98244,7 @@ routing = 1
 1, 2a06:de02:7b0::/47
 1, 2a06:de02:7b7::/48
 1, 2a06:de02:7b9::/48
+1, 2a06:de02:7ba::/48
 1, 2a06:de02:7bc::/48
 1, 2a06:de02:7be::/47
 1, 2a06:de07:f800::/38
@@ -99859,8 +99860,7 @@ routing = 1
 1, 2a13:a5c7:3309::/48
 1, 2a13:a5c7:3312::/48
 1, 2a13:aac4::/32
-1, 2a13:b487:1200::/44
-1, 2a13:b487:1220::/43
+1, 2a13:b487:1200::/42
 1, 2a13:b487:1330::/47
 1, 2a13:b487:1b86::/47
 1, 2a13:b487:1b88::/47
