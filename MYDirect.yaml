@@ -1,12 +1,12 @@
 # NAME: MY🐲Direct
 # AUTHOR: hxl121023
 # REPO: https://github.com/hxl121023/ChinaRules
-# UPDATED: 2026-12-01
-# DOMAIN-SUFFIX: 144138
-# IP-CIDR: 8444
-# IP-CIDR6: 4725
+# UPDATED: 2026-12-02
+# DOMAIN-SUFFIX: 144140
+# IP-CIDR: 8445
+# IP-CIDR6: 4732
 # DOMAIN-KEYWORD: 1
-# TOTAL: 157308
+# TOTAL: 157318
 payload:
   - DOMAIN-KEYWORD,381209
   - DOMAIN-SUFFIX,0.zone
@@ -25423,6 +25423,8 @@ payload:
   - DOMAIN-SUFFIX,chatppt.com
   - DOMAIN-SUFFIX,chatprier.com
   - DOMAIN-SUFFIX,chatqp.net
+  - DOMAIN-SUFFIX,chatterfly.cn
+  - DOMAIN-SUFFIX,chatterflycdn.com
   - DOMAIN-SUFFIX,chatu.co
   - DOMAIN-SUFFIX,chatu.tech
   - DOMAIN-SUFFIX,chatvgx.com
@@ -148312,6 +148314,7 @@ payload:
   - IP-CIDR,107.168.4.0/23,no-resolve
   - IP-CIDR,107.176.0.0/15,no-resolve
   - IP-CIDR,107.190.229.0/24,no-resolve
+  - IP-CIDR,108.165.28.0/22,no-resolve
   - IP-CIDR,109.71.4.0/24,no-resolve
   - IP-CIDR,109.71.162.112/32,no-resolve
   - IP-CIDR,109.118.6.20/32,no-resolve
@@ -155162,7 +155165,9 @@ payload:
   - IP-CIDR6,2602:2e0:ff::/48,no-resolve
   - IP-CIDR6,2602:814:f006::/48,no-resolve
   - IP-CIDR6,2602:f2dc:aa::/48,no-resolve
+  - IP-CIDR6,2602:f2dc:b1::/48,no-resolve
   - IP-CIDR6,2602:f2dc:cb::/48,no-resolve
+  - IP-CIDR6,2602:f310:4000::/36,no-resolve
   - IP-CIDR6,2602:f310:7000::/36,no-resolve
   - IP-CIDR6,2602:f32a:30::/44,no-resolve
   - IP-CIDR6,2602:f486:f0::/48,no-resolve
@@ -155473,6 +155478,7 @@ payload:
   - IP-CIDR6,2a06:de02:59a::/48,no-resolve
   - IP-CIDR6,2a06:de02:59e::/48,no-resolve
   - IP-CIDR6,2a06:de02:5a1::/48,no-resolve
+  - IP-CIDR6,2a06:de02:5a3::/48,no-resolve
   - IP-CIDR6,2a06:de02:5a7::/48,no-resolve
   - IP-CIDR6,2a06:de02:5a9::/48,no-resolve
   - IP-CIDR6,2a06:de02:5ab::/48,no-resolve
@@ -155529,6 +155535,7 @@ payload:
   - IP-CIDR6,2a06:de02:718::/47,no-resolve
   - IP-CIDR6,2a06:de02:71d::/48,no-resolve
   - IP-CIDR6,2a06:de02:71f::/48,no-resolve
+  - IP-CIDR6,2a06:de02:722::/48,no-resolve
   - IP-CIDR6,2a06:de02:725::/48,no-resolve
   - IP-CIDR6,2a06:de02:727::/48,no-resolve
   - IP-CIDR6,2a06:de02:732::/48,no-resolve
@@ -156683,9 +156690,10 @@ payload:
   - IP-CIDR6,2a0a:6040:c770::/44,no-resolve
   - IP-CIDR6,2a0a:6040:c7a0::/48,no-resolve
   - IP-CIDR6,2a0a:6040:d400::/47,no-resolve
+  - IP-CIDR6,2a0a:6040:d600::/44,no-resolve
   - IP-CIDR6,2a0a:6040:d610::/47,no-resolve
   - IP-CIDR6,2a0a:6040:d613::/48,no-resolve
-  - IP-CIDR6,2a0a:6040:d615::/48,no-resolve
+  - IP-CIDR6,2a0a:6040:d614::/47,no-resolve
   - IP-CIDR6,2a0a:6040:d616::/48,no-resolve
   - IP-CIDR6,2a0a:6040:d618::/47,no-resolve
   - IP-CIDR6,2a0a:6040:d623::/48,no-resolve
@@ -157234,6 +157242,7 @@ payload:
   - IP-CIDR6,2a14:67c3:360::/48,no-resolve
   - IP-CIDR6,2a14:67c3:362::/48,no-resolve
   - IP-CIDR6,2a14:67c3:520::/44,no-resolve
+  - IP-CIDR6,2a14:67c3:1000::/44,no-resolve
   - IP-CIDR6,2a14:67c3:1100::/47,no-resolve
   - IP-CIDR6,2a14:67c3:1689::/48,no-resolve
   - IP-CIDR6,2a14:67c3:168a::/48,no-resolve
@@ -157299,6 +157308,7 @@ payload:
   - IP-CIDR6,2a14:7586:6110::/48,no-resolve
   - IP-CIDR6,2a14:7586:6113::/48,no-resolve
   - IP-CIDR6,2a14:7586:6115::/48,no-resolve
+  - IP-CIDR6,2a14:7586:6118::/48,no-resolve
   - IP-CIDR6,2a14:7586:6500::/48,no-resolve
   - IP-CIDR6,2a14:7dc0:510::/47,no-resolve
   - IP-CIDR6,2a14:7dc0:512::/48,no-resolve
