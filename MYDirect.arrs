@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-02
+# UPDATED: 2026-12-03
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -4028,6 +4028,7 @@ routing = 1
 2, 315hyw.com
 2, 315i.com
 2, 315img.com
+2, 315jiage.cn
 2, 315mro.com
 2, 315online.com
 2, 315rx.com
@@ -10571,6 +10572,7 @@ routing = 1
 2, 95xiu.com
 2, 95ye.com
 2, 95yijing.com
+2, 95ykf.com
 2, 95z.co
 2, 960123.com
 2, 96033.cn
@@ -17754,6 +17756,7 @@ routing = 1
 2, baoxins.com
 2, baoxiu.com
 2, baoxiu.net
+2, baoxuexi.cn
 2, baoxuexi.com
 2, baoxuexiedu.com
 2, baoyang1.com
@@ -26636,6 +26639,7 @@ routing = 1
 2, chinahosesupply.com
 2, chinahotelgz.com
 2, chinahpa.org
+2, chinahpsy.com
 2, chinahqjjw.com
 2, chinahr.com
 2, chinahrd.net
@@ -85307,6 +85311,7 @@ routing = 1
 2, mydical.com
 2, mydidadi.com
 2, mydigi.net
+2, mydigit.cn
 2, mydigit.net
 2, mydigitex.com
 2, mydisk.work
@@ -86164,6 +86169,7 @@ routing = 1
 2, nbcyts.com
 2, nbdavid.com
 2, nbdcloud.com
+2, nbdeli.cn
 2, nbdeli.com
 2, nbdeli.ink
 2, nbdeli.net
@@ -86818,19 +86824,6 @@ routing = 1
 2, newlongma.com
 2, newluobo.com
 2, newmaker.com
-2, newman.mobi
-2, newmargin.com
-2, newmayiren.com
-2, newmediacloud.cn
-2, newmorehot.com
-2, newnanbao.com
-2, newnewle.com
-2, newniu.com
-2, newoasis.cc
-2, newone.cn
-2, newoo.com
-2, neworiental.org
-2, neworientalonline.com
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -97401,6 +97394,7 @@ routing = 1
 1, 2406:4340::/32
 1, 2406:4380::/32
 1, 2406:43c0::/32
+1, 2406:4440:f000::/44
 1, 2406:4480::/32
 1, 2406:4500::/32
 1, 2406:4680::/32
@@ -98168,8 +98162,10 @@ routing = 1
 1, 2a06:de02:5b2::/47
 1, 2a06:de02:5b8::/48
 1, 2a06:de02:5ba::/47
+1, 2a06:de02:5bf::/48
 1, 2a06:de02:5f7::/48
 1, 2a06:de02:600::/48
+1, 2a06:de02:602::/48
 1, 2a06:de02:604::/48
 1, 2a06:de02:606::/48
 1, 2a06:de02:60a::/48
@@ -98203,6 +98199,7 @@ routing = 1
 1, 2a06:de02:662::/48
 1, 2a06:de02:664::/48
 1, 2a06:de02:666::/48
+1, 2a06:de02:669::/48
 1, 2a06:de02:66b::/48
 1, 2a06:de02:66c::/48
 1, 2a06:de02:66f::/48
@@ -99361,6 +99358,7 @@ routing = 1
 1, 2a0a:6040:1b00::/40
 1, 2a0a:6040:2222::/48
 1, 2a0a:6040:2233::/48
+1, 2a0a:6040:2255::/48
 1, 2a0a:6040:2277::/48
 1, 2a0a:6040:5555::/48
 1, 2a0a:6040:6c40::/44
@@ -99519,7 +99517,7 @@ routing = 1
 1, 2a0e:4001:9000::/36
 1, 2a0e:4005:ff10::/48
 1, 2a0e:4005:ff20::/48
-1, 2a0e:4005:ffd0::/48
+1, 2a0e:4005:ffd0::/47
 1, 2a0e:4005:ffdd::/48
 1, 2a0e:4007:1::/48
 1, 2a0e:4007:2::/47
@@ -99759,6 +99757,7 @@ routing = 1
 1, 2a0f:85c1:ce1::/48
 1, 2a0f:85c1:cf1::/48
 1, 2a0f:9400:6110::/48
+1, 2a0f:9400:6903::/48
 1, 2a0f:9400:7700::/48
 1, 2a0f:9407:f000::/36
 1, 2a10:500:4600::/40
@@ -99814,6 +99813,7 @@ routing = 1
 1, 2a12:bec0:1a0::/44
 1, 2a12:cb41::/44
 1, 2a12:cb41:200::/48
+1, 2a12:cb41:600::/48
 1, 2a12:cb41:c00::/40
 1, 2a12:cb41:1200::/44
 1, 2a12:cb41:1300::/44
