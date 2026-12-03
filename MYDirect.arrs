@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-03
+# UPDATED: 2026-12-04
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -2084,6 +2084,7 @@ routing = 1
 2, 15scsc.com
 2, 15sn.com
 2, 15tianqi.com
+2, 15tqj.com
 2, 15tqw.com
 2, 15wkd6i45lq3.com
 2, 15xdd.com
@@ -12742,6 +12743,7 @@ routing = 1
 2, aibrandy.com
 2, aibreeno.com
 2, aibrm.com
+2, aibsd.com
 2, aibwz.asia
 2, aic707.com
 2, aicai.com
@@ -46821,6 +46823,7 @@ routing = 1
 2, gdou.com
 2, gdpace.com
 2, gdpapers.com
+2, gdpass.com
 2, gdpcdz.com
 2, gdpch.top
 2, gdpdd.com
@@ -53193,6 +53196,8 @@ routing = 1
 2, gzmpc.com
 2, gzmri.com
 2, gzmstech.com
+2, gzmtr.cc
+2, gzmtr.cn
 2, gzmtr.com
 2, gzmtrticket.com
 2, gzmylike.com
@@ -53957,6 +53962,7 @@ routing = 1
 2, haishuu.com
 2, haisouwang.com
 2, haita.io
+2, haita.tv
 2, haitaibrowser.com
 2, haitaichina.com
 2, haitakuajing.com
@@ -71159,6 +71165,7 @@ routing = 1
 2, jxic.com
 2, jxict.cn
 2, jximage.com
+2, jxinplay.com
 2, jxjatv.com
 2, jxjdgy.com
 2, jxjee.com
@@ -83825,6 +83832,7 @@ routing = 1
 2, mocache.com
 2, mocafilm.com
 2, mocartoon.com
+2, mocdn.net
 2, mochadj.com
 2, mochafengbao.com
 2, mochai.store
@@ -86811,19 +86819,6 @@ routing = 1
 2, newjg.com
 2, newkunhua.com
 2, newland-edu.com
-2, newlandaidc.com
-2, newlandcomputer.com
-2, newlandnpt.com
-2, newlandparking.com
-2, newlesson.com
-2, newlifex.com
-2, newlink.com
-2, newlinkcenter.com
-2, newlixon.com
-2, newlongbj.com
-2, newlongma.com
-2, newluobo.com
-2, newmaker.com
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -96605,6 +96600,7 @@ routing = 1
 1, 2403:ad80:102a::/48
 1, 2403:ad80:8008::/48
 1, 2403:ad80:8047::/48
+1, 2403:ad80:8048::/48
 1, 2403:af80::/32
 1, 2403:b080::/32
 1, 2403:b180::/32
@@ -98112,6 +98108,7 @@ routing = 1
 1, 2a05:dfc1:710c::/47
 1, 2a05:dfc1:710e::/48
 1, 2a05:dfc3:ff00::/40
+1, 2a05:dfc7::/32
 1, 2a05:e580:700::/40
 1, 2a06:1182::/31
 1, 2a06:1186::/31
@@ -98152,6 +98149,7 @@ routing = 1
 1, 2a06:de02:58c::/48
 1, 2a06:de02:591::/48
 1, 2a06:de02:59a::/48
+1, 2a06:de02:59c::/48
 1, 2a06:de02:59e::/48
 1, 2a06:de02:5a1::/48
 1, 2a06:de02:5a3::/48
@@ -98165,7 +98163,7 @@ routing = 1
 1, 2a06:de02:5bf::/48
 1, 2a06:de02:5f7::/48
 1, 2a06:de02:600::/48
-1, 2a06:de02:602::/48
+1, 2a06:de02:602::/47
 1, 2a06:de02:604::/48
 1, 2a06:de02:606::/48
 1, 2a06:de02:60a::/48
@@ -98204,7 +98202,7 @@ routing = 1
 1, 2a06:de02:66c::/48
 1, 2a06:de02:66f::/48
 1, 2a06:de02:673::/48
-1, 2a06:de02:676::/48
+1, 2a06:de02:676::/47
 1, 2a06:de02:679::/48
 1, 2a06:de02:67a::/48
 1, 2a06:de02:701::/48
@@ -99991,6 +99989,8 @@ routing = 1
 1, 2a14:7586:6113::/48
 1, 2a14:7586:6115::/48
 1, 2a14:7586:6118::/48
+1, 2a14:7586:6220::/47
+1, 2a14:7586:6222::/48
 1, 2a14:7586:6500::/48
 1, 2a14:7dc0:510::/47
 1, 2a14:7dc0:512::/48
