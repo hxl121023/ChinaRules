@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-05
+# UPDATED: 2026-12-06
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -33017,6 +33017,7 @@ routing = 1
 2, cycnet.com
 2, cycoo.com
 2, cycore.cn
+2, cyctapp.cn
 2, cyctapp.com
 2, cycyh.wang
 2, cycyongh.cn
@@ -53459,6 +53460,7 @@ routing = 1
 2, gzych.vip
 2, gzycsjgs.com
 2, gzyct.com
+2, gzyctyxgs.cn
 2, gzydnewmaterial.com
 2, gzydong.com
 2, gzyfjsjt.com
@@ -61784,6 +61786,7 @@ routing = 1
 2, hzmeetyou.com
 2, hzmeizhuo.com
 2, hzmest.com
+2, hzmetro.cn
 2, hzmetro.com
 2, hzmetro.net
 2, hzmgdj.com
@@ -84790,6 +84793,7 @@ routing = 1
 2, mtopuwidm.com
 2, mtoxikce.com
 2, mtqz.top
+2, mtr.bj.cn
 2, mtrmart.com
 2, mtschina.com
 2, mtshangou.com
@@ -86807,11 +86811,6 @@ routing = 1
 2, newevcar.com
 2, newft.com
 2, newglp.com
-2, newgscloud.com
-2, newharbour.net
-2, newhb.com
-2, newhbdoor.com
-2, newhopeagri.com
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98201,6 +98200,7 @@ routing = 1
 1, 2a06:de02:679::/48
 1, 2a06:de02:67a::/48
 1, 2a06:de02:701::/48
+1, 2a06:de02:705::/48
 1, 2a06:de02:70a::/47
 1, 2a06:de02:710::/48
 1, 2a06:de02:712::/48
@@ -99512,7 +99512,7 @@ routing = 1
 1, 2a0e:4005:ff10::/48
 1, 2a0e:4005:ff20::/48
 1, 2a0e:4005:ffd0::/47
-1, 2a0e:4005:ffdd::/48
+1, 2a0e:4005:ffdc::/46
 1, 2a0e:4007:1::/48
 1, 2a0e:4007:2::/47
 1, 2a0e:4007:4::/48

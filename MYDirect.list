@@ -1,8 +1,8 @@
 # NAME: MY🐲Direct (Surge)
 # GENERATED-FOR: Surge RULE-SET
 # SOURCE: ChinaRules MYDirect.arrs + MYDirect2.arrs
-# UPDATED: 2026-12-05
-# RULES: 157367
+# UPDATED: 2026-12-06
+# RULES: 157373
 DOMAIN-KEYWORD,381209
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
@@ -33011,6 +33011,7 @@ DOMAIN-SUFFIX,cycn.cn
 DOMAIN-SUFFIX,cycnet.com
 DOMAIN-SUFFIX,cycoo.com
 DOMAIN-SUFFIX,cycore.cn
+DOMAIN-SUFFIX,cyctapp.cn
 DOMAIN-SUFFIX,cyctapp.com
 DOMAIN-SUFFIX,cycyh.wang
 DOMAIN-SUFFIX,cycyongh.cn
@@ -53453,6 +53454,7 @@ DOMAIN-SUFFIX,gzycdy.com
 DOMAIN-SUFFIX,gzych.vip
 DOMAIN-SUFFIX,gzycsjgs.com
 DOMAIN-SUFFIX,gzyct.com
+DOMAIN-SUFFIX,gzyctyxgs.cn
 DOMAIN-SUFFIX,gzydnewmaterial.com
 DOMAIN-SUFFIX,gzydong.com
 DOMAIN-SUFFIX,gzyfjsjt.com
@@ -61778,6 +61780,7 @@ DOMAIN-SUFFIX,hzmdch.com
 DOMAIN-SUFFIX,hzmeetyou.com
 DOMAIN-SUFFIX,hzmeizhuo.com
 DOMAIN-SUFFIX,hzmest.com
+DOMAIN-SUFFIX,hzmetro.cn
 DOMAIN-SUFFIX,hzmetro.com
 DOMAIN-SUFFIX,hzmetro.net
 DOMAIN-SUFFIX,hzmgdj.com
@@ -84784,6 +84787,7 @@ DOMAIN-SUFFIX,mtoou.info
 DOMAIN-SUFFIX,mtopuwidm.com
 DOMAIN-SUFFIX,mtoxikce.com
 DOMAIN-SUFFIX,mtqz.top
+DOMAIN-SUFFIX,mtr.bj.cn
 DOMAIN-SUFFIX,mtrmart.com
 DOMAIN-SUFFIX,mtschina.com
 DOMAIN-SUFFIX,mtshangou.com
@@ -132048,6 +132052,7 @@ DOMAIN-SUFFIX,yangcongxing.com
 DOMAIN-SUFFIX,yangcongxingqiu.com
 DOMAIN-SUFFIX,yangcongxueyuan.com
 DOMAIN-SUFFIX,yangcongzhiyuan.com
+DOMAIN-SUFFIX,yangct.cn
 DOMAIN-SUFFIX,yangdongjia.com
 DOMAIN-SUFFIX,yangdui.com
 DOMAIN-SUFFIX,yangfannie.com
@@ -155534,6 +155539,7 @@ IP-CIDR6,2a06:de02:676::/47,no-resolve
 IP-CIDR6,2a06:de02:679::/48,no-resolve
 IP-CIDR6,2a06:de02:67a::/48,no-resolve
 IP-CIDR6,2a06:de02:701::/48,no-resolve
+IP-CIDR6,2a06:de02:705::/48,no-resolve
 IP-CIDR6,2a06:de02:70a::/47,no-resolve
 IP-CIDR6,2a06:de02:710::/48,no-resolve
 IP-CIDR6,2a06:de02:712::/48,no-resolve
@@ -156845,7 +156851,7 @@ IP-CIDR6,2a0e:4001:9000::/36,no-resolve
 IP-CIDR6,2a0e:4005:ff10::/48,no-resolve
 IP-CIDR6,2a0e:4005:ff20::/48,no-resolve
 IP-CIDR6,2a0e:4005:ffd0::/47,no-resolve
-IP-CIDR6,2a0e:4005:ffdd::/48,no-resolve
+IP-CIDR6,2a0e:4005:ffdc::/46,no-resolve
 IP-CIDR6,2a0e:4007:1::/48,no-resolve
 IP-CIDR6,2a0e:4007:2::/47,no-resolve
 IP-CIDR6,2a0e:4007:4::/48,no-resolve
