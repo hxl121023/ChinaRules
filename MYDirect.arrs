@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-06
+# UPDATED: 2026-12-07
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -70456,6 +70456,7 @@ routing = 1
 2, jszs.com
 2, jszsgroup.cc
 2, jszwpx.com
+2, jszxpm.com
 2, jszxsw.com
 2, jszygp.com
 2, jszygs.com
@@ -85839,6 +85840,7 @@ routing = 1
 2, nagain.com
 2, nagcloudcs.com
 2, nagezan.net
+2, nagi.fun
 2, nahgs.top
 2, nahuayuan.com
 2, nahuiyi.com
@@ -86806,11 +86808,6 @@ routing = 1
 2, newdun.com
 2, newe.tv
 2, newedoc.com
-2, newelementchina.com
-2, newer2001.com
-2, newevcar.com
-2, newft.com
-2, newglp.com
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98140,6 +98137,7 @@ routing = 1
 1, 2a06:de02:584::/47
 1, 2a06:de02:586::/48
 1, 2a06:de02:58c::/48
+1, 2a06:de02:58f::/48
 1, 2a06:de02:591::/48
 1, 2a06:de02:59a::/48
 1, 2a06:de02:59c::/48
@@ -98182,7 +98180,7 @@ routing = 1
 1, 2a06:de02:647::/48
 1, 2a06:de02:648::/47
 1, 2a06:de02:64d::/48
-1, 2a06:de02:650::/48
+1, 2a06:de02:650::/47
 1, 2a06:de02:653::/48
 1, 2a06:de02:655::/48
 1, 2a06:de02:65a::/48
@@ -99685,6 +99683,7 @@ routing = 1
 1, 2a0f:1cc5:57fc::/47
 1, 2a0f:1cc5:57ff::/48
 1, 2a0f:1cc5:5800::/47
+1, 2a0f:1cc5:6500::/40
 1, 2a0f:1cc6:b112::/48
 1, 2a0f:1cc6:b130::/48
 1, 2a0f:1cc6:b210::/47
@@ -99837,6 +99836,7 @@ routing = 1
 1, 2a13:a5c7:1608::/47
 1, 2a13:a5c7:1801::/48
 1, 2a13:a5c7:1804::/48
+1, 2a13:a5c7:1818::/48
 1, 2a13:a5c7:1888::/48
 1, 2a13:a5c7:18ff::/48
 1, 2a13:a5c7:2108::/48
