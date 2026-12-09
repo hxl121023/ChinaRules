@@ -1,12 +1,12 @@
 # NAME: MY🐲Direct
 # AUTHOR: hxl121023
 # REPO: https://github.com/hxl121023/ChinaRules
-# UPDATED: 2026-12-09
+# UPDATED: 2026-12-10
 # DOMAIN-SUFFIX: 144248
 # IP-CIDR: 8445
-# IP-CIDR6: 4762
+# IP-CIDR6: 4764
 # DOMAIN-KEYWORD: 1
-# TOTAL: 157456
+# TOTAL: 157458
 payload:
   - DOMAIN-KEYWORD,381209
   - DOMAIN-SUFFIX,0.zone
@@ -155587,7 +155587,7 @@ payload:
   - IP-CIDR6,2a06:de02:565::/48,no-resolve
   - IP-CIDR6,2a06:de02:584::/47,no-resolve
   - IP-CIDR6,2a06:de02:586::/48,no-resolve
-  - IP-CIDR6,2a06:de02:58c::/48,no-resolve
+  - IP-CIDR6,2a06:de02:58c::/47,no-resolve
   - IP-CIDR6,2a06:de02:58f::/48,no-resolve
   - IP-CIDR6,2a06:de02:591::/48,no-resolve
   - IP-CIDR6,2a06:de02:59a::/48,no-resolve
@@ -155657,7 +155657,7 @@ payload:
   - IP-CIDR6,2a06:de02:71d::/48,no-resolve
   - IP-CIDR6,2a06:de02:71f::/48,no-resolve
   - IP-CIDR6,2a06:de02:722::/48,no-resolve
-  - IP-CIDR6,2a06:de02:725::/48,no-resolve
+  - IP-CIDR6,2a06:de02:724::/47,no-resolve
   - IP-CIDR6,2a06:de02:727::/48,no-resolve
   - IP-CIDR6,2a06:de02:72a::/48,no-resolve
   - IP-CIDR6,2a06:de02:732::/48,no-resolve
@@ -155679,7 +155679,7 @@ payload:
   - IP-CIDR6,2a06:de02:7ab::/48,no-resolve
   - IP-CIDR6,2a06:de02:7ae::/47,no-resolve
   - IP-CIDR6,2a06:de02:7b0::/47,no-resolve
-  - IP-CIDR6,2a06:de02:7b7::/48,no-resolve
+  - IP-CIDR6,2a06:de02:7b6::/47,no-resolve
   - IP-CIDR6,2a06:de02:7b9::/48,no-resolve
   - IP-CIDR6,2a06:de02:7ba::/48,no-resolve
   - IP-CIDR6,2a06:de02:7bc::/48,no-resolve
@@ -156825,6 +156825,7 @@ payload:
   - IP-CIDR6,2a0a:6040:d629::/48,no-resolve
   - IP-CIDR6,2a0a:6040:d630::/48,no-resolve
   - IP-CIDR6,2a0a:6040:d633::/48,no-resolve
+  - IP-CIDR6,2a0a:6040:d634::/48,no-resolve
   - IP-CIDR6,2a0a:6040:d740::/48,no-resolve
   - IP-CIDR6,2a0a:6040:e541::/48,no-resolve
   - IP-CIDR6,2a0a:6040:e543::/48,no-resolve
@@ -157280,6 +157281,7 @@ payload:
   - IP-CIDR6,2a13:7100::/29,no-resolve
   - IP-CIDR6,2a13:8b40::/29,no-resolve
   - IP-CIDR6,2a13:9500:194::/48,no-resolve
+  - IP-CIDR6,2a13:9500:1fc::/48,no-resolve
   - IP-CIDR6,2a13:a5c3:d600::/42,no-resolve
   - IP-CIDR6,2a13:a5c3:f000::/40,no-resolve
   - IP-CIDR6,2a13:a5c3:f1c0::/44,no-resolve
