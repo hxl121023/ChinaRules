@@ -2,7 +2,7 @@
 # GENERATED-FOR: Surge RULE-SET
 # SOURCE: ChinaRules MYDirect.arrs + MYDirect2.arrs
 # UPDATED: 2026-12-11
-# RULES: 157461
+# RULES: 157463
 DOMAIN-KEYWORD,381209
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
@@ -36240,6 +36240,7 @@ DOMAIN-SUFFIX,discuz.vip
 DOMAIN-SUFFIX,discuzfans.net
 DOMAIN-SUFFIX,discuzlab.com
 DOMAIN-SUFFIX,disenjn.com
+DOMAIN-SUFFIX,dishang.com
 DOMAIN-SUFFIX,dishen.com
 DOMAIN-SUFFIX,dishuge.com
 DOMAIN-SUFFIX,dishuizhijia.com
@@ -75121,6 +75122,7 @@ DOMAIN-SUFFIX,lakakey.com
 DOMAIN-SUFFIX,lakala.com
 DOMAIN-SUFFIX,lakalaec.com
 DOMAIN-SUFFIX,lakazu.net
+DOMAIN-SUFFIX,lakecn.com
 DOMAIN-SUFFIX,lalaba.com
 DOMAIN-SUFFIX,lalaframework.cn
 DOMAIN-SUFFIX,lalavision.com

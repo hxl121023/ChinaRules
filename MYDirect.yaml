@@ -2,11 +2,11 @@
 # AUTHOR: hxl121023
 # REPO: https://github.com/hxl121023/ChinaRules
 # UPDATED: 2026-12-11
-# DOMAIN-SUFFIX: 144248
+# DOMAIN-SUFFIX: 144250
 # IP-CIDR: 8445
 # IP-CIDR6: 4767
 # DOMAIN-KEYWORD: 1
-# TOTAL: 157461
+# TOTAL: 157463
 payload:
   - DOMAIN-KEYWORD,381209
   - DOMAIN-SUFFIX,0.zone
@@ -36245,6 +36245,7 @@ payload:
   - DOMAIN-SUFFIX,discuzfans.net
   - DOMAIN-SUFFIX,discuzlab.com
   - DOMAIN-SUFFIX,disenjn.com
+  - DOMAIN-SUFFIX,dishang.com
   - DOMAIN-SUFFIX,dishen.com
   - DOMAIN-SUFFIX,dishuge.com
   - DOMAIN-SUFFIX,dishuizhijia.com
@@ -75126,6 +75127,7 @@ payload:
   - DOMAIN-SUFFIX,lakala.com
   - DOMAIN-SUFFIX,lakalaec.com
   - DOMAIN-SUFFIX,lakazu.net
+  - DOMAIN-SUFFIX,lakecn.com
   - DOMAIN-SUFFIX,lalaba.com
   - DOMAIN-SUFFIX,lalaframework.cn
   - DOMAIN-SUFFIX,lalavision.com
