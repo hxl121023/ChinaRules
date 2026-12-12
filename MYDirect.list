@@ -1,8 +1,8 @@
 # NAME: MY🐲Direct (Surge)
 # GENERATED-FOR: Surge RULE-SET
 # SOURCE: ChinaRules MYDirect.arrs + MYDirect2.arrs
-# UPDATED: 2026-12-12
-# RULES: 157474
+# UPDATED: 2026-12-13
+# RULES: 157477
 DOMAIN-KEYWORD,381209
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
@@ -138368,6 +138368,7 @@ DOMAIN-SUFFIX,z701.com
 DOMAIN-SUFFIX,z7xz.com
 DOMAIN-SUFFIX,z82a3814j5.com
 DOMAIN-SUFFIX,z888.net
+DOMAIN-SUFFIX,z8api.com
 DOMAIN-SUFFIX,z8cqv59kh3ip.com
 DOMAIN-SUFFIX,z8n.cn
 DOMAIN-SUFFIX,z8q.cc
@@ -155627,6 +155628,7 @@ IP-CIDR6,2a06:de02:701::/48,no-resolve
 IP-CIDR6,2a06:de02:702::/48,no-resolve
 IP-CIDR6,2a06:de02:705::/48,no-resolve
 IP-CIDR6,2a06:de02:70a::/47,no-resolve
+IP-CIDR6,2a06:de02:70d::/48,no-resolve
 IP-CIDR6,2a06:de02:710::/48,no-resolve
 IP-CIDR6,2a06:de02:712::/48,no-resolve
 IP-CIDR6,2a06:de02:718::/47,no-resolve
@@ -155636,7 +155638,7 @@ IP-CIDR6,2a06:de02:722::/48,no-resolve
 IP-CIDR6,2a06:de02:724::/47,no-resolve
 IP-CIDR6,2a06:de02:727::/48,no-resolve
 IP-CIDR6,2a06:de02:72a::/48,no-resolve
-IP-CIDR6,2a06:de02:72e::/48,no-resolve
+IP-CIDR6,2a06:de02:72e::/47,no-resolve
 IP-CIDR6,2a06:de02:732::/48,no-resolve
 IP-CIDR6,2a06:de02:73c::/47,no-resolve
 IP-CIDR6,2a06:de02:73e::/48,no-resolve
@@ -157308,6 +157310,7 @@ IP-CIDR6,2a13:df87:5030::/48,no-resolve
 IP-CIDR6,2a13:e5c0:ee02::/48,no-resolve
 IP-CIDR6,2a14:4c41::/32,no-resolve
 IP-CIDR6,2a14:5f00::/29,no-resolve
+IP-CIDR6,2a14:6783::/32,no-resolve
 IP-CIDR6,2a14:67c1:702::/47,no-resolve
 IP-CIDR6,2a14:67c1:70::/48,no-resolve
 IP-CIDR6,2a14:67c1:74::/47,no-resolve
@@ -157405,7 +157408,7 @@ IP-CIDR6,2a14:7583:efe7::/48,no-resolve
 IP-CIDR6,2a14:7583:f220::/43,no-resolve
 IP-CIDR6,2a14:7583:f240::/42,no-resolve
 IP-CIDR6,2a14:7583:f300::/45,no-resolve
-IP-CIDR6,2a14:7583:f309::/48,no-resolve
+IP-CIDR6,2a14:7583:f308::/47,no-resolve
 IP-CIDR6,2a14:7583:f310::/48,no-resolve
 IP-CIDR6,2a14:7583:f411::/48,no-resolve
 IP-CIDR6,2a14:7583:f4f1::/48,no-resolve
