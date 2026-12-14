@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-14
+# UPDATED: 2026-12-15
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -2299,6 +2299,7 @@ routing = 1
 2, 171xue.cn
 2, 171xue.com
 2, 17207.com
+2, 17227877.com
 2, 17293879b10261.beer
 2, 172haoka.cn
 2, 172haoka.vip
@@ -2681,6 +2682,7 @@ routing = 1
 2, 189.cn
 2, 189002.com
 2, 1892139.com
+2, 18927710.com
 2, 18937777777.com
 2, 18999666.xyz
 2, 189che.com
@@ -12414,6 +12416,7 @@ routing = 1
 2, ahakid.com
 2, ahalei.com
 2, ahanxun.com
+2, ahao.sale
 2, ahaohao.com
 2, ahaoyw.com
 2, ahaqplat.cn
@@ -66162,6 +66165,7 @@ routing = 1
 2, jafroninternational.com
 2, jaguar-guangdong.com
 2, jaguarmicro.com
+2, jahwaec.com
 2, jaidc.com
 2, jaifang.com
 2, jaja123.com
@@ -86778,13 +86782,6 @@ routing = 1
 2, netitest.com
 2, netkao.com
 2, netman123.com
-2, netnoease.com
-2, netor.net
-2, netpi.me
-2, netpoint25.com
-2, netpos.cn
-2, netposa.com
-2, netqd.com
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98129,6 +98126,7 @@ routing = 1
 1, 2a06:de02:5a7::/48
 1, 2a06:de02:5a9::/48
 1, 2a06:de02:5ab::/48
+1, 2a06:de02:5ac::/48
 1, 2a06:de02:5ae::/48
 1, 2a06:de02:5b1::/48
 1, 2a06:de02:5b2::/47
@@ -98150,6 +98148,7 @@ routing = 1
 1, 2a06:de02:61f::/48
 1, 2a06:de02:623::/48
 1, 2a06:de02:625::/48
+1, 2a06:de02:62a::/48
 1, 2a06:de02:631::/48
 1, 2a06:de02:632::/47
 1, 2a06:de02:635::/48
@@ -98174,7 +98173,7 @@ routing = 1
 1, 2a06:de02:666::/48
 1, 2a06:de02:669::/48
 1, 2a06:de02:66b::/48
-1, 2a06:de02:66c::/48
+1, 2a06:de02:66c::/47
 1, 2a06:de02:66f::/48
 1, 2a06:de02:673::/48
 1, 2a06:de02:676::/47
@@ -98188,6 +98187,7 @@ routing = 1
 1, 2a06:de02:710::/48
 1, 2a06:de02:712::/48
 1, 2a06:de02:718::/47
+1, 2a06:de02:71b::/48
 1, 2a06:de02:71d::/48
 1, 2a06:de02:71f::/48
 1, 2a06:de02:722::/48
@@ -98209,7 +98209,7 @@ routing = 1
 1, 2a06:de02:79b::/48
 1, 2a06:de02:79c::/48
 1, 2a06:de02:79f::/48
-1, 2a06:de02:7a3::/48
+1, 2a06:de02:7a2::/47
 1, 2a06:de02:7a4::/48
 1, 2a06:de02:7ab::/48
 1, 2a06:de02:7ae::/47

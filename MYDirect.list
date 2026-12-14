@@ -1,8 +1,8 @@
 # NAME: MY🐲Direct (Surge)
 # GENERATED-FOR: Surge RULE-SET
 # SOURCE: ChinaRules MYDirect.arrs + MYDirect2.arrs
-# UPDATED: 2026-12-14
-# RULES: 157565
+# UPDATED: 2026-12-15
+# RULES: 157573
 DOMAIN-KEYWORD,381209
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
@@ -2293,6 +2293,7 @@ DOMAIN-SUFFIX,171win.net
 DOMAIN-SUFFIX,171xue.cn
 DOMAIN-SUFFIX,171xue.com
 DOMAIN-SUFFIX,17207.com
+DOMAIN-SUFFIX,17227877.com
 DOMAIN-SUFFIX,17293879b10261.beer
 DOMAIN-SUFFIX,172haoka.cn
 DOMAIN-SUFFIX,172haoka.vip
@@ -2675,6 +2676,7 @@ DOMAIN-SUFFIX,188yd.com
 DOMAIN-SUFFIX,189.cn
 DOMAIN-SUFFIX,189002.com
 DOMAIN-SUFFIX,1892139.com
+DOMAIN-SUFFIX,18927710.com
 DOMAIN-SUFFIX,18937777777.com
 DOMAIN-SUFFIX,18999666.xyz
 DOMAIN-SUFFIX,189che.com
@@ -12408,6 +12410,7 @@ DOMAIN-SUFFIX,ahaiba.net
 DOMAIN-SUFFIX,ahakid.com
 DOMAIN-SUFFIX,ahalei.com
 DOMAIN-SUFFIX,ahanxun.com
+DOMAIN-SUFFIX,ahao.sale
 DOMAIN-SUFFIX,ahaohao.com
 DOMAIN-SUFFIX,ahaoyw.com
 DOMAIN-SUFFIX,ahaqplat.cn
@@ -66156,6 +66159,7 @@ DOMAIN-SUFFIX,jafronclub.com
 DOMAIN-SUFFIX,jafroninternational.com
 DOMAIN-SUFFIX,jaguar-guangdong.com
 DOMAIN-SUFFIX,jaguarmicro.com
+DOMAIN-SUFFIX,jahwaec.com
 DOMAIN-SUFFIX,jaidc.com
 DOMAIN-SUFFIX,jaifang.com
 DOMAIN-SUFFIX,jaja123.com
@@ -133726,6 +133730,7 @@ DOMAIN-SUFFIX,yifajingren.com
 DOMAIN-SUFFIX,yifan211.com
 DOMAIN-SUFFIX,yifancdn.com
 DOMAIN-SUFFIX,yifancn.com
+DOMAIN-SUFFIX,yifanera.com
 DOMAIN-SUFFIX,yifanggl.com
 DOMAIN-SUFFIX,yifanghy.com
 DOMAIN-SUFFIX,yifangyun.com
@@ -155660,6 +155665,7 @@ IP-CIDR6,2a06:de02:5a3::/48,no-resolve
 IP-CIDR6,2a06:de02:5a7::/48,no-resolve
 IP-CIDR6,2a06:de02:5a9::/48,no-resolve
 IP-CIDR6,2a06:de02:5ab::/48,no-resolve
+IP-CIDR6,2a06:de02:5ac::/48,no-resolve
 IP-CIDR6,2a06:de02:5ae::/48,no-resolve
 IP-CIDR6,2a06:de02:5b1::/48,no-resolve
 IP-CIDR6,2a06:de02:5b2::/47,no-resolve
@@ -155681,6 +155687,7 @@ IP-CIDR6,2a06:de02:61d::/48,no-resolve
 IP-CIDR6,2a06:de02:61f::/48,no-resolve
 IP-CIDR6,2a06:de02:623::/48,no-resolve
 IP-CIDR6,2a06:de02:625::/48,no-resolve
+IP-CIDR6,2a06:de02:62a::/48,no-resolve
 IP-CIDR6,2a06:de02:631::/48,no-resolve
 IP-CIDR6,2a06:de02:632::/47,no-resolve
 IP-CIDR6,2a06:de02:635::/48,no-resolve
@@ -155705,7 +155712,7 @@ IP-CIDR6,2a06:de02:664::/48,no-resolve
 IP-CIDR6,2a06:de02:666::/48,no-resolve
 IP-CIDR6,2a06:de02:669::/48,no-resolve
 IP-CIDR6,2a06:de02:66b::/48,no-resolve
-IP-CIDR6,2a06:de02:66c::/48,no-resolve
+IP-CIDR6,2a06:de02:66c::/47,no-resolve
 IP-CIDR6,2a06:de02:66f::/48,no-resolve
 IP-CIDR6,2a06:de02:673::/48,no-resolve
 IP-CIDR6,2a06:de02:676::/47,no-resolve
@@ -155719,6 +155726,7 @@ IP-CIDR6,2a06:de02:70d::/48,no-resolve
 IP-CIDR6,2a06:de02:710::/48,no-resolve
 IP-CIDR6,2a06:de02:712::/48,no-resolve
 IP-CIDR6,2a06:de02:718::/47,no-resolve
+IP-CIDR6,2a06:de02:71b::/48,no-resolve
 IP-CIDR6,2a06:de02:71d::/48,no-resolve
 IP-CIDR6,2a06:de02:71f::/48,no-resolve
 IP-CIDR6,2a06:de02:722::/48,no-resolve
@@ -155740,7 +155748,7 @@ IP-CIDR6,2a06:de02:798::/47,no-resolve
 IP-CIDR6,2a06:de02:79b::/48,no-resolve
 IP-CIDR6,2a06:de02:79c::/48,no-resolve
 IP-CIDR6,2a06:de02:79f::/48,no-resolve
-IP-CIDR6,2a06:de02:7a3::/48,no-resolve
+IP-CIDR6,2a06:de02:7a2::/47,no-resolve
 IP-CIDR6,2a06:de02:7a4::/48,no-resolve
 IP-CIDR6,2a06:de02:7ab::/48,no-resolve
 IP-CIDR6,2a06:de02:7ae::/47,no-resolve
