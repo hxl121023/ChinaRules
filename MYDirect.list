@@ -1,8 +1,8 @@
 # NAME: MY🐲Direct (Surge)
 # GENERATED-FOR: Surge RULE-SET
 # SOURCE: ChinaRules MYDirect.arrs + MYDirect2.arrs
-# UPDATED: 2026-12-15
-# RULES: 157573
+# UPDATED: 2026-12-16
+# RULES: 157589
 DOMAIN-KEYWORD,381209
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
@@ -12151,6 +12151,7 @@ DOMAIN-SUFFIX,adyunyi.com
 DOMAIN-SUFFIX,adzhp.cc
 DOMAIN-SUFFIX,adzhp.net
 DOMAIN-SUFFIX,adzhp.site
+DOMAIN-SUFFIX,adzhp.xyz
 DOMAIN-SUFFIX,adznb.com
 DOMAIN-SUFFIX,adzshd.com
 DOMAIN-SUFFIX,ae-inbr.xin
@@ -32111,6 +32112,7 @@ DOMAIN-SUFFIX,csgjhzzx.com
 DOMAIN-SUFFIX,csgjjt.com
 DOMAIN-SUFFIX,csgkjt.com
 DOMAIN-SUFFIX,csgky.net
+DOMAIN-SUFFIX,csgo2.wiki
 DOMAIN-SUFFIX,csgoc5.com
 DOMAIN-SUFFIX,csgocn.net
 DOMAIN-SUFFIX,csgongshui.com
@@ -56049,6 +56051,7 @@ DOMAIN-SUFFIX,helloseller.cn
 DOMAIN-SUFFIX,hellosky.com
 DOMAIN-SUFFIX,hellospace.group
 DOMAIN-SUFFIX,hellostreetcat.com
+DOMAIN-SUFFIX,hellotalk.com
 DOMAIN-SUFFIX,hellotalk8.com
 DOMAIN-SUFFIX,hellotw.com
 DOMAIN-SUFFIX,hellotyping.com
@@ -58546,6 +58549,7 @@ DOMAIN-SUFFIX,hopebook.net
 DOMAIN-SUFFIX,hopechart.com
 DOMAIN-SUFFIX,hopecool.com
 DOMAIN-SUFFIX,hopeda.com
+DOMAIN-SUFFIX,hopegoo.com
 DOMAIN-SUFFIX,hopegoocdn.com
 DOMAIN-SUFFIX,hopemedinc.com
 DOMAIN-SUFFIX,hopenoah.com
@@ -73900,6 +73904,7 @@ DOMAIN-SUFFIX,kradio.top
 DOMAIN-SUFFIX,krahag.com
 DOMAIN-SUFFIX,krd168.com
 DOMAIN-SUFFIX,krdrama.com
+DOMAIN-SUFFIX,krene.com
 DOMAIN-SUFFIX,krenzheng.com
 DOMAIN-SUFFIX,krgzpcfpt.com
 DOMAIN-SUFFIX,kridol.com
@@ -93398,6 +93403,7 @@ DOMAIN-SUFFIX,precision-biotech.com
 DOMAIN-SUFFIX,precision-biz.com
 DOMAIN-SUFFIX,preferentialgoods.com
 DOMAIN-SUFFIX,prekcdn.com
+DOMAIN-SUFFIX,prelookvision.com
 DOMAIN-SUFFIX,preludeid.com
 DOMAIN-SUFFIX,premedglobal.com
 DOMAIN-SUFFIX,prerwsxtq.com
@@ -121167,6 +121173,7 @@ DOMAIN-SUFFIX,wanxiangyingsheng.com
 DOMAIN-SUFFIX,wanxiangyouxian.com
 DOMAIN-SUFFIX,wanxiaochu.com
 DOMAIN-SUFFIX,wanxie.cc
+DOMAIN-SUFFIX,wanxinggames.com
 DOMAIN-SUFFIX,wanxinghuiju.com
 DOMAIN-SUFFIX,wanxiquan.com
 DOMAIN-SUFFIX,wanxv.com
@@ -130232,6 +130239,7 @@ DOMAIN-SUFFIX,xn--p5t28ylet56a.com
 DOMAIN-SUFFIX,xn--pss89e6xl72g.com
 DOMAIN-SUFFIX,xn--ptua509t.com
 DOMAIN-SUFFIX,xn--q20av2y36ac54a.com
+DOMAIN-SUFFIX,xn--q2yz96cd1c.com
 DOMAIN-SUFFIX,xn--qzwx3ij21azka.com
 DOMAIN-SUFFIX,xn--r8s65df7admf92a.com
 DOMAIN-SUFFIX,xn--rhqr3ykwbm05aegjqxb.com
@@ -130247,6 +130255,7 @@ DOMAIN-SUFFIX,xn--ruqz9zcojm5sf19a.com
 DOMAIN-SUFFIX,xn--s4t325g.com
 DOMAIN-SUFFIX,xn--sgt856gbjl.cc
 DOMAIN-SUFFIX,xn--sosw2ge0bs10aoq0a.com
+DOMAIN-SUFFIX,xn--sss604efuw.cc
 DOMAIN-SUFFIX,xn--sss604efuw.com
 DOMAIN-SUFFIX,xn--swts8irvtrtr.com
 DOMAIN-SUFFIX,xn--tfr181fg2az43a.com
@@ -155669,6 +155678,7 @@ IP-CIDR6,2a06:de02:5ac::/48,no-resolve
 IP-CIDR6,2a06:de02:5ae::/48,no-resolve
 IP-CIDR6,2a06:de02:5b1::/48,no-resolve
 IP-CIDR6,2a06:de02:5b2::/47,no-resolve
+IP-CIDR6,2a06:de02:5b5::/48,no-resolve
 IP-CIDR6,2a06:de02:5b8::/48,no-resolve
 IP-CIDR6,2a06:de02:5ba::/47,no-resolve
 IP-CIDR6,2a06:de02:5bf::/48,no-resolve
@@ -155683,6 +155693,7 @@ IP-CIDR6,2a06:de02:612::/47,no-resolve
 IP-CIDR6,2a06:de02:615::/48,no-resolve
 IP-CIDR6,2a06:de02:616::/47,no-resolve
 IP-CIDR6,2a06:de02:619::/48,no-resolve
+IP-CIDR6,2a06:de02:61b::/48,no-resolve
 IP-CIDR6,2a06:de02:61d::/48,no-resolve
 IP-CIDR6,2a06:de02:61f::/48,no-resolve
 IP-CIDR6,2a06:de02:623::/48,no-resolve
@@ -155701,8 +155712,7 @@ IP-CIDR6,2a06:de02:645::/48,no-resolve
 IP-CIDR6,2a06:de02:647::/48,no-resolve
 IP-CIDR6,2a06:de02:648::/47,no-resolve
 IP-CIDR6,2a06:de02:64d::/48,no-resolve
-IP-CIDR6,2a06:de02:650::/47,no-resolve
-IP-CIDR6,2a06:de02:653::/48,no-resolve
+IP-CIDR6,2a06:de02:650::/46,no-resolve
 IP-CIDR6,2a06:de02:655::/48,no-resolve
 IP-CIDR6,2a06:de02:65a::/48,no-resolve
 IP-CIDR6,2a06:de02:65c::/48,no-resolve
@@ -155739,6 +155749,7 @@ IP-CIDR6,2a06:de02:73c::/47,no-resolve
 IP-CIDR6,2a06:de02:73e::/48,no-resolve
 IP-CIDR6,2a06:de02:782::/47,no-resolve
 IP-CIDR6,2a06:de02:785::/48,no-resolve
+IP-CIDR6,2a06:de02:786::/48,no-resolve
 IP-CIDR6,2a06:de02:788::/47,no-resolve
 IP-CIDR6,2a06:de02:78a::/48,no-resolve
 IP-CIDR6,2a06:de02:78d::/48,no-resolve
@@ -156851,6 +156862,7 @@ IP-CIDR6,2a0a:280:1500::/40,no-resolve
 IP-CIDR6,2a0a:280:2722::/47,no-resolve
 IP-CIDR6,2a0a:2840::/29,no-resolve
 IP-CIDR6,2a0a:2d03::/32,no-resolve
+IP-CIDR6,2a0a:37c3::/32,no-resolve
 IP-CIDR6,2a0a:6040:1b00::/40,no-resolve
 IP-CIDR6,2a0a:6040:2222::/48,no-resolve
 IP-CIDR6,2a0a:6040:2233::/48,no-resolve
@@ -157153,9 +157165,10 @@ IP-CIDR6,2a0f:1cc5:1400::/40,no-resolve
 IP-CIDR6,2a0f:1cc5:140::/44,no-resolve
 IP-CIDR6,2a0f:1cc5:1600::/44,no-resolve
 IP-CIDR6,2a0f:1cc5:170::/44,no-resolve
-IP-CIDR6,2a0f:1cc5:1901::/48,no-resolve
+IP-CIDR6,2a0f:1cc5:1900::/47,no-resolve
 IP-CIDR6,2a0f:1cc5:1902::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:1905::/48,no-resolve
+IP-CIDR6,2a0f:1cc5:1908::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:1c01::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:1c02::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:1c20::/48,no-resolve
@@ -157193,6 +157206,7 @@ IP-CIDR6,2a0f:1cc5:4600::/39,no-resolve
 IP-CIDR6,2a0f:1cc5:49f0::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:57d0::/44,no-resolve
 IP-CIDR6,2a0f:1cc5:57e0::/44,no-resolve
+IP-CIDR6,2a0f:1cc5:57f9::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:57fa::/47,no-resolve
 IP-CIDR6,2a0f:1cc5:57fc::/47,no-resolve
 IP-CIDR6,2a0f:1cc5:57ff::/48,no-resolve
@@ -157349,6 +157363,7 @@ IP-CIDR6,2a12:cb41:b11::/48,no-resolve
 IP-CIDR6,2a12:cb41:c00::/40,no-resolve
 IP-CIDR6,2a12:cb46:6000::/38,no-resolve
 IP-CIDR6,2a12:cb46:6400::/43,no-resolve
+IP-CIDR6,2a12:cb46:6500::/44,no-resolve
 IP-CIDR6,2a12:cb46:6fff::/48,no-resolve
 IP-CIDR6,2a12:cb47:ffff::/48,no-resolve
 IP-CIDR6,2a12:dd47:db2c::/48,no-resolve
@@ -157391,6 +157406,7 @@ IP-CIDR6,2a13:a5c7:3305::/48,no-resolve
 IP-CIDR6,2a13:a5c7:3306::/47,no-resolve
 IP-CIDR6,2a13:a5c7:3309::/48,no-resolve
 IP-CIDR6,2a13:a5c7:3312::/48,no-resolve
+IP-CIDR6,2a13:a5c7:3314::/48,no-resolve
 IP-CIDR6,2a13:aac4::/32,no-resolve
 IP-CIDR6,2a13:b487:1200::/42,no-resolve
 IP-CIDR6,2a13:b487:1330::/47,no-resolve
@@ -157404,6 +157420,7 @@ IP-CIDR6,2a13:df85:be00::/43,no-resolve
 IP-CIDR6,2a13:df85:beff:ff42::/64,no-resolve
 IP-CIDR6,2a13:df87:5030::/48,no-resolve
 IP-CIDR6,2a13:e5c0:ee02::/48,no-resolve
+IP-CIDR6,2a14:4380::/32,no-resolve
 IP-CIDR6,2a14:4c41::/32,no-resolve
 IP-CIDR6,2a14:5f00::/29,no-resolve
 IP-CIDR6,2a14:6783::/32,no-resolve
@@ -157527,8 +157544,7 @@ IP-CIDR6,2a14:7586:6110::/48,no-resolve
 IP-CIDR6,2a14:7586:6113::/48,no-resolve
 IP-CIDR6,2a14:7586:6115::/48,no-resolve
 IP-CIDR6,2a14:7586:6118::/47,no-resolve
-IP-CIDR6,2a14:7586:6220::/47,no-resolve
-IP-CIDR6,2a14:7586:6222::/48,no-resolve
+IP-CIDR6,2a14:7586:6220::/46,no-resolve
 IP-CIDR6,2a14:7586:6500::/48,no-resolve
 IP-CIDR6,2a14:7c0:5103::/48,no-resolve
 IP-CIDR6,2a14:7dc0:510::/47,no-resolve

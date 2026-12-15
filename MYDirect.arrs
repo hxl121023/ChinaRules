@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-15
+# UPDATED: 2026-12-16
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -12157,6 +12157,7 @@ routing = 1
 2, adzhp.cc
 2, adzhp.net
 2, adzhp.site
+2, adzhp.xyz
 2, adznb.com
 2, adzshd.com
 2, ae-inbr.xin
@@ -32117,6 +32118,7 @@ routing = 1
 2, csgjjt.com
 2, csgkjt.com
 2, csgky.net
+2, csgo2.wiki
 2, csgoc5.com
 2, csgocn.net
 2, csgongshui.com
@@ -56055,6 +56057,7 @@ routing = 1
 2, hellosky.com
 2, hellospace.group
 2, hellostreetcat.com
+2, hellotalk.com
 2, hellotalk8.com
 2, hellotw.com
 2, hellotyping.com
@@ -58552,6 +58555,7 @@ routing = 1
 2, hopechart.com
 2, hopecool.com
 2, hopeda.com
+2, hopegoo.com
 2, hopegoocdn.com
 2, hopemedinc.com
 2, hopenoah.com
@@ -73906,6 +73910,7 @@ routing = 1
 2, krahag.com
 2, krd168.com
 2, krdrama.com
+2, krene.com
 2, krenzheng.com
 2, krgzpcfpt.com
 2, kridol.com
@@ -86770,18 +86775,6 @@ routing = 1
 2, neteasezengying.com
 2, netentsec.com
 2, netesee.com
-2, netgamecar.com
-2, netge.com
-2, netherlandvcenter.com
-2, nethonghe.com
-2, netianshannu.com
-2, netiler.com
-2, netinfi.net
-2, netinfo-security.org
-2, netingcn.com
-2, netitest.com
-2, netkao.com
-2, netman123.com
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98130,6 +98123,7 @@ routing = 1
 1, 2a06:de02:5ae::/48
 1, 2a06:de02:5b1::/48
 1, 2a06:de02:5b2::/47
+1, 2a06:de02:5b5::/48
 1, 2a06:de02:5b8::/48
 1, 2a06:de02:5ba::/47
 1, 2a06:de02:5bf::/48
@@ -98144,6 +98138,7 @@ routing = 1
 1, 2a06:de02:615::/48
 1, 2a06:de02:616::/47
 1, 2a06:de02:619::/48
+1, 2a06:de02:61b::/48
 1, 2a06:de02:61d::/48
 1, 2a06:de02:61f::/48
 1, 2a06:de02:623::/48
@@ -98162,8 +98157,7 @@ routing = 1
 1, 2a06:de02:647::/48
 1, 2a06:de02:648::/47
 1, 2a06:de02:64d::/48
-1, 2a06:de02:650::/47
-1, 2a06:de02:653::/48
+1, 2a06:de02:650::/46
 1, 2a06:de02:655::/48
 1, 2a06:de02:65a::/48
 1, 2a06:de02:65c::/48
@@ -98200,6 +98194,7 @@ routing = 1
 1, 2a06:de02:73e::/48
 1, 2a06:de02:782::/47
 1, 2a06:de02:785::/48
+1, 2a06:de02:786::/48
 1, 2a06:de02:788::/47
 1, 2a06:de02:78a::/48
 1, 2a06:de02:78d::/48
@@ -99312,6 +99307,7 @@ routing = 1
 1, 2a0a:280:2722::/47
 1, 2a0a:2840::/29
 1, 2a0a:2d03::/32
+1, 2a0a:37c3::/32
 1, 2a0a:6040:e01::/48
 1, 2a0a:6040:e02::/48
 1, 2a0a:6040:ea0::/48
@@ -99633,9 +99629,10 @@ routing = 1
 1, 2a0f:1cc5:1310::/44
 1, 2a0f:1cc5:1400::/40
 1, 2a0f:1cc5:1600::/44
-1, 2a0f:1cc5:1901::/48
+1, 2a0f:1cc5:1900::/47
 1, 2a0f:1cc5:1902::/48
 1, 2a0f:1cc5:1905::/48
+1, 2a0f:1cc5:1908::/48
 1, 2a0f:1cc5:1c01::/48
 1, 2a0f:1cc5:1c02::/48
 1, 2a0f:1cc5:1c20::/48
@@ -99671,6 +99668,7 @@ routing = 1
 1, 2a0f:1cc5:49f0::/48
 1, 2a0f:1cc5:57d0::/44
 1, 2a0f:1cc5:57e0::/44
+1, 2a0f:1cc5:57f9::/48
 1, 2a0f:1cc5:57fa::/47
 1, 2a0f:1cc5:57fc::/47
 1, 2a0f:1cc5:57ff::/48
@@ -99810,6 +99808,7 @@ routing = 1
 1, 2a12:cb41:13f0::/44
 1, 2a12:cb46:6000::/38
 1, 2a12:cb46:6400::/43
+1, 2a12:cb46:6500::/44
 1, 2a12:cb46:6fff::/48
 1, 2a12:cb47:ffff::/48
 1, 2a12:dd47:db2c::/48
@@ -99853,6 +99852,7 @@ routing = 1
 1, 2a13:a5c7:3306::/47
 1, 2a13:a5c7:3309::/48
 1, 2a13:a5c7:3312::/48
+1, 2a13:a5c7:3314::/48
 1, 2a13:aac4::/32
 1, 2a13:b487:1200::/42
 1, 2a13:b487:1330::/47
@@ -99866,6 +99866,7 @@ routing = 1
 1, 2a13:df87:5030::/48
 1, 2a13:e5c0:ee02::/48
 1, 2a14:7c0:5103::/48
+1, 2a14:4380::/32
 1, 2a14:4c41::/32
 1, 2a14:5f00::/29
 1, 2a14:6783::/32
@@ -99989,8 +99990,7 @@ routing = 1
 1, 2a14:7586:6113::/48
 1, 2a14:7586:6115::/48
 1, 2a14:7586:6118::/47
-1, 2a14:7586:6220::/47
-1, 2a14:7586:6222::/48
+1, 2a14:7586:6220::/46
 1, 2a14:7586:6500::/48
 1, 2a14:7dc0:510::/47
 1, 2a14:7dc0:512::/48
