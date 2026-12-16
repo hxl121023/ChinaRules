@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-16
+# UPDATED: 2026-12-17
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -4381,6 +4381,7 @@ routing = 1
 2, 360byd.com
 2, 360bzl.com
 2, 360caifu.com
+2, 360caigoubang.com
 2, 360casb.com
 2, 360cc.cn
 2, 360cdn.cn
@@ -27708,6 +27709,7 @@ routing = 1
 2, chujing-electric.com
 2, chujingapp.cn
 2, chujingapp.com
+2, chujingservice.com
 2, chujuan.net
 2, chukong-inc.com
 2, chukonggame.com
@@ -42514,6 +42516,7 @@ routing = 1
 2, faraconix.com
 2, faradayfuturecn.com
 2, faradynamics.com
+2, faramita.cloud
 2, fareastcontainers.com
 2, farenhui.com
 2, farennews.com
@@ -58860,6 +58863,7 @@ routing = 1
 2, hq21edu.com
 2, hqbd.com
 2, hqbnb.com
+2, hqbsh.com
 2, hqbuy.com
 2, hqbuycdn.com
 2, hqc-china.com
@@ -61122,6 +61126,7 @@ routing = 1
 2, hx-parking.com
 2, hx-qt.com
 2, hx-r.com
+2, hx0.store
 2, hx008.com
 2, hx008.net
 2, hx110.com
@@ -63690,6 +63695,7 @@ routing = 1
 2, ikunac.com
 2, ikuncdnfb.com
 2, ikunpay.com
+2, ikuns.top
 2, ikupan.me
 2, ikutu.com
 2, ikuuu.one
@@ -86761,20 +86767,6 @@ routing = 1
 2, netease.im
 2, netease.space
 2, neteasedanzaipaidui.com
-2, neteasedzpd.com
-2, neteaseeggy.com
-2, neteaseeggyparty.com
-2, neteasegame.com
-2, neteasegame.net
-2, neteasegames.com
-2, neteasegames.net
-2, neteasemedia.com
-2, neteasepay.cn
-2, neteasepay.com
-2, neteasepay.net
-2, neteasezengying.com
-2, netentsec.com
-2, netesee.com
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98105,6 +98097,7 @@ routing = 1
 1, 2a06:de02:48a::/48
 1, 2a06:de02:4d2::/48
 1, 2a06:de02:565::/48
+1, 2a06:de02:580::/48
 1, 2a06:de02:583::/48
 1, 2a06:de02:584::/47
 1, 2a06:de02:586::/48
@@ -98133,6 +98126,7 @@ routing = 1
 1, 2a06:de02:604::/48
 1, 2a06:de02:606::/48
 1, 2a06:de02:60a::/48
+1, 2a06:de02:60c::/48
 1, 2a06:de02:610::/48
 1, 2a06:de02:612::/47
 1, 2a06:de02:615::/48
@@ -98169,6 +98163,7 @@ routing = 1
 1, 2a06:de02:66b::/48
 1, 2a06:de02:66c::/47
 1, 2a06:de02:66f::/48
+1, 2a06:de02:671::/48
 1, 2a06:de02:673::/48
 1, 2a06:de02:676::/47
 1, 2a06:de02:679::/48
@@ -98206,6 +98201,7 @@ routing = 1
 1, 2a06:de02:79f::/48
 1, 2a06:de02:7a2::/47
 1, 2a06:de02:7a4::/48
+1, 2a06:de02:7a9::/48
 1, 2a06:de02:7ab::/48
 1, 2a06:de02:7ae::/47
 1, 2a06:de02:7b0::/47
@@ -99632,7 +99628,9 @@ routing = 1
 1, 2a0f:1cc5:1900::/47
 1, 2a0f:1cc5:1902::/48
 1, 2a0f:1cc5:1905::/48
+1, 2a0f:1cc5:1907::/48
 1, 2a0f:1cc5:1908::/48
+1, 2a0f:1cc5:1911::/48
 1, 2a0f:1cc5:1c01::/48
 1, 2a0f:1cc5:1c02::/48
 1, 2a0f:1cc5:1c20::/48
@@ -99697,6 +99695,7 @@ routing = 1
 1, 2a0f:31c0::/32
 1, 2a0f:31c2::/32
 1, 2a0f:31c6::/32
+1, 2a0f:5584::/32
 1, 2a0f:6280:1400::/41
 1, 2a0f:6280:1480::/44
 1, 2a0f:6280:14a0::/44
@@ -99842,7 +99841,7 @@ routing = 1
 1, 2a13:a5c7:2303::/48
 1, 2a13:a5c7:2306::/48
 1, 2a13:a5c7:23c0::/48
-1, 2a13:a5c7:3100::/43
+1, 2a13:a5c7:3100::/42
 1, 2a13:a5c7:3170::/44
 1, 2a13:a5c7:31a0::/43
 1, 2a13:a5c7:31c0::/44
@@ -99870,6 +99869,7 @@ routing = 1
 1, 2a14:4c41::/32
 1, 2a14:5f00::/29
 1, 2a14:6783::/32
+1, 2a14:6784::/31
 1, 2a14:67c1:70::/48
 1, 2a14:67c1:74::/47
 1, 2a14:67c1:702::/47
