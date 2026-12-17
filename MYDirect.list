@@ -1,8 +1,8 @@
 # NAME: MY🐲Direct (Surge)
 # GENERATED-FOR: Surge RULE-SET
 # SOURCE: ChinaRules MYDirect.arrs + MYDirect2.arrs
-# UPDATED: 2026-12-17
-# RULES: 157605
+# UPDATED: 2026-12-18
+# RULES: 157616
 DOMAIN-KEYWORD,381209
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
@@ -28729,6 +28729,7 @@ DOMAIN-SUFFIX,cloudseekr.com
 DOMAIN-SUFFIX,cloudseeplus.com
 DOMAIN-SUFFIX,cloudseetech.com
 DOMAIN-SUFFIX,cloudserver01.com
+DOMAIN-SUFFIX,cloudservice.games
 DOMAIN-SUFFIX,cloudservicedemo.com
 DOMAIN-SUFFIX,cloudses.com
 DOMAIN-SUFFIX,cloudsesbk.cn
@@ -58670,6 +58671,7 @@ DOMAIN-SUFFIX,hotent.xyz
 DOMAIN-SUFFIX,hotgamehl.com
 DOMAIN-SUFFIX,hotgopark.com
 DOMAIN-SUFFIX,hotiis.com
+DOMAIN-SUFFIX,hotjk007.asia
 DOMAIN-SUFFIX,hotjob.cn
 DOMAIN-SUFFIX,hotjuchang.com
 DOMAIN-SUFFIX,hotkidclub.com
@@ -76594,6 +76596,7 @@ DOMAIN-SUFFIX,letvstore.com
 DOMAIN-SUFFIX,letwind.com
 DOMAIN-SUFFIX,letwx.com
 DOMAIN-SUFFIX,leuok.com
+DOMAIN-SUFFIX,leux.cc
 DOMAIN-SUFFIX,leux.net
 DOMAIN-SUFFIX,levc.com
 DOMAIN-SUFFIX,levcauto.com
@@ -79788,6 +79791,7 @@ DOMAIN-SUFFIX,lxns.net
 DOMAIN-SUFFIX,lxny.vip
 DOMAIN-SUFFIX,lxq7t234u.shop
 DOMAIN-SUFFIX,lxqrmyy.com
+DOMAIN-SUFFIX,lxqskj.com
 DOMAIN-SUFFIX,lxrcsc.com
 DOMAIN-SUFFIX,lxsales.com
 DOMAIN-SUFFIX,lxsec.com
@@ -103553,6 +103557,7 @@ DOMAIN-SUFFIX,shclkj.com
 DOMAIN-SUFFIX,shclsms.com
 DOMAIN-SUFFIX,shcmer.com
 DOMAIN-SUFFIX,shcmhr.com
+DOMAIN-SUFFIX,shcmnet.com
 DOMAIN-SUFFIX,shcngz.com
 DOMAIN-SUFFIX,shcsinfo.com
 DOMAIN-SUFFIX,shcstheatre.com
@@ -108482,6 +108487,7 @@ DOMAIN-SUFFIX,staticmeow.com
 DOMAIN-SUFFIX,statics.cc
 DOMAIN-SUFFIX,statics.teams.cdn.office.net
 DOMAIN-SUFFIX,staticsdd.com
+DOMAIN-SUFFIX,staticsim.com
 DOMAIN-SUFFIX,staticsoe.com
 DOMAIN-SUFFIX,staticsoem.com
 DOMAIN-SUFFIX,staticswin.com
@@ -111256,6 +111262,7 @@ DOMAIN-SUFFIX,ta4kj.com
 DOMAIN-SUFFIX,taaas.org
 DOMAIN-SUFFIX,taagoo.com
 DOMAIN-SUFFIX,tabalt.net
+DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,tabbitbrowser.com
 DOMAIN-SUFFIX,tabbywork.com
 DOMAIN-SUFFIX,tableauxmly.com
@@ -112389,6 +112396,7 @@ DOMAIN-SUFFIX,tdnsvodovs5.com
 DOMAIN-SUFFIX,tdnsx1.com
 DOMAIN-SUFFIX,tdonw.top
 DOMAIN-SUFFIX,tdotapp.com
+DOMAIN-SUFFIX,tdp.fan
 DOMAIN-SUFFIX,tdpress.com
 DOMAIN-SUFFIX,tdqs.com
 DOMAIN-SUFFIX,tdrffh.com
@@ -117911,6 +117919,7 @@ DOMAIN-SUFFIX,ukylin.com
 DOMAIN-SUFFIX,ukypmaadu.com
 DOMAIN-SUFFIX,ulab360.com
 DOMAIN-SUFFIX,ulamps.com
+DOMAIN-SUFFIX,ulanzistudio.com
 DOMAIN-SUFFIX,ulanzou.com
 DOMAIN-SUFFIX,ulapia.com
 DOMAIN-SUFFIX,ule.com
@@ -124548,6 +124557,7 @@ DOMAIN-SUFFIX,wozxy.com
 DOMAIN-SUFFIX,wp-china-yes.net
 DOMAIN-SUFFIX,wp-hz.com
 DOMAIN-SUFFIX,wpan123.com
+DOMAIN-SUFFIX,wpassets-gamma.com
 DOMAIN-SUFFIX,wpbattery.com
 DOMAIN-SUFFIX,wpc.124ce.sigmacdn.net
 DOMAIN-SUFFIX,wpcgrehte.com
@@ -144517,6 +144527,7 @@ IP-CIDR,101.96.16.0/20,no-resolve
 IP-CIDR,101.96.8.0/22,no-resolve
 IP-CIDR,101.99.96.0/19,no-resolve
 IP-CIDR,102.141.200.0/24,no-resolve
+IP-CIDR,102.220.89.0/24,no-resolve
 IP-CIDR,102.220.90.0/24,no-resolve
 IP-CIDR,102.38.229.0/24,no-resolve
 IP-CIDR,103.1.168.0/22,no-resolve
@@ -155680,7 +155691,7 @@ IP-CIDR6,2a06:de02:59c::/48,no-resolve
 IP-CIDR6,2a06:de02:59e::/48,no-resolve
 IP-CIDR6,2a06:de02:5a1::/48,no-resolve
 IP-CIDR6,2a06:de02:5a3::/48,no-resolve
-IP-CIDR6,2a06:de02:5a7::/48,no-resolve
+IP-CIDR6,2a06:de02:5a6::/47,no-resolve
 IP-CIDR6,2a06:de02:5a9::/48,no-resolve
 IP-CIDR6,2a06:de02:5ab::/48,no-resolve
 IP-CIDR6,2a06:de02:5ac::/48,no-resolve
@@ -155708,10 +155719,11 @@ IP-CIDR6,2a06:de02:61d::/48,no-resolve
 IP-CIDR6,2a06:de02:61f::/48,no-resolve
 IP-CIDR6,2a06:de02:623::/48,no-resolve
 IP-CIDR6,2a06:de02:625::/48,no-resolve
+IP-CIDR6,2a06:de02:628::/48,no-resolve
 IP-CIDR6,2a06:de02:62a::/48,no-resolve
 IP-CIDR6,2a06:de02:631::/48,no-resolve
 IP-CIDR6,2a06:de02:632::/47,no-resolve
-IP-CIDR6,2a06:de02:635::/48,no-resolve
+IP-CIDR6,2a06:de02:634::/47,no-resolve
 IP-CIDR6,2a06:de02:637::/48,no-resolve
 IP-CIDR6,2a06:de02:639::/48,no-resolve
 IP-CIDR6,2a06:de02:63d::/48,no-resolve
@@ -155725,7 +155737,7 @@ IP-CIDR6,2a06:de02:64d::/48,no-resolve
 IP-CIDR6,2a06:de02:650::/46,no-resolve
 IP-CIDR6,2a06:de02:655::/48,no-resolve
 IP-CIDR6,2a06:de02:65a::/48,no-resolve
-IP-CIDR6,2a06:de02:65c::/48,no-resolve
+IP-CIDR6,2a06:de02:65c::/47,no-resolve
 IP-CIDR6,2a06:de02:660::/47,no-resolve
 IP-CIDR6,2a06:de02:662::/48,no-resolve
 IP-CIDR6,2a06:de02:664::/48,no-resolve
@@ -155761,8 +155773,7 @@ IP-CIDR6,2a06:de02:73e::/48,no-resolve
 IP-CIDR6,2a06:de02:782::/47,no-resolve
 IP-CIDR6,2a06:de02:785::/48,no-resolve
 IP-CIDR6,2a06:de02:786::/48,no-resolve
-IP-CIDR6,2a06:de02:788::/47,no-resolve
-IP-CIDR6,2a06:de02:78a::/48,no-resolve
+IP-CIDR6,2a06:de02:788::/46,no-resolve
 IP-CIDR6,2a06:de02:78d::/48,no-resolve
 IP-CIDR6,2a06:de02:78e::/48,no-resolve
 IP-CIDR6,2a06:de02:794::/47,no-resolve
@@ -156891,8 +156902,7 @@ IP-CIDR6,2a0a:6040:c770::/44,no-resolve
 IP-CIDR6,2a0a:6040:c7a0::/48,no-resolve
 IP-CIDR6,2a0a:6040:d400::/47,no-resolve
 IP-CIDR6,2a0a:6040:d600::/44,no-resolve
-IP-CIDR6,2a0a:6040:d610::/47,no-resolve
-IP-CIDR6,2a0a:6040:d613::/48,no-resolve
+IP-CIDR6,2a0a:6040:d610::/46,no-resolve
 IP-CIDR6,2a0a:6040:d614::/47,no-resolve
 IP-CIDR6,2a0a:6040:d616::/48,no-resolve
 IP-CIDR6,2a0a:6040:d618::/47,no-resolve
@@ -157183,6 +157193,7 @@ IP-CIDR6,2a0f:1cc5:1905::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:1907::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:1908::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:1911::/48,no-resolve
+IP-CIDR6,2a0f:1cc5:1912::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:1c01::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:1c02::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:1c20::/48,no-resolve

@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-17
+# UPDATED: 2026-12-18
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -28735,6 +28735,7 @@ routing = 1
 2, cloudseeplus.com
 2, cloudseetech.com
 2, cloudserver01.com
+2, cloudservice.games
 2, cloudservicedemo.com
 2, cloudses.com
 2, cloudsesbk.cn
@@ -58676,6 +58677,7 @@ routing = 1
 2, hotgamehl.com
 2, hotgopark.com
 2, hotiis.com
+2, hotjk007.asia
 2, hotjob.cn
 2, hotjuchang.com
 2, hotkidclub.com
@@ -76600,6 +76602,7 @@ routing = 1
 2, letwind.com
 2, letwx.com
 2, leuok.com
+2, leux.cc
 2, leux.net
 2, levc.com
 2, levcauto.com
@@ -79794,6 +79797,7 @@ routing = 1
 2, lxny.vip
 2, lxq7t234u.shop
 2, lxqrmyy.com
+2, lxqskj.com
 2, lxrcsc.com
 2, lxsales.com
 2, lxsec.com
@@ -86762,11 +86766,6 @@ routing = 1
 2, netcoretec.com
 2, netcute.com
 2, netded.com
-2, netease-inc.com
-2, netease.com
-2, netease.im
-2, netease.space
-2, neteasedanzaipaidui.com
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -88319,6 +88318,7 @@ routing = 1
 0, 101.254.0.0/16
 0, 102.38.229.0/24
 0, 102.141.200.0/24
+0, 102.220.89.0/24
 0, 102.220.90.0/24
 0, 103.1.8.0/22
 0, 103.1.20.0/22
@@ -98109,7 +98109,7 @@ routing = 1
 1, 2a06:de02:59e::/48
 1, 2a06:de02:5a1::/48
 1, 2a06:de02:5a3::/48
-1, 2a06:de02:5a7::/48
+1, 2a06:de02:5a6::/47
 1, 2a06:de02:5a9::/48
 1, 2a06:de02:5ab::/48
 1, 2a06:de02:5ac::/48
@@ -98137,10 +98137,11 @@ routing = 1
 1, 2a06:de02:61f::/48
 1, 2a06:de02:623::/48
 1, 2a06:de02:625::/48
+1, 2a06:de02:628::/48
 1, 2a06:de02:62a::/48
 1, 2a06:de02:631::/48
 1, 2a06:de02:632::/47
-1, 2a06:de02:635::/48
+1, 2a06:de02:634::/47
 1, 2a06:de02:637::/48
 1, 2a06:de02:639::/48
 1, 2a06:de02:63d::/48
@@ -98154,7 +98155,7 @@ routing = 1
 1, 2a06:de02:650::/46
 1, 2a06:de02:655::/48
 1, 2a06:de02:65a::/48
-1, 2a06:de02:65c::/48
+1, 2a06:de02:65c::/47
 1, 2a06:de02:660::/47
 1, 2a06:de02:662::/48
 1, 2a06:de02:664::/48
@@ -98190,8 +98191,7 @@ routing = 1
 1, 2a06:de02:782::/47
 1, 2a06:de02:785::/48
 1, 2a06:de02:786::/48
-1, 2a06:de02:788::/47
-1, 2a06:de02:78a::/48
+1, 2a06:de02:788::/46
 1, 2a06:de02:78d::/48
 1, 2a06:de02:78e::/48
 1, 2a06:de02:794::/47
@@ -99340,8 +99340,7 @@ routing = 1
 1, 2a0a:6040:c7a0::/48
 1, 2a0a:6040:d400::/47
 1, 2a0a:6040:d600::/44
-1, 2a0a:6040:d610::/47
-1, 2a0a:6040:d613::/48
+1, 2a0a:6040:d610::/46
 1, 2a0a:6040:d614::/47
 1, 2a0a:6040:d616::/48
 1, 2a0a:6040:d618::/47
@@ -99631,6 +99630,7 @@ routing = 1
 1, 2a0f:1cc5:1907::/48
 1, 2a0f:1cc5:1908::/48
 1, 2a0f:1cc5:1911::/48
+1, 2a0f:1cc5:1912::/48
 1, 2a0f:1cc5:1c01::/48
 1, 2a0f:1cc5:1c02::/48
 1, 2a0f:1cc5:1c20::/48
