@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-18
+# UPDATED: 2026-12-19
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -2298,6 +2298,7 @@ routing = 1
 2, 171win.net
 2, 171xue.cn
 2, 171xue.com
+2, 172.com
 2, 17207.com
 2, 17227877.com
 2, 17293879b10261.beer
@@ -2618,6 +2619,7 @@ routing = 1
 2, 17zyxy.com
 2, 17zyxy.net
 2, 18.cm
+2, 18.cn
 2, 18023.com
 2, 18095.com
 2, 180disk.com
@@ -6627,6 +6629,7 @@ routing = 1
 2, 51yiminlvshi.com
 2, 51yingqiu.com
 2, 51yip.com
+2, 51yipei.com
 2, 51ykb.com
 2, 51ym.me
 2, 51ymxc.com
@@ -13249,6 +13252,7 @@ routing = 1
 2, airdropin.com
 2, airdutyfree.cn
 2, aireading.cn
+2, aireads.cn
 2, airenche.com
 2, airepay.net
 2, airfex.net
@@ -13796,6 +13800,7 @@ routing = 1
 2, alibabagroup.com
 2, alibabainno.com
 2, alibabaonline.com
+2, alibabapictures.com
 2, alibabaplanet.com
 2, alibabarobot.com
 2, alibabastars.com
@@ -13873,6 +13878,7 @@ routing = 1
 2, alihealth.hk
 2, alihealth.net
 2, alihh.com
+2, alihive.com
 2, alihr.cn
 2, alihuahua.com
 2, aliimg.com
@@ -14214,6 +14220,7 @@ routing = 1
 2, allapp.link
 2, allawnfs.com
 2, allawno.com
+2, allawnofs.com
 2, allawntech.com
 2, allbrightlaw.com
 2, allchdlb.cn
@@ -14369,6 +14376,7 @@ routing = 1
 2, amap.art
 2, amap.cn
 2, amap.com
+2, amap.net
 2, amapauto.com
 2, amarsoft.com
 2, amassfreight.com
@@ -14697,6 +14705,7 @@ routing = 1
 2, ankeni.net
 2, anker-in.com
 2, ankerjiedian.com
+2, ankerwork.cn
 2, ankevip.com
 2, ankeyunda.com
 2, ankianki.com
@@ -15638,6 +15647,7 @@ routing = 1
 2, arioncc.cn
 2, arioncenter.cn
 2, arisastar.com
+2, ark-doc-resources.cn
 2, ark301.com
 2, arkfeng.xyz
 2, arkfwq.com
@@ -16285,11 +16295,13 @@ routing = 1
 2, auxair.com
 2, auxcss.com
 2, auxgroup.com
+2, auxshop.cn
 2, auxshop.com
 2, auxsmart.com
 2, auxsol.com
 2, auxsolcloud.com
 2, auxtelecom.com
+2, auxwy.com
 2, auxyl.com
 2, auygairha.com
 2, auyou.com
@@ -20927,6 +20939,7 @@ routing = 1
 2, bocamchina.com
 2, bocaviation.com
 2, boccfc.cc
+2, boccfc.cn
 2, bocd.cn
 2, boce.com
 2, boce003.com
@@ -20942,8 +20955,10 @@ routing = 1
 2, bochunnet.cn
 2, bochunnet.com
 2, bochyun.com
+2, bocichina.cn
 2, bocichina.com
 2, bocifco.com
+2, bocifunds.cn
 2, bocifunds.com
 2, bocigroup.com
 2, bociim.com
@@ -22268,6 +22283,7 @@ routing = 1
 2, byteorge.com
 2, byteox.com
 2, byteplus-api-test.com
+2, byteplusapi-test.com
 2, bytepluses-test.com
 2, bytepluspcs-test.com
 2, bytepoker.fun
@@ -22297,6 +22313,7 @@ routing = 1
 2, byteug.com
 2, byteurl.cn
 2, bytevalk.com
+2, bytevcloudapi.com
 2, bytevcloudvod.com
 2, bytevdn-boe.com
 2, bytevdn.com
@@ -23471,7 +23488,9 @@ routing = 1
 2, ccbecexpo.com
 2, ccbflift.com
 2, ccbft.com
+2, ccbfund.cn
 2, ccbfund.com
+2, ccbfutures.cn
 2, ccbfutures.com
 2, ccbhgl.com
 2, ccbhome.net
@@ -24809,6 +24828,7 @@ routing = 1
 2, cfanlost.com
 2, cfbga.cn
 2, cfbond.com
+2, cfc108.com
 2, cfc365.com
 2, cfca-c.org
 2, cfcdn2.com
@@ -25437,6 +25457,8 @@ routing = 1
 2, chatartpro.com
 2, chatbi.cloud
 2, chatdoing.com
+2, chatdrama.cn
+2, chatdrama.net
 2, chateaustarriver.com
 2, chatglm.cn
 2, chatglm.com
@@ -25456,9 +25478,12 @@ routing = 1
 2, chatoyant.net
 2, chatppt.com
 2, chatprier.com
+2, chatqidian.cn
+2, chatqidian.net
 2, chatqp.net
 2, chatterfly.cn
 2, chatterflycdn.com
+2, chattext.cn
 2, chatu.co
 2, chatu.tech
 2, chatvgx.com
@@ -25468,6 +25493,9 @@ routing = 1
 2, chatwithpaper.cn
 2, chatwiz.cn
 2, chatwj.cn
+2, chatwrite.net
+2, chatxiaoxiang.com
+2, chatyuewen.cn
 2, chatyygpt.com
 2, chawo.com
 2, chaxinyu.net
@@ -25947,6 +25975,7 @@ routing = 1
 2, chianbaohan.com
 2, chibanting.com
 2, chibi.com
+2, chicalot.cn
 2, chichuang.com
 2, chickfrp.com
 2, chicogame.com
@@ -28296,6 +28325,7 @@ routing = 1
 2, ck921.com
 2, ckair.com
 2, ckan.tv
+2, ckbf88.com
 2, ckd-mbd.com
 2, ckd.im
 2, ckd.so
@@ -28412,6 +28442,7 @@ routing = 1
 2, clawpro.cloud
 2, clawpro.site
 2, clawpro.tech
+2, clawsentry.cn
 2, clayidols.com
 2, clb6.net
 2, clboss.com
@@ -28623,6 +28654,7 @@ routing = 1
 2, clouddn.com
 2, clouddongying.com
 2, clouddream.net
+2, cloudeagle.cn
 2, cloudencent.com
 2, cloudendpoint.cn
 2, cloudflare-cn.com
@@ -28927,6 +28959,7 @@ routing = 1
 2, cmbwlb.com
 2, cmbyc.com
 2, cmca-view.com
+2, cmcc-cs.cn
 2, cmcc-fintech.com
 2, cmcc-vr.com
 2, cmcc.in
@@ -30361,6 +30394,7 @@ routing = 1
 2, codesoftchina.com
 2, codess.cc
 2, codetop.cc
+2, codetree.top
 2, codeup.cn
 2, codewd.com
 2, codeweblog.com
@@ -36191,6 +36225,7 @@ routing = 1
 2, dingsheng.com
 2, dingso.com
 2, dingstock.net
+2, dingstore.cn
 2, dingtalk-inc.com
 2, dingtalk.cn
 2, dingtalk.co.jp
@@ -36276,6 +36311,7 @@ routing = 1
 2, disenjn.com
 2, dishang.com
 2, dishen.com
+2, dishu3.com
 2, dishuge.com
 2, dishuizhijia.com
 2, disimy.com
@@ -36994,6 +37030,7 @@ routing = 1
 2, doctorscrap.com
 2, doctorwork.com
 2, doctoryou.ai
+2, doctoryou.cn
 2, docuarea.org
 2, docuchina.cn
 2, documents.cdnetworks.com
@@ -41210,12 +41247,14 @@ routing = 1
 2, esoua.com
 2, esound.vip
 2, esouou.com
+2, esp8266.cn
 2, espeedpost.com
 2, esplus.club
 2, espnlol.com
 2, esports-console.com
 2, esportsreg.cn
 2, esportsreg.com
+2, espressif.cn
 2, esq9j8.cn
 2, esqvrczx.com
 2, esr.com
@@ -41417,6 +41456,7 @@ routing = 1
 2, eueui.com
 2, eufc.org
 2, euforums.com
+2, eufycn.com
 2, eugucsvci.com
 2, euhhob.com
 2, euhtg.top
@@ -47376,6 +47416,7 @@ routing = 1
 2, geoidc.com
 2, geolong.com
 2, geometryauto.com
+2, geometryworkshopgames.com
 2, geons.host
 2, geosheen.com
 2, geospatialsmart.com
@@ -47438,6 +47479,7 @@ routing = 1
 2, getquicker.net
 2, getrebuild.com
 2, getsays.cn
+2, getsays.com
 2, getsurfboard.com
 2, gettopacoustic.com
 2, getu.fun
@@ -57633,6 +57675,7 @@ routing = 1
 2, hmx-led.com
 2, hmx3556y0o.com
 2, hmxixie.com
+2, hmxs.cn
 2, hmxw.com
 2, hmxx.net
 2, hmyzs.com
@@ -61062,6 +61105,7 @@ routing = 1
 2, hwcdnsre.cn
 2, hwcdnsre.com
 2, hwcloudlive.com
+2, hwclouds-dns.cn
 2, hwclouds-dns.com
 2, hwclouds-dns.net
 2, hwclouds.cn
@@ -67983,6 +68027,7 @@ routing = 1
 2, jingdigital.com
 2, jingdong.com
 2, jingdongdaili.com
+2, jingdonghealth.cn
 2, jingdongjinrong.com
 2, jingdongyouxuan.com
 2, jingdudai.com
@@ -73916,6 +73961,7 @@ routing = 1
 2, kr6sq.cn
 2, kradio.top
 2, krahag.com
+2, krcom.cn
 2, krd168.com
 2, krdrama.com
 2, krene.com
@@ -75603,10 +75649,13 @@ routing = 1
 2, laravelacademy.org
 2, larenla.com
 2, lark-passport-qa-sg.net
+2, lark.cn
 2, larkapp.com
 2, larkcloud.com
 2, larkcloud.net
 2, larkfn.com
+2, larkmeetings.cn
+2, larkmeetings.com
 2, larkoffice.com
 2, larkofficeapp-boe.com
 2, larkofficeapp-pre.com
@@ -75617,10 +75666,17 @@ routing = 1
 2, larkofficepkg.com
 2, larkofficepre.com
 2, larkroad.com
+2, larkrooms.cn
+2, larkrooms.com
+2, larksuite-pre.com
 2, larksuite.com
+2, larksuite.com.ttdns1.com
+2, larksuite.com.ttdns2.com
 2, larksuitecdn.com
 2, larksuiteimg-boe.com
 2, larksuiteimg-pre.com
+2, larksuiteimg.com
+2, larkvc.com
 2, larkworld.com
 2, larmace.com
 2, larryms.com
@@ -79360,6 +79416,7 @@ routing = 1
 2, lujiangct.top
 2, lujianxin.com
 2, lujiazuiforum.org
+2, lujincaifu.com
 2, lujingtao.com
 2, lujinsuo.cn
 2, lujinsuo.com
@@ -80974,6 +81031,7 @@ routing = 1
 2, maodouapp.com
 2, maodouketang.com
 2, maoer.cn
+2, maoer.com
 2, maoercdn.com
 2, maoflag.net
 2, maogang.com
@@ -81327,6 +81385,7 @@ routing = 1
 2, mayi.com
 2, mayi.net
 2, mayiangel.com
+2, mayibao.cn
 2, mayicms.com
 2, mayidailian.com
 2, mayihr.com
@@ -85876,6 +85935,10 @@ routing = 1
 2, mzyjfcn.com
 2, mzyun.ren
 2, mzyunyin.com
+2, mzyyfck.com
+2, mzyygb.com
+2, mzyygk.com
+2, mzyyzl.com
 2, mzyz.com
 2, mzzhgcc.com
 2, mzzhrobot.com
@@ -86418,6 +86481,7 @@ routing = 1
 2, nbyouth.com
 2, nbyyrcw.com
 2, nbyyz.com
+2, nbyzfeyy.com
 2, nbyzyy.com
 2, nbzhongxin.com
 2, nbzhuzhai.com
@@ -86697,75 +86761,6 @@ routing = 1
 2, neqiawang.cn
 2, neqtahotelshanghai.com
 2, nequanwang.cn
-2, nequwang.cn
-2, neraowang.cn
-2, nerc-edu.cn
-2, nerc-edu.com
-2, nercdtv.cn
-2, nercdtv.com
-2, nercdtv.org
-2, nercel.com
-2, nerenwang.cn
-2, nerin.com
-2, nero-cn.com
-2, nerocats.com
-2, nerochat.com
-2, nerve-corp.com
-2, nervepai.cn
-2, nervepotato.com
-2, nes-auto.com
-2, nesaiwang.cn
-2, nesbbs.com
-2, nesc.cn
-2, nesenwang.cn
-2, neshaiwang.cn
-2, neshanwang.cn
-2, neshaowang.cn
-2, neshawang.cn
-2, neshewang.cn
-2, neshgameservers.com
-2, nesiwang.cn
-2, nesmt.org
-2, nesox.com
-2, nespressochina.com
-2, nestgene.com
-2, nestlechinese.com
-2, nestmum.com
-2, nesuowang.cn
-2, nesyouxi.net
-2, net-add.com
-2, net-measure.net
-2, net-rope.com
-2, net-sharp.com
-2, net-swift.com
-2, net-times.net
-2, net.cn
-2, net001.net
-2, net007.net
-2, net009.com
-2, net009.net
-2, net0516.com
-2, net111.info
-2, net130.com
-2, net199.com
-2, net2345.net
-2, net263.com
-2, net767.com
-2, netac.com
-2, netacapital.cn
-2, netaiwang.cn
-2, netandtv.com
-2, netat.net
-2, netbian.com
-2, netbig.top
-2, netbirds.com
-2, netbooo.com
-2, netchina100.com
-2, netcoc.com
-2, netconst.com
-2, netcoretec.com
-2, netcute.com
-2, netded.com
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98104,6 +98099,7 @@ routing = 1
 1, 2a06:de02:58c::/47
 1, 2a06:de02:58f::/48
 1, 2a06:de02:591::/48
+1, 2a06:de02:593::/48
 1, 2a06:de02:59a::/48
 1, 2a06:de02:59c::/48
 1, 2a06:de02:59e::/48
@@ -98144,6 +98140,7 @@ routing = 1
 1, 2a06:de02:634::/47
 1, 2a06:de02:637::/48
 1, 2a06:de02:639::/48
+1, 2a06:de02:63a::/48
 1, 2a06:de02:63d::/48
 1, 2a06:de02:63f::/48
 1, 2a06:de02:640::/47
@@ -98169,6 +98166,7 @@ routing = 1
 1, 2a06:de02:676::/47
 1, 2a06:de02:679::/48
 1, 2a06:de02:67a::/48
+1, 2a06:de02:67e::/48
 1, 2a06:de02:701::/48
 1, 2a06:de02:702::/48
 1, 2a06:de02:705::/48
@@ -98207,7 +98205,7 @@ routing = 1
 1, 2a06:de02:7b0::/47
 1, 2a06:de02:7b6::/47
 1, 2a06:de02:7b9::/48
-1, 2a06:de02:7ba::/48
+1, 2a06:de02:7ba::/47
 1, 2a06:de02:7bc::/46
 1, 2a06:de07:f800::/38
 1, 2a06:e881:3800::/44
@@ -99345,10 +99343,10 @@ routing = 1
 1, 2a0a:6040:d616::/48
 1, 2a0a:6040:d618::/47
 1, 2a0a:6040:d621::/48
-1, 2a0a:6040:d623::/48
+1, 2a0a:6040:d622::/47
 1, 2a0a:6040:d624::/48
 1, 2a0a:6040:d629::/48
-1, 2a0a:6040:d630::/48
+1, 2a0a:6040:d630::/47
 1, 2a0a:6040:d633::/48
 1, 2a0a:6040:d634::/47
 1, 2a0a:6040:d636::/48
@@ -99624,9 +99622,8 @@ routing = 1
 1, 2a0f:1cc5:1310::/44
 1, 2a0f:1cc5:1400::/40
 1, 2a0f:1cc5:1600::/44
-1, 2a0f:1cc5:1900::/47
-1, 2a0f:1cc5:1902::/48
-1, 2a0f:1cc5:1905::/48
+1, 2a0f:1cc5:1900::/46
+1, 2a0f:1cc5:1904::/47
 1, 2a0f:1cc5:1907::/48
 1, 2a0f:1cc5:1908::/48
 1, 2a0f:1cc5:1911::/48
@@ -99868,6 +99865,9 @@ routing = 1
 1, 2a14:4380::/32
 1, 2a14:4c41::/32
 1, 2a14:5f00::/29
+1, 2a14:6782:1000::/36
+1, 2a14:6782:3000::/36
+1, 2a14:6782:4000::/36
 1, 2a14:6783::/32
 1, 2a14:6784::/31
 1, 2a14:67c1:70::/48
