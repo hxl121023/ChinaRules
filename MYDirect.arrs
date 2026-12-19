@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-19
+# UPDATED: 2026-12-20
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -43613,6 +43613,7 @@ routing = 1
 2, fileh.xyz
 2, filej.xyz
 2, filesbox.cn
+2, fileshider.com
 2, filez.com
 2, filfox.info
 2, fillersmart.com
@@ -73466,6 +73467,7 @@ routing = 1
 2, klub11.com
 2, klv5qu.com
 2, klvtu.com
+2, klw1.com
 2, klwxq.com
 2, klx-tech.com
 2, klxksci.com
@@ -86760,7 +86762,6 @@ routing = 1
 2, nepuwang.cn
 2, neqiawang.cn
 2, neqtahotelshanghai.com
-2, nequanwang.cn
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98102,7 +98103,7 @@ routing = 1
 1, 2a06:de02:593::/48
 1, 2a06:de02:59a::/48
 1, 2a06:de02:59c::/48
-1, 2a06:de02:59e::/48
+1, 2a06:de02:59e::/47
 1, 2a06:de02:5a1::/48
 1, 2a06:de02:5a3::/48
 1, 2a06:de02:5a6::/47
@@ -98128,7 +98129,7 @@ routing = 1
 1, 2a06:de02:615::/48
 1, 2a06:de02:616::/47
 1, 2a06:de02:619::/48
-1, 2a06:de02:61b::/48
+1, 2a06:de02:61a::/47
 1, 2a06:de02:61d::/48
 1, 2a06:de02:61f::/48
 1, 2a06:de02:623::/48
@@ -98165,7 +98166,7 @@ routing = 1
 1, 2a06:de02:673::/48
 1, 2a06:de02:676::/47
 1, 2a06:de02:679::/48
-1, 2a06:de02:67a::/48
+1, 2a06:de02:67a::/47
 1, 2a06:de02:67e::/48
 1, 2a06:de02:701::/48
 1, 2a06:de02:702::/48
@@ -98193,8 +98194,7 @@ routing = 1
 1, 2a06:de02:78d::/48
 1, 2a06:de02:78e::/48
 1, 2a06:de02:794::/47
-1, 2a06:de02:798::/47
-1, 2a06:de02:79b::/48
+1, 2a06:de02:798::/46
 1, 2a06:de02:79c::/48
 1, 2a06:de02:79f::/48
 1, 2a06:de02:7a2::/47
@@ -99627,7 +99627,7 @@ routing = 1
 1, 2a0f:1cc5:1907::/48
 1, 2a0f:1cc5:1908::/48
 1, 2a0f:1cc5:1911::/48
-1, 2a0f:1cc5:1912::/48
+1, 2a0f:1cc5:1912::/47
 1, 2a0f:1cc5:1c01::/48
 1, 2a0f:1cc5:1c02::/48
 1, 2a0f:1cc5:1c20::/48

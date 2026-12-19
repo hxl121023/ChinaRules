@@ -1,8 +1,8 @@
 # NAME: MY🐲Direct (Surge)
 # GENERATED-FOR: Surge RULE-SET
 # SOURCE: ChinaRules MYDirect.arrs + MYDirect2.arrs
-# UPDATED: 2026-12-19
-# RULES: 157716
+# UPDATED: 2026-12-20
+# RULES: 157719
 DOMAIN-KEYWORD,381209
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
@@ -43607,6 +43607,7 @@ DOMAIN-SUFFIX,filediag.com
 DOMAIN-SUFFIX,fileh.xyz
 DOMAIN-SUFFIX,filej.xyz
 DOMAIN-SUFFIX,filesbox.cn
+DOMAIN-SUFFIX,fileshider.com
 DOMAIN-SUFFIX,filez.com
 DOMAIN-SUFFIX,filfox.info
 DOMAIN-SUFFIX,fillersmart.com
@@ -73460,6 +73461,7 @@ DOMAIN-SUFFIX,kltong.com
 DOMAIN-SUFFIX,klub11.com
 DOMAIN-SUFFIX,klv5qu.com
 DOMAIN-SUFFIX,klvtu.com
+DOMAIN-SUFFIX,klw1.com
 DOMAIN-SUFFIX,klwxq.com
 DOMAIN-SUFFIX,klx-tech.com
 DOMAIN-SUFFIX,klxksci.com
@@ -92142,6 +92144,7 @@ DOMAIN-SUFFIX,phasepai.cn
 DOMAIN-SUFFIX,phaser-china.com
 DOMAIN-SUFFIX,phb01.com
 DOMAIN-SUFFIX,phb123.com
+DOMAIN-SUFFIX,phd3wfh.com
 DOMAIN-SUFFIX,pheagee.com
 DOMAIN-SUFFIX,phedu.net
 DOMAIN-SUFFIX,pheicloud.com
@@ -100528,6 +100531,7 @@ DOMAIN-SUFFIX,santezjy.com
 DOMAIN-SUFFIX,santianfilter.net
 DOMAIN-SUFFIX,santianqinglv.com
 DOMAIN-SUFFIX,santiawards.com
+DOMAIN-SUFFIX,santiyu.com
 DOMAIN-SUFFIX,santiyun.com
 DOMAIN-SUFFIX,santongit.com
 DOMAIN-SUFFIX,santostang.com
@@ -155784,7 +155788,7 @@ IP-CIDR6,2a06:de02:591::/48,no-resolve
 IP-CIDR6,2a06:de02:593::/48,no-resolve
 IP-CIDR6,2a06:de02:59a::/48,no-resolve
 IP-CIDR6,2a06:de02:59c::/48,no-resolve
-IP-CIDR6,2a06:de02:59e::/48,no-resolve
+IP-CIDR6,2a06:de02:59e::/47,no-resolve
 IP-CIDR6,2a06:de02:5a1::/48,no-resolve
 IP-CIDR6,2a06:de02:5a3::/48,no-resolve
 IP-CIDR6,2a06:de02:5a6::/47,no-resolve
@@ -155810,7 +155814,7 @@ IP-CIDR6,2a06:de02:612::/47,no-resolve
 IP-CIDR6,2a06:de02:615::/48,no-resolve
 IP-CIDR6,2a06:de02:616::/47,no-resolve
 IP-CIDR6,2a06:de02:619::/48,no-resolve
-IP-CIDR6,2a06:de02:61b::/48,no-resolve
+IP-CIDR6,2a06:de02:61a::/47,no-resolve
 IP-CIDR6,2a06:de02:61d::/48,no-resolve
 IP-CIDR6,2a06:de02:61f::/48,no-resolve
 IP-CIDR6,2a06:de02:623::/48,no-resolve
@@ -155847,7 +155851,7 @@ IP-CIDR6,2a06:de02:671::/48,no-resolve
 IP-CIDR6,2a06:de02:673::/48,no-resolve
 IP-CIDR6,2a06:de02:676::/47,no-resolve
 IP-CIDR6,2a06:de02:679::/48,no-resolve
-IP-CIDR6,2a06:de02:67a::/48,no-resolve
+IP-CIDR6,2a06:de02:67a::/47,no-resolve
 IP-CIDR6,2a06:de02:67e::/48,no-resolve
 IP-CIDR6,2a06:de02:701::/48,no-resolve
 IP-CIDR6,2a06:de02:702::/48,no-resolve
@@ -155875,8 +155879,7 @@ IP-CIDR6,2a06:de02:788::/46,no-resolve
 IP-CIDR6,2a06:de02:78d::/48,no-resolve
 IP-CIDR6,2a06:de02:78e::/48,no-resolve
 IP-CIDR6,2a06:de02:794::/47,no-resolve
-IP-CIDR6,2a06:de02:798::/47,no-resolve
-IP-CIDR6,2a06:de02:79b::/48,no-resolve
+IP-CIDR6,2a06:de02:798::/46,no-resolve
 IP-CIDR6,2a06:de02:79c::/48,no-resolve
 IP-CIDR6,2a06:de02:79f::/48,no-resolve
 IP-CIDR6,2a06:de02:7a2::/47,no-resolve
@@ -157290,7 +157293,7 @@ IP-CIDR6,2a0f:1cc5:1904::/47,no-resolve
 IP-CIDR6,2a0f:1cc5:1907::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:1908::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:1911::/48,no-resolve
-IP-CIDR6,2a0f:1cc5:1912::/48,no-resolve
+IP-CIDR6,2a0f:1cc5:1912::/47,no-resolve
 IP-CIDR6,2a0f:1cc5:1c01::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:1c02::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:1c20::/48,no-resolve
