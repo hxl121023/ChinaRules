@@ -1,12 +1,12 @@
 # NAME: MY🐲Direct
 # AUTHOR: hxl121023
 # REPO: https://github.com/hxl121023/ChinaRules
-# UPDATED: 2026-12-20
-# DOMAIN-SUFFIX: 144472
-# IP-CIDR: 8447
-# IP-CIDR6: 4799
+# UPDATED: 2026-12-21
+# DOMAIN-SUFFIX: 144477
+# IP-CIDR: 8448
+# IP-CIDR6: 4803
 # DOMAIN-KEYWORD: 1
-# TOTAL: 157719
+# TOTAL: 157729
 payload:
   - DOMAIN-KEYWORD,381209
   - DOMAIN-SUFFIX,0.zone
@@ -19531,6 +19531,7 @@ payload:
   - DOMAIN-SUFFIX,bingganqy.com
   - DOMAIN-SUFFIX,binggo.com
   - DOMAIN-SUFFIX,binghelengmei.com
+  - DOMAIN-SUFFIX,bingimg.xyz
   - DOMAIN-SUFFIX,bingjo.com
   - DOMAIN-SUFFIX,binglai.net
   - DOMAIN-SUFFIX,binglanggu.com
@@ -34938,6 +34939,7 @@ payload:
   - DOMAIN-SUFFIX,deben.me
   - DOMAIN-SUFFIX,debian-cdn.org
   - DOMAIN-SUFFIX,debiq.cn
+  - DOMAIN-SUFFIX,debug.group
   - DOMAIN-SUFFIX,debug.moe
   - DOMAIN-SUFFIX,debugdump.com
   - DOMAIN-SUFFIX,debugmode.cn
@@ -58789,6 +58791,7 @@ payload:
   - DOMAIN-SUFFIX,houqinbao.com
   - DOMAIN-SUFFIX,houqun.net
   - DOMAIN-SUFFIX,houquner.com
+  - DOMAIN-SUFFIX,hourenlx.com
   - DOMAIN-SUFFIX,hourl.cn
   - DOMAIN-SUFFIX,hourui-arch.net
   - DOMAIN-SUFFIX,house086.com
@@ -95225,6 +95228,7 @@ payload:
   - DOMAIN-SUFFIX,qijiayoudao.net
   - DOMAIN-SUFFIX,qijiayx.com
   - DOMAIN-SUFFIX,qijilvxing.com
+  - DOMAIN-SUFFIX,qijing.net
   - DOMAIN-SUFFIX,qijingke.com
   - DOMAIN-SUFFIX,qijishow.com
   - DOMAIN-SUFFIX,qijishu.com
@@ -126538,6 +126542,7 @@ payload:
   - DOMAIN-SUFFIX,xcxxiaochengxu.com
   - DOMAIN-SUFFIX,xcxymw.com
   - DOMAIN-SUFFIX,xcxzww.com
+  - DOMAIN-SUFFIX,xcyaigc.com
   - DOMAIN-SUFFIX,xcyg.net
   - DOMAIN-SUFFIX,xcylrc.com
   - DOMAIN-SUFFIX,xcyouda.com
@@ -149987,6 +149992,7 @@ payload:
   - IP-CIDR,167.167.212.0/23,no-resolve
   - IP-CIDR,167.189.0.0/16,no-resolve
   - IP-CIDR,167.220.244.0/22,no-resolve
+  - IP-CIDR,168.76.254.0/24,no-resolve
   - IP-CIDR,168.159.144.0/21,no-resolve
   - IP-CIDR,168.159.152.0/22,no-resolve
   - IP-CIDR,168.159.156.0/23,no-resolve
@@ -155825,6 +155831,7 @@ payload:
   - IP-CIDR6,2a06:de02:59e::/47,no-resolve
   - IP-CIDR6,2a06:de02:5a1::/48,no-resolve
   - IP-CIDR6,2a06:de02:5a3::/48,no-resolve
+  - IP-CIDR6,2a06:de02:5a5::/48,no-resolve
   - IP-CIDR6,2a06:de02:5a6::/47,no-resolve
   - IP-CIDR6,2a06:de02:5a9::/48,no-resolve
   - IP-CIDR6,2a06:de02:5ab::/48,no-resolve
@@ -155855,8 +155862,7 @@ payload:
   - IP-CIDR6,2a06:de02:625::/48,no-resolve
   - IP-CIDR6,2a06:de02:628::/48,no-resolve
   - IP-CIDR6,2a06:de02:62a::/48,no-resolve
-  - IP-CIDR6,2a06:de02:631::/48,no-resolve
-  - IP-CIDR6,2a06:de02:632::/47,no-resolve
+  - IP-CIDR6,2a06:de02:630::/46,no-resolve
   - IP-CIDR6,2a06:de02:634::/47,no-resolve
   - IP-CIDR6,2a06:de02:637::/48,no-resolve
   - IP-CIDR6,2a06:de02:639::/48,no-resolve
@@ -155869,6 +155875,7 @@ payload:
   - IP-CIDR6,2a06:de02:647::/48,no-resolve
   - IP-CIDR6,2a06:de02:648::/47,no-resolve
   - IP-CIDR6,2a06:de02:64d::/48,no-resolve
+  - IP-CIDR6,2a06:de02:64e::/48,no-resolve
   - IP-CIDR6,2a06:de02:650::/46,no-resolve
   - IP-CIDR6,2a06:de02:655::/48,no-resolve
   - IP-CIDR6,2a06:de02:65a::/48,no-resolve
@@ -155890,6 +155897,7 @@ payload:
   - IP-CIDR6,2a06:de02:701::/48,no-resolve
   - IP-CIDR6,2a06:de02:702::/48,no-resolve
   - IP-CIDR6,2a06:de02:705::/48,no-resolve
+  - IP-CIDR6,2a06:de02:707::/48,no-resolve
   - IP-CIDR6,2a06:de02:70a::/47,no-resolve
   - IP-CIDR6,2a06:de02:70d::/48,no-resolve
   - IP-CIDR6,2a06:de02:710::/48,no-resolve
@@ -155920,6 +155928,7 @@ payload:
   - IP-CIDR6,2a06:de02:7a4::/48,no-resolve
   - IP-CIDR6,2a06:de02:7a9::/48,no-resolve
   - IP-CIDR6,2a06:de02:7ab::/48,no-resolve
+  - IP-CIDR6,2a06:de02:7ac::/48,no-resolve
   - IP-CIDR6,2a06:de02:7ae::/47,no-resolve
   - IP-CIDR6,2a06:de02:7b0::/47,no-resolve
   - IP-CIDR6,2a06:de02:7b6::/47,no-resolve
@@ -155928,6 +155937,7 @@ payload:
   - IP-CIDR6,2a06:de02:7bc::/46,no-resolve
   - IP-CIDR6,2a06:de07:f800::/38,no-resolve
   - IP-CIDR6,2a06:e881:3800::/44,no-resolve
+  - IP-CIDR6,2a07:4a04::/32,no-resolve
   - IP-CIDR6,2a07:54c1:2200::/40,no-resolve
   - IP-CIDR6,2a07:db86:5c00::/38,no-resolve
   - IP-CIDR6,2a07:e000:20::/44,no-resolve

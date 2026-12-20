@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-20
+# UPDATED: 2026-12-21
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -19532,6 +19532,7 @@ routing = 1
 2, bingganqy.com
 2, binggo.com
 2, binghelengmei.com
+2, bingimg.xyz
 2, bingjo.com
 2, binglai.net
 2, binglanggu.com
@@ -34939,6 +34940,7 @@ routing = 1
 2, deben.me
 2, debian-cdn.org
 2, debiq.cn
+2, debug.group
 2, debug.moe
 2, debugdump.com
 2, debugmode.cn
@@ -58790,6 +58792,7 @@ routing = 1
 2, houqinbao.com
 2, houqun.net
 2, houquner.com
+2, hourenlx.com
 2, hourl.cn
 2, hourui-arch.net
 2, house086.com
@@ -86754,14 +86757,6 @@ routing = 1
 2, nepangwang.cn
 2, nepanwang.cn
 2, nepeiwang.cn
-2, nepengwang.cn
-2, nepiaowang.cn
-2, nepingwang.cn
-2, neptcn.com
-2, neptunus.com
-2, nepuwang.cn
-2, neqiawang.cn
-2, neqtahotelshanghai.com
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -92268,6 +92263,7 @@ routing = 1
 0, 167.167.212.0/23
 0, 167.189.0.0/16
 0, 167.220.244.0/22
+0, 168.76.254.0/24
 0, 168.159.144.0/21
 0, 168.159.152.0/22
 0, 168.159.156.0/23
@@ -98106,6 +98102,7 @@ routing = 1
 1, 2a06:de02:59e::/47
 1, 2a06:de02:5a1::/48
 1, 2a06:de02:5a3::/48
+1, 2a06:de02:5a5::/48
 1, 2a06:de02:5a6::/47
 1, 2a06:de02:5a9::/48
 1, 2a06:de02:5ab::/48
@@ -98136,8 +98133,7 @@ routing = 1
 1, 2a06:de02:625::/48
 1, 2a06:de02:628::/48
 1, 2a06:de02:62a::/48
-1, 2a06:de02:631::/48
-1, 2a06:de02:632::/47
+1, 2a06:de02:630::/46
 1, 2a06:de02:634::/47
 1, 2a06:de02:637::/48
 1, 2a06:de02:639::/48
@@ -98150,6 +98146,7 @@ routing = 1
 1, 2a06:de02:647::/48
 1, 2a06:de02:648::/47
 1, 2a06:de02:64d::/48
+1, 2a06:de02:64e::/48
 1, 2a06:de02:650::/46
 1, 2a06:de02:655::/48
 1, 2a06:de02:65a::/48
@@ -98171,6 +98168,7 @@ routing = 1
 1, 2a06:de02:701::/48
 1, 2a06:de02:702::/48
 1, 2a06:de02:705::/48
+1, 2a06:de02:707::/48
 1, 2a06:de02:70a::/47
 1, 2a06:de02:70d::/48
 1, 2a06:de02:710::/48
@@ -98201,6 +98199,7 @@ routing = 1
 1, 2a06:de02:7a4::/48
 1, 2a06:de02:7a9::/48
 1, 2a06:de02:7ab::/48
+1, 2a06:de02:7ac::/48
 1, 2a06:de02:7ae::/47
 1, 2a06:de02:7b0::/47
 1, 2a06:de02:7b6::/47
@@ -98209,6 +98208,7 @@ routing = 1
 1, 2a06:de02:7bc::/46
 1, 2a06:de07:f800::/38
 1, 2a06:e881:3800::/44
+1, 2a07:4a04::/32
 1, 2a07:54c1:2200::/40
 1, 2a07:db86:5c00::/38
 1, 2a07:e000:20::/44
