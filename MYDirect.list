@@ -1,8 +1,8 @@
 # NAME: MY🐲Direct (Surge)
 # GENERATED-FOR: Surge RULE-SET
 # SOURCE: ChinaRules MYDirect.arrs + MYDirect2.arrs
-# UPDATED: 2026-12-21
-# RULES: 157729
+# UPDATED: 2026-12-22
+# RULES: 157731
 DOMAIN-KEYWORD,381209
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
@@ -57239,6 +57239,7 @@ DOMAIN-SUFFIX,hivedone.com
 DOMAIN-SUFFIX,hiveshared.com
 DOMAIN-SUFFIX,hivi.com
 DOMAIN-SUFFIX,hivictor.net
+DOMAIN-SUFFIX,hivoice.cn
 DOMAIN-SUFFIX,hiwafer.com
 DOMAIN-SUFFIX,hiwaibao.cn
 DOMAIN-SUFFIX,hiwaibao.com
@@ -137666,6 +137667,7 @@ DOMAIN-SUFFIX,yunzhijia.cn
 DOMAIN-SUFFIX,yunzhijia.com
 DOMAIN-SUFFIX,yunzhirencai.com
 DOMAIN-SUFFIX,yunzhisec.com
+DOMAIN-SUFFIX,yunzhisheng.cn
 DOMAIN-SUFFIX,yunzhitai.com
 DOMAIN-SUFFIX,yunzhizao.net
 DOMAIN-SUFFIX,yunzhonghe.com
@@ -155903,7 +155905,7 @@ IP-CIDR6,2a06:de02:7ba::/47,no-resolve
 IP-CIDR6,2a06:de02:7bc::/46,no-resolve
 IP-CIDR6,2a06:de07:f800::/38,no-resolve
 IP-CIDR6,2a06:e881:3800::/44,no-resolve
-IP-CIDR6,2a07:4a04::/32,no-resolve
+IP-CIDR6,2a07:4a04::/31,no-resolve
 IP-CIDR6,2a07:54c1:2200::/40,no-resolve
 IP-CIDR6,2a07:db86:5c00::/38,no-resolve
 IP-CIDR6,2a07:e000:20::/44,no-resolve
@@ -157339,7 +157341,7 @@ IP-CIDR6,2a0f:1cc5:4560::/44,no-resolve
 IP-CIDR6,2a0f:1cc5:45ff::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:4600::/39,no-resolve
 IP-CIDR6,2a0f:1cc5:49f0::/48,no-resolve
-IP-CIDR6,2a0f:1cc5:57d0::/44,no-resolve
+IP-CIDR6,2a0f:1cc5:57c0::/43,no-resolve
 IP-CIDR6,2a0f:1cc5:57e0::/44,no-resolve
 IP-CIDR6,2a0f:1cc5:57f9::/48,no-resolve
 IP-CIDR6,2a0f:1cc5:57fa::/47,no-resolve

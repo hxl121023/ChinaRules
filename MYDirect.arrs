@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-21
+# UPDATED: 2026-12-22
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -57245,6 +57245,7 @@ routing = 1
 2, hiveshared.com
 2, hivi.com
 2, hivictor.net
+2, hivoice.cn
 2, hiwafer.com
 2, hiwaibao.cn
 2, hiwaibao.com
@@ -86756,7 +86757,6 @@ routing = 1
 2, nepaiwang.cn
 2, nepangwang.cn
 2, nepanwang.cn
-2, nepeiwang.cn
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98208,7 +98208,7 @@ routing = 1
 1, 2a06:de02:7bc::/46
 1, 2a06:de07:f800::/38
 1, 2a06:e881:3800::/44
-1, 2a07:4a04::/32
+1, 2a07:4a04::/31
 1, 2a07:54c1:2200::/40
 1, 2a07:db86:5c00::/38
 1, 2a07:e000:20::/44
@@ -99661,7 +99661,7 @@ routing = 1
 1, 2a0f:1cc5:45ff::/48
 1, 2a0f:1cc5:4600::/39
 1, 2a0f:1cc5:49f0::/48
-1, 2a0f:1cc5:57d0::/44
+1, 2a0f:1cc5:57c0::/43
 1, 2a0f:1cc5:57e0::/44
 1, 2a0f:1cc5:57f9::/48
 1, 2a0f:1cc5:57fa::/47
