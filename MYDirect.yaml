@@ -1,12 +1,12 @@
 # NAME: MY🐲Direct
 # AUTHOR: hxl121023
 # REPO: https://github.com/hxl121023/ChinaRules
-# UPDATED: 2026-12-22
-# DOMAIN-SUFFIX: 144479
-# IP-CIDR: 8448
-# IP-CIDR6: 4803
+# UPDATED: 2026-12-23
+# DOMAIN-SUFFIX: 144484
+# IP-CIDR: 8454
+# IP-CIDR6: 4807
 # DOMAIN-KEYWORD: 1
-# TOTAL: 157731
+# TOTAL: 157746
 payload:
   - DOMAIN-KEYWORD,381209
   - DOMAIN-SUFFIX,0.zone
@@ -13471,6 +13471,7 @@ payload:
   - DOMAIN-SUFFIX,aixuejun.com
   - DOMAIN-SUFFIX,aixuekku.com
   - DOMAIN-SUFFIX,aixuetang.com
+  - DOMAIN-SUFFIX,aixuex8.com
   - DOMAIN-SUFFIX,aixuexi.com
   - DOMAIN-SUFFIX,aixxj.com
   - DOMAIN-SUFFIX,aixyy.com
@@ -40806,6 +40807,7 @@ payload:
   - DOMAIN-SUFFIX,ens5.cn
   - DOMAIN-SUFFIX,enshide.com
   - DOMAIN-SUFFIX,enshijob.com
+  - DOMAIN-SUFFIX,enshiparking.com
   - DOMAIN-SUFFIX,ensignworld.com
   - DOMAIN-SUFFIX,ensipa.cn
   - DOMAIN-SUFFIX,enstylement.com
@@ -56589,6 +56591,7 @@ payload:
   - DOMAIN-SUFFIX,hfish.net
   - DOMAIN-SUFFIX,hfitech.cn
   - DOMAIN-SUFFIX,hfitech.com
+  - DOMAIN-SUFFIX,hfjiyuan.com
   - DOMAIN-SUFFIX,hfjnxh.com
   - DOMAIN-SUFFIX,hfjscn.com
   - DOMAIN-SUFFIX,hfjsj.com
@@ -75718,6 +75721,7 @@ payload:
   - DOMAIN-SUFFIX,lattecake.com
   - DOMAIN-SUFFIX,lattefinance.com
   - DOMAIN-SUFFIX,lattice.vip
+  - DOMAIN-SUFFIX,lattoflex-cn.com
   - DOMAIN-SUFFIX,lauhowtech.com
   - DOMAIN-SUFFIX,laungee.com
   - DOMAIN-SUFFIX,laupqc.com
@@ -81615,6 +81619,7 @@ payload:
   - DOMAIN-SUFFIX,mczhihui.com
   - DOMAIN-SUFFIX,mczsok.com
   - DOMAIN-SUFFIX,mczwlt.net
+  - DOMAIN-SUFFIX,mczytech.com
   - DOMAIN-SUFFIX,mczyz.com
   - DOMAIN-SUFFIX,mczz.net
   - DOMAIN-SUFFIX,md5ma.com
@@ -149416,8 +149421,13 @@ payload:
   - IP-CIDR,137.59.88.0/22,no-resolve
   - IP-CIDR,138.32.244.0/24,no-resolve
   - IP-CIDR,138.113.16.0/24,no-resolve
-  - IP-CIDR,138.113.96.0/24,no-resolve
+  - IP-CIDR,138.113.30.0/24,no-resolve
+  - IP-CIDR,138.113.40.0/24,no-resolve
+  - IP-CIDR,138.113.59.0/24,no-resolve
+  - IP-CIDR,138.113.94.0/24,no-resolve
+  - IP-CIDR,138.113.96.0/22,no-resolve
   - IP-CIDR,138.113.108.0/24,no-resolve
+  - IP-CIDR,138.113.127.0/24,no-resolve
   - IP-CIDR,138.113.151.0/24,no-resolve
   - IP-CIDR,138.113.216.0/24,no-resolve
   - IP-CIDR,138.113.221.0/24,no-resolve
@@ -149797,6 +149807,7 @@ payload:
   - IP-CIDR,157.167.236.5/32,no-resolve
   - IP-CIDR,157.167.236.6/32,no-resolve
   - IP-CIDR,157.167.236.51/32,no-resolve
+  - IP-CIDR,157.185.138.0/24,no-resolve
   - IP-CIDR,157.185.172.0/24,no-resolve
   - IP-CIDR,157.185.176.0/24,no-resolve
   - IP-CIDR,157.185.179.0/24,no-resolve
@@ -154533,6 +154544,9 @@ payload:
   - IP-CIDR6,2404:2280:318::/46,no-resolve
   - IP-CIDR6,2404:2280:31c::/48,no-resolve
   - IP-CIDR6,2404:2280:321::/48,no-resolve
+  - IP-CIDR6,2404:2280:323::/48,no-resolve
+  - IP-CIDR6,2404:2280:324::/48,no-resolve
+  - IP-CIDR6,2404:2280:326::/48,no-resolve
   - IP-CIDR6,2404:2280:1000::/36,no-resolve
   - IP-CIDR6,2404:2280:2000::/35,no-resolve
   - IP-CIDR6,2404:2280:4000::/36,no-resolve
@@ -155426,7 +155440,7 @@ payload:
   - IP-CIDR6,2407:fd80::/32,no-resolve
   - IP-CIDR6,2408:4000::/22,no-resolve
   - IP-CIDR6,2408:6000::/24,no-resolve
-  - IP-CIDR6,2408:8000::/20,no-resolve
+  - IP-CIDR6,2408:8000::/17,no-resolve
   - IP-CIDR6,2409:1000::/20,no-resolve
   - IP-CIDR6,2409:2000::/21,no-resolve
   - IP-CIDR6,2409:6000::/20,no-resolve
@@ -155911,6 +155925,7 @@ payload:
   - IP-CIDR6,2a06:de02:722::/48,no-resolve
   - IP-CIDR6,2a06:de02:724::/47,no-resolve
   - IP-CIDR6,2a06:de02:727::/48,no-resolve
+  - IP-CIDR6,2a06:de02:728::/48,no-resolve
   - IP-CIDR6,2a06:de02:72a::/48,no-resolve
   - IP-CIDR6,2a06:de02:72e::/47,no-resolve
   - IP-CIDR6,2a06:de02:732::/48,no-resolve
