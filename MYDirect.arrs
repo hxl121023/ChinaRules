@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-23
+# UPDATED: 2026-12-24
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -407,6 +407,7 @@ routing = 1
 2, 029k.com
 2, 029lvwo.com
 2, 029wsw.com
+2, 029xxj.com
 2, 029xxw.com
 2, 029zp.com
 2, 02a5ji7vso.com
@@ -15650,6 +15651,7 @@ routing = 1
 2, arisastar.com
 2, ark-doc-resources.cn
 2, ark301.com
+2, arkdream.top
 2, arkfeng.xyz
 2, arkfwq.com
 2, arkid.cc
@@ -16829,6 +16831,7 @@ routing = 1
 2, b71ef13941015.beer
 2, b75c5da009ac3871.com
 2, b76ad11181024.beer
+2, b7du3wmxlz.com
 2, b7e314d4810241.beer
 2, b7eeeb26810241.beer
 2, b7f3192.com
@@ -17081,6 +17084,7 @@ routing = 1
 2, baiduux.com
 2, baiduwaf.com
 2, baiduwebgame.com
+2, baidux.shop
 2, baiduxiaodai.cn
 2, baiduxiaodai.com
 2, baiduxiaoshuo.com
@@ -21776,6 +21780,7 @@ routing = 1
 2, btzgamepkg.com
 2, btzhcc.com
 2, btzthb.com
+2, bua.pp.ua
 2, bubaigei.com
 2, bubalusplus.com
 2, bubbb.com
@@ -22677,6 +22682,7 @@ routing = 1
 2, caein.com
 2, caeri-te.com
 2, caes.store
+2, caetar.com
 2, caexpo.com
 2, caexpo.org
 2, caf.so
@@ -31543,6 +31549,7 @@ routing = 1
 2, cqsfqcpj.com
 2, cqsfybjy.com
 2, cqsgczjxx.org
+2, cqshean.com
 2, cqshenou.com
 2, cqshic.com
 2, cqship.com
@@ -37790,6 +37797,7 @@ routing = 1
 2, drearry.com
 2, dreawer.com
 2, drebella.com
+2, drefine.com
 2, drgou.com
 2, drice.cc
 2, driect-jajpviewd00.com
@@ -43032,6 +43040,7 @@ routing = 1
 2, feiliao.com
 2, feilihua.com
 2, feiliks.com
+2, feilingheit.com
 2, feilixi888.com
 2, feilonglink.com
 2, feilu.cc
@@ -43281,6 +43290,7 @@ routing = 1
 2, fengmaniu.com
 2, fengmap.com
 2, fengmeng.net
+2, fengmian001.com
 2, fengmianyu.com
 2, fengmios.com
 2, fengnayun.com
@@ -44171,6 +44181,7 @@ routing = 1
 2, flora009.work
 2, florentiavillage.com
 2, flourish-fs.com
+2, flova.tv
 2, flowchemchina.com
 2, flower188.com
 2, flowerc.cn
@@ -52920,6 +52931,7 @@ routing = 1
 2, gyxx365.com
 2, gyyb.com
 2, gyycc.com
+2, gyycgkb.com
 2, gyyonyou.com
 2, gyypw.com
 2, gyyywcpx.com
@@ -62625,6 +62637,7 @@ routing = 1
 2, ice138.com
 2, iceasy.com
 2, iceaukgfe.com
+2, iceawa.com
 2, icebear.me
 2, icebound.cc
 2, icecast-ruvr.cdnvideo.ru
@@ -75398,6 +75411,7 @@ routing = 1
 2, lanin.tech
 2, lanindex.com
 2, lanjie100.com
+2, lanjiemao.com
 2, lanjingads.com
 2, lanjingbank.com
 2, lanjingbx.com
@@ -79935,6 +79949,7 @@ routing = 1
 2, lybol.com
 2, lybrowser.top
 2, lybtmy.com
+2, lybua.top
 2, lybus.com
 2, lycheer.net
 2, lyckw.com
@@ -80113,6 +80128,7 @@ routing = 1
 2, lyxinhua.com
 2, lyxltv.com
 2, lyxsjmm.com
+2, lyxx.store
 2, lyxyxx.com
 2, lyy99.com
 2, lyyapp.com
@@ -81887,6 +81903,7 @@ routing = 1
 2, meianclean.com
 2, meianjuwang.com
 2, meiaoju.com
+2, meiawards.com
 2, meiba.com
 2, meibaoapp.com
 2, meibei.com
@@ -84035,6 +84052,7 @@ routing = 1
 2, modao.ink
 2, modao.io
 2, modaoapp.cn
+2, modaobj.com
 2, modashi.net
 2, modb.cc
 2, modb.pro
@@ -86728,25 +86746,6 @@ routing = 1
 2, nengdarack.com
 2, nenggeimall.com
 2, nenghaoidc.com
-2, nengqiang.com
-2, nengrui.com
-2, nengshida.com
-2, nengshouwangluo.com
-2, nengyuanxx.com
-2, neniaowang.cn
-2, nenufm.com
-2, nenup.com
-2, neo-yiming.com
-2, neo.org
-2, neo1989.net
-2, neoap.com
-2, neobiochina.com
-2, neoclub.cn
-2, neoease.com
-2, neofaith.net
-2, neofussvr.sslcs.cdngc.net
-2, neohytung.com
-2, neoimaging.cn
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98096,6 +98095,7 @@ routing = 1
 1, 2a06:de02:58f::/48
 1, 2a06:de02:591::/48
 1, 2a06:de02:593::/48
+1, 2a06:de02:597::/48
 1, 2a06:de02:59a::/48
 1, 2a06:de02:59c::/48
 1, 2a06:de02:59e::/47
@@ -98120,6 +98120,7 @@ routing = 1
 1, 2a06:de02:606::/48
 1, 2a06:de02:60a::/48
 1, 2a06:de02:60c::/48
+1, 2a06:de02:60f::/48
 1, 2a06:de02:610::/48
 1, 2a06:de02:612::/47
 1, 2a06:de02:615::/48
@@ -98203,9 +98204,7 @@ routing = 1
 1, 2a06:de02:7ae::/47
 1, 2a06:de02:7b0::/47
 1, 2a06:de02:7b6::/47
-1, 2a06:de02:7b9::/48
-1, 2a06:de02:7ba::/47
-1, 2a06:de02:7bc::/46
+1, 2a06:de02:7b8::/45
 1, 2a06:de07:f800::/38
 1, 2a06:e881:3800::/44
 1, 2a07:4a04::/31
@@ -99610,8 +99609,7 @@ routing = 1
 1, 2a0f:1cc5:d00::/48
 1, 2a0f:1cc5:f00::/45
 1, 2a0f:1cc5:f08::/47
-1, 2a0f:1cc5:f10::/48
-1, 2a0f:1cc5:f12::/47
+1, 2a0f:1cc5:f10::/46
 1, 2a0f:1cc5:f14::/48
 1, 2a0f:1cc5:fff::/48
 1, 2a0f:1cc5:1000::/48
@@ -99628,6 +99626,7 @@ routing = 1
 1, 2a0f:1cc5:1908::/48
 1, 2a0f:1cc5:1911::/48
 1, 2a0f:1cc5:1912::/47
+1, 2a0f:1cc5:1914::/48
 1, 2a0f:1cc5:1c01::/48
 1, 2a0f:1cc5:1c02::/48
 1, 2a0f:1cc5:1c20::/48
@@ -99930,6 +99929,7 @@ routing = 1
 1, 2a14:67c3:8800::/44
 1, 2a14:67c3:9990::/44
 1, 2a14:67c3:e622::/48
+1, 2a14:6bc0::/29
 1, 2a14:7580:730::/44
 1, 2a14:7580:740::/44
 1, 2a14:7580:777::/48

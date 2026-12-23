@@ -1,12 +1,12 @@
 # NAME: MY🐲Direct
 # AUTHOR: hxl121023
 # REPO: https://github.com/hxl121023/ChinaRules
-# UPDATED: 2026-12-23
-# DOMAIN-SUFFIX: 144484
+# UPDATED: 2026-12-24
+# DOMAIN-SUFFIX: 144510
 # IP-CIDR: 8454
-# IP-CIDR6: 4807
+# IP-CIDR6: 4808
 # DOMAIN-KEYWORD: 1
-# TOTAL: 157746
+# TOTAL: 157773
 payload:
   - DOMAIN-KEYWORD,381209
   - DOMAIN-SUFFIX,0.zone
@@ -406,6 +406,7 @@ payload:
   - DOMAIN-SUFFIX,029k.com
   - DOMAIN-SUFFIX,029lvwo.com
   - DOMAIN-SUFFIX,029wsw.com
+  - DOMAIN-SUFFIX,029xxj.com
   - DOMAIN-SUFFIX,029xxw.com
   - DOMAIN-SUFFIX,029zp.com
   - DOMAIN-SUFFIX,02a5ji7vso.com
@@ -15649,6 +15650,7 @@ payload:
   - DOMAIN-SUFFIX,arisastar.com
   - DOMAIN-SUFFIX,ark-doc-resources.cn
   - DOMAIN-SUFFIX,ark301.com
+  - DOMAIN-SUFFIX,arkdream.top
   - DOMAIN-SUFFIX,arkfeng.xyz
   - DOMAIN-SUFFIX,arkfwq.com
   - DOMAIN-SUFFIX,arkid.cc
@@ -16828,6 +16830,7 @@ payload:
   - DOMAIN-SUFFIX,b71ef13941015.beer
   - DOMAIN-SUFFIX,b75c5da009ac3871.com
   - DOMAIN-SUFFIX,b76ad11181024.beer
+  - DOMAIN-SUFFIX,b7du3wmxlz.com
   - DOMAIN-SUFFIX,b7e314d4810241.beer
   - DOMAIN-SUFFIX,b7eeeb26810241.beer
   - DOMAIN-SUFFIX,b7f3192.com
@@ -17080,6 +17083,7 @@ payload:
   - DOMAIN-SUFFIX,baiduux.com
   - DOMAIN-SUFFIX,baiduwaf.com
   - DOMAIN-SUFFIX,baiduwebgame.com
+  - DOMAIN-SUFFIX,baidux.shop
   - DOMAIN-SUFFIX,baiduxiaodai.cn
   - DOMAIN-SUFFIX,baiduxiaodai.com
   - DOMAIN-SUFFIX,baiduxiaoshuo.com
@@ -21775,6 +21779,7 @@ payload:
   - DOMAIN-SUFFIX,btzgamepkg.com
   - DOMAIN-SUFFIX,btzhcc.com
   - DOMAIN-SUFFIX,btzthb.com
+  - DOMAIN-SUFFIX,bua.pp.ua
   - DOMAIN-SUFFIX,bubaigei.com
   - DOMAIN-SUFFIX,bubalusplus.com
   - DOMAIN-SUFFIX,bubbb.com
@@ -22676,6 +22681,7 @@ payload:
   - DOMAIN-SUFFIX,caein.com
   - DOMAIN-SUFFIX,caeri-te.com
   - DOMAIN-SUFFIX,caes.store
+  - DOMAIN-SUFFIX,caetar.com
   - DOMAIN-SUFFIX,caexpo.com
   - DOMAIN-SUFFIX,caexpo.org
   - DOMAIN-SUFFIX,caf.so
@@ -31542,6 +31548,7 @@ payload:
   - DOMAIN-SUFFIX,cqsfqcpj.com
   - DOMAIN-SUFFIX,cqsfybjy.com
   - DOMAIN-SUFFIX,cqsgczjxx.org
+  - DOMAIN-SUFFIX,cqshean.com
   - DOMAIN-SUFFIX,cqshenou.com
   - DOMAIN-SUFFIX,cqshic.com
   - DOMAIN-SUFFIX,cqship.com
@@ -37789,6 +37796,7 @@ payload:
   - DOMAIN-SUFFIX,drearry.com
   - DOMAIN-SUFFIX,dreawer.com
   - DOMAIN-SUFFIX,drebella.com
+  - DOMAIN-SUFFIX,drefine.com
   - DOMAIN-SUFFIX,drgou.com
   - DOMAIN-SUFFIX,drice.cc
   - DOMAIN-SUFFIX,driect-jajpviewd00.com
@@ -43031,6 +43039,7 @@ payload:
   - DOMAIN-SUFFIX,feiliao.com
   - DOMAIN-SUFFIX,feilihua.com
   - DOMAIN-SUFFIX,feiliks.com
+  - DOMAIN-SUFFIX,feilingheit.com
   - DOMAIN-SUFFIX,feilixi888.com
   - DOMAIN-SUFFIX,feilonglink.com
   - DOMAIN-SUFFIX,feilu.cc
@@ -43280,6 +43289,7 @@ payload:
   - DOMAIN-SUFFIX,fengmaniu.com
   - DOMAIN-SUFFIX,fengmap.com
   - DOMAIN-SUFFIX,fengmeng.net
+  - DOMAIN-SUFFIX,fengmian001.com
   - DOMAIN-SUFFIX,fengmianyu.com
   - DOMAIN-SUFFIX,fengmios.com
   - DOMAIN-SUFFIX,fengnayun.com
@@ -44170,6 +44180,7 @@ payload:
   - DOMAIN-SUFFIX,flora009.work
   - DOMAIN-SUFFIX,florentiavillage.com
   - DOMAIN-SUFFIX,flourish-fs.com
+  - DOMAIN-SUFFIX,flova.tv
   - DOMAIN-SUFFIX,flowchemchina.com
   - DOMAIN-SUFFIX,flower188.com
   - DOMAIN-SUFFIX,flowerc.cn
@@ -52919,6 +52930,7 @@ payload:
   - DOMAIN-SUFFIX,gyxx365.com
   - DOMAIN-SUFFIX,gyyb.com
   - DOMAIN-SUFFIX,gyycc.com
+  - DOMAIN-SUFFIX,gyycgkb.com
   - DOMAIN-SUFFIX,gyyonyou.com
   - DOMAIN-SUFFIX,gyypw.com
   - DOMAIN-SUFFIX,gyyywcpx.com
@@ -62624,6 +62636,7 @@ payload:
   - DOMAIN-SUFFIX,ice138.com
   - DOMAIN-SUFFIX,iceasy.com
   - DOMAIN-SUFFIX,iceaukgfe.com
+  - DOMAIN-SUFFIX,iceawa.com
   - DOMAIN-SUFFIX,icebear.me
   - DOMAIN-SUFFIX,icebound.cc
   - DOMAIN-SUFFIX,icecast-ruvr.cdnvideo.ru
@@ -75397,6 +75410,7 @@ payload:
   - DOMAIN-SUFFIX,lanin.tech
   - DOMAIN-SUFFIX,lanindex.com
   - DOMAIN-SUFFIX,lanjie100.com
+  - DOMAIN-SUFFIX,lanjiemao.com
   - DOMAIN-SUFFIX,lanjingads.com
   - DOMAIN-SUFFIX,lanjingbank.com
   - DOMAIN-SUFFIX,lanjingbx.com
@@ -79934,6 +79948,7 @@ payload:
   - DOMAIN-SUFFIX,lybol.com
   - DOMAIN-SUFFIX,lybrowser.top
   - DOMAIN-SUFFIX,lybtmy.com
+  - DOMAIN-SUFFIX,lybua.top
   - DOMAIN-SUFFIX,lybus.com
   - DOMAIN-SUFFIX,lycheer.net
   - DOMAIN-SUFFIX,lyckw.com
@@ -80112,6 +80127,7 @@ payload:
   - DOMAIN-SUFFIX,lyxinhua.com
   - DOMAIN-SUFFIX,lyxltv.com
   - DOMAIN-SUFFIX,lyxsjmm.com
+  - DOMAIN-SUFFIX,lyxx.store
   - DOMAIN-SUFFIX,lyxyxx.com
   - DOMAIN-SUFFIX,lyy99.com
   - DOMAIN-SUFFIX,lyyapp.com
@@ -81886,6 +81902,7 @@ payload:
   - DOMAIN-SUFFIX,meianclean.com
   - DOMAIN-SUFFIX,meianjuwang.com
   - DOMAIN-SUFFIX,meiaoju.com
+  - DOMAIN-SUFFIX,meiawards.com
   - DOMAIN-SUFFIX,meiba.com
   - DOMAIN-SUFFIX,meibaoapp.com
   - DOMAIN-SUFFIX,meibei.com
@@ -84034,6 +84051,7 @@ payload:
   - DOMAIN-SUFFIX,modao.ink
   - DOMAIN-SUFFIX,modao.io
   - DOMAIN-SUFFIX,modaoapp.cn
+  - DOMAIN-SUFFIX,modaobj.com
   - DOMAIN-SUFFIX,modashi.net
   - DOMAIN-SUFFIX,modb.cc
   - DOMAIN-SUFFIX,modb.pro
@@ -94933,6 +94951,7 @@ payload:
   - DOMAIN-SUFFIX,qianlimafile.com
   - DOMAIN-SUFFIX,qianlimazb.com
   - DOMAIN-SUFFIX,qianlinkj.com
+  - DOMAIN-SUFFIX,qianliu.com
   - DOMAIN-SUFFIX,qianlong.com
   - DOMAIN-SUFFIX,qianluxiaoshuo.com
   - DOMAIN-SUFFIX,qianmaidao.com
@@ -97343,6 +97362,7 @@ payload:
   - DOMAIN-SUFFIX,qushixi.net
   - DOMAIN-SUFFIX,qushoumiao.com
   - DOMAIN-SUFFIX,qushuimengyi.com
+  - DOMAIN-SUFFIX,qushuiyin.ink
   - DOMAIN-SUFFIX,qushuiying.net
   - DOMAIN-SUFFIX,qutaiwan.com
   - DOMAIN-SUFFIX,qutanme.com
@@ -100594,6 +100614,7 @@ payload:
   - DOMAIN-SUFFIX,sanyhi.com
   - DOMAIN-SUFFIX,sanyichemical.com
   - DOMAIN-SUFFIX,sanyipos.com
+  - DOMAIN-SUFFIX,sanyjp.com
   - DOMAIN-SUFFIX,sanykj.com
   - DOMAIN-SUFFIX,sanyouco.com
   - DOMAIN-SUFFIX,sanyoumed.com
@@ -109913,6 +109934,7 @@ payload:
   - DOMAIN-SUFFIX,sxjntech.com
   - DOMAIN-SUFFIX,sxjtyhjt.com
   - DOMAIN-SUFFIX,sxjwlz7c.com
+  - DOMAIN-SUFFIX,sxjx.fun
   - DOMAIN-SUFFIX,sxjxsc0.org
   - DOMAIN-SUFFIX,sxjybk.com
   - DOMAIN-SUFFIX,sxjyxh.com
@@ -118510,6 +118532,7 @@ payload:
   - DOMAIN-SUFFIX,uqipower.com
   - DOMAIN-SUFFIX,uqite.com
   - DOMAIN-SUFFIX,uqitong.com
+  - DOMAIN-SUFFIX,uqitong.top
   - DOMAIN-SUFFIX,uqmgian.com
   - DOMAIN-SUFFIX,uqqoutfmy.com
   - DOMAIN-SUFFIX,uqrczvixz.com
@@ -127639,6 +127662,7 @@ payload:
   - DOMAIN-SUFFIX,xiaokjwl.com
   - DOMAIN-SUFFIX,xiaokjwl66.com
   - DOMAIN-SUFFIX,xiaokuai.com
+  - DOMAIN-SUFFIX,xiaokuaicdn.com
   - DOMAIN-SUFFIX,xiaokuihua.net
   - DOMAIN-SUFFIX,xiaokusha.com
   - DOMAIN-SUFFIX,xiaokuyouxue.com
@@ -130072,6 +130096,7 @@ payload:
   - DOMAIN-SUFFIX,xmcx.net
   - DOMAIN-SUFFIX,xmcxytfza.com
   - DOMAIN-SUFFIX,xmcy.com
+  - DOMAIN-SUFFIX,xmcys.top
   - DOMAIN-SUFFIX,xmdh.com
   - DOMAIN-SUFFIX,xmearth.online
   - DOMAIN-SUFFIX,xmeasygo.com
@@ -137064,6 +137089,7 @@ payload:
   - DOMAIN-SUFFIX,yujunjie.com
   - DOMAIN-SUFFIX,yujunren.com
   - DOMAIN-SUFFIX,yukaidi.com
+  - DOMAIN-SUFFIX,yukaidi.top
   - DOMAIN-SUFFIX,yukaiprecision.com
   - DOMAIN-SUFFIX,yukeinfo.com
   - DOMAIN-SUFFIX,yuketang.cn
@@ -155842,6 +155868,7 @@ payload:
   - IP-CIDR6,2a06:de02:58f::/48,no-resolve
   - IP-CIDR6,2a06:de02:591::/48,no-resolve
   - IP-CIDR6,2a06:de02:593::/48,no-resolve
+  - IP-CIDR6,2a06:de02:597::/48,no-resolve
   - IP-CIDR6,2a06:de02:59a::/48,no-resolve
   - IP-CIDR6,2a06:de02:59c::/48,no-resolve
   - IP-CIDR6,2a06:de02:59e::/47,no-resolve
@@ -155866,6 +155893,7 @@ payload:
   - IP-CIDR6,2a06:de02:606::/48,no-resolve
   - IP-CIDR6,2a06:de02:60a::/48,no-resolve
   - IP-CIDR6,2a06:de02:60c::/48,no-resolve
+  - IP-CIDR6,2a06:de02:60f::/48,no-resolve
   - IP-CIDR6,2a06:de02:610::/48,no-resolve
   - IP-CIDR6,2a06:de02:612::/47,no-resolve
   - IP-CIDR6,2a06:de02:615::/48,no-resolve
@@ -155949,9 +155977,7 @@ payload:
   - IP-CIDR6,2a06:de02:7ae::/47,no-resolve
   - IP-CIDR6,2a06:de02:7b0::/47,no-resolve
   - IP-CIDR6,2a06:de02:7b6::/47,no-resolve
-  - IP-CIDR6,2a06:de02:7b9::/48,no-resolve
-  - IP-CIDR6,2a06:de02:7ba::/47,no-resolve
-  - IP-CIDR6,2a06:de02:7bc::/46,no-resolve
+  - IP-CIDR6,2a06:de02:7b8::/45,no-resolve
   - IP-CIDR6,2a06:de07:f800::/38,no-resolve
   - IP-CIDR6,2a06:e881:3800::/44,no-resolve
   - IP-CIDR6,2a07:4a04::/31,no-resolve
@@ -157356,8 +157382,7 @@ payload:
   - IP-CIDR6,2a0f:1cc5:d00::/48,no-resolve
   - IP-CIDR6,2a0f:1cc5:f00::/45,no-resolve
   - IP-CIDR6,2a0f:1cc5:f08::/47,no-resolve
-  - IP-CIDR6,2a0f:1cc5:f10::/48,no-resolve
-  - IP-CIDR6,2a0f:1cc5:f12::/47,no-resolve
+  - IP-CIDR6,2a0f:1cc5:f10::/46,no-resolve
   - IP-CIDR6,2a0f:1cc5:f14::/48,no-resolve
   - IP-CIDR6,2a0f:1cc5:fff::/48,no-resolve
   - IP-CIDR6,2a0f:1cc5:1000::/48,no-resolve
@@ -157374,6 +157399,7 @@ payload:
   - IP-CIDR6,2a0f:1cc5:1908::/48,no-resolve
   - IP-CIDR6,2a0f:1cc5:1911::/48,no-resolve
   - IP-CIDR6,2a0f:1cc5:1912::/47,no-resolve
+  - IP-CIDR6,2a0f:1cc5:1914::/48,no-resolve
   - IP-CIDR6,2a0f:1cc5:1c01::/48,no-resolve
   - IP-CIDR6,2a0f:1cc5:1c02::/48,no-resolve
   - IP-CIDR6,2a0f:1cc5:1c20::/48,no-resolve
@@ -157676,6 +157702,7 @@ payload:
   - IP-CIDR6,2a14:67c3:8800::/44,no-resolve
   - IP-CIDR6,2a14:67c3:9990::/44,no-resolve
   - IP-CIDR6,2a14:67c3:e622::/48,no-resolve
+  - IP-CIDR6,2a14:6bc0::/29,no-resolve
   - IP-CIDR6,2a14:7580:730::/44,no-resolve
   - IP-CIDR6,2a14:7580:740::/44,no-resolve
   - IP-CIDR6,2a14:7580:777::/48,no-resolve
