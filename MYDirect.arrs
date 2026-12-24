@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-24
+# UPDATED: 2026-12-25
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -10484,6 +10484,7 @@ routing = 1
 2, 950901.com
 2, 95095.com
 2, 950c6df3c6ee90b1.com
+2, 950k835945.cc
 2, 95105105.com
 2, 95105369.com
 2, 95105555.com
@@ -13107,6 +13108,7 @@ routing = 1
 2, aimeizhi.net
 2, aimengang.com
 2, aimergroup.com
+2, aimes-soft.com
 2, aimeter.com
 2, aimgc.cn
 2, aimgroupcn.com
@@ -25649,6 +25651,7 @@ routing = 1
 2, chelink.com
 2, chellex.com
 2, chelun.com
+2, chem-99.com
 2, chem-stone.com
 2, chem17.com
 2, chem234.com
@@ -54517,6 +54520,7 @@ routing = 1
 2, haoayi.xyz
 2, haobangni.com
 2, haobangscm.com
+2, haobird.site
 2, haobtc.com
 2, haocai.com
 2, haocaiqi.net
@@ -55639,6 +55643,7 @@ routing = 1
 2, hddgood.com
 2, hddlion.com
 2, hddolby.com
+2, hddtool.com
 2, hddznet.com
 2, hdedu.com
 2, hdeexpo.com
@@ -81113,6 +81118,7 @@ routing = 1
 2, maoyingaipu.com
 2, maoyouxi.com
 2, maoyt.com
+2, maoyumeng.club
 2, maoyun.com
 2, maoyun.tv
 2, maoyuncloud.cn
@@ -83870,6 +83876,7 @@ routing = 1
 2, mmkkiivv.com
 2, mmkwivema.com
 2, mmlessin.com
+2, mmlinux.com
 2, mmllllasjd.com
 2, mmmglobalgroup.com
 2, mmmmmmm.com
@@ -86730,22 +86737,6 @@ routing = 1
 2, nelson-textiles.com
 2, neluanwang.cn
 2, nelumbosp.com
-2, neluwang.cn
-2, nelvwang.cn
-2, nemingwang.cn
-2, nemiwang.cn
-2, nemowang.cn
-2, nemuwang.cn
-2, nenaiwang.cn
-2, nenangwang.cn
-2, neneiwang.cn
-2, nenengwang.cn
-2, nenenwang.cn
-2, nengapp.com
-2, nengchengyikang.com
-2, nengdarack.com
-2, nenggeimall.com
-2, nenghaoidc.com
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -91673,7 +91664,7 @@ routing = 1
 0, 137.59.59.0/24
 0, 137.59.88.0/22
 0, 138.32.244.0/24
-0, 138.113.16.0/24
+0, 138.113.16.0/23
 0, 138.113.30.0/24
 0, 138.113.40.0/24
 0, 138.113.59.0/24
@@ -96796,7 +96787,7 @@ routing = 1
 1, 2404:2280:316::/47
 1, 2404:2280:318::/46
 1, 2404:2280:31c::/48
-1, 2404:2280:321::/48
+1, 2404:2280:320::/47
 1, 2404:2280:323::/48
 1, 2404:2280:324::/48
 1, 2404:2280:326::/48
@@ -98112,6 +98103,7 @@ routing = 1
 1, 2a06:de02:5b5::/48
 1, 2a06:de02:5b8::/48
 1, 2a06:de02:5ba::/47
+1, 2a06:de02:5bd::/48
 1, 2a06:de02:5bf::/48
 1, 2a06:de02:5f7::/48
 1, 2a06:de02:600::/48
@@ -98131,6 +98123,7 @@ routing = 1
 1, 2a06:de02:61f::/48
 1, 2a06:de02:623::/48
 1, 2a06:de02:625::/48
+1, 2a06:de02:626::/48
 1, 2a06:de02:628::/48
 1, 2a06:de02:62a::/48
 1, 2a06:de02:630::/46
@@ -98159,7 +98152,7 @@ routing = 1
 1, 2a06:de02:66b::/48
 1, 2a06:de02:66c::/47
 1, 2a06:de02:66f::/48
-1, 2a06:de02:671::/48
+1, 2a06:de02:670::/47
 1, 2a06:de02:673::/48
 1, 2a06:de02:676::/47
 1, 2a06:de02:679::/48
@@ -98190,7 +98183,7 @@ routing = 1
 1, 2a06:de02:785::/48
 1, 2a06:de02:786::/48
 1, 2a06:de02:788::/46
-1, 2a06:de02:78d::/48
+1, 2a06:de02:78c::/47
 1, 2a06:de02:78e::/48
 1, 2a06:de02:794::/47
 1, 2a06:de02:798::/46
@@ -98207,7 +98200,7 @@ routing = 1
 1, 2a06:de02:7b8::/45
 1, 2a06:de07:f800::/38
 1, 2a06:e881:3800::/44
-1, 2a07:4a04::/31
+1, 2a07:4a04::/30
 1, 2a07:54c1:2200::/40
 1, 2a07:db86:5c00::/38
 1, 2a07:e000:20::/44
@@ -99596,6 +99589,8 @@ routing = 1
 1, 2a0f:1cc5:140::/44
 1, 2a0f:1cc5:170::/44
 1, 2a0f:1cc5:300::/40
+1, 2a0f:1cc5:500::/48
+1, 2a0f:1cc5:502::/48
 1, 2a0f:1cc5:601::/48
 1, 2a0f:1cc5:603::/48
 1, 2a0f:1cc5:620::/48
@@ -99862,6 +99857,7 @@ routing = 1
 1, 2a13:e5c0:ee02::/48
 1, 2a14:7c0:5103::/48
 1, 2a14:4380::/32
+1, 2a14:4382::/31
 1, 2a14:4c41::/32
 1, 2a14:5f00::/29
 1, 2a14:6782:1000::/36
@@ -99962,7 +99958,11 @@ routing = 1
 1, 2a14:7581:5b40::/48
 1, 2a14:7581:5b80::/46
 1, 2a14:7581:5b84::/48
+1, 2a14:7583:8f10::/48
+1, 2a14:7583:8f20::/48
 1, 2a14:7583:e900::/48
+1, 2a14:7583:e99e::/48
+1, 2a14:7583:efb2::/48
 1, 2a14:7583:efe7::/48
 1, 2a14:7583:f220::/43
 1, 2a14:7583:f240::/42
