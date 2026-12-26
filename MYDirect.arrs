@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-26
+# UPDATED: 2026-12-27
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -5672,6 +5672,7 @@ routing = 1
 2, 4a9.cn
 2, 4abb.com
 2, 4ading.com
+2, 4ae8xsq18s.com
 2, 4anet.com
 2, 4anovel.cn
 2, 4apx.com
@@ -9815,6 +9816,7 @@ routing = 1
 2, 8gn2i0i5fc.com
 2, 8gov.com
 2, 8gui.com
+2, 8gynq2b.cc
 2, 8gyu.com
 2, 8h15725mm7.com
 2, 8h87c8.cn
@@ -22478,6 +22480,7 @@ routing = 1
 2, c2vl.com
 2, c30f.com
 2, c30tu.cn
+2, c31lyi3.cc
 2, c360dn.com
 2, c369a0f0611031.beer
 2, c3806.com
@@ -28179,6 +28182,7 @@ routing = 1
 2, ciweimao.com
 2, ciweishixi.com
 2, ciweiyuedui.com
+2, ciweiyunyin.com
 2, ciwong.com
 2, ciwong.net
 2, ciwork.net
@@ -40999,6 +41003,7 @@ routing = 1
 2, epower.cn
 2, eprcw.com
 2, eprezi.com
+2, eprintsw.com
 2, eps-tigermed.com
 2, epsea.com
 2, epstsoft.com
@@ -45882,6 +45887,7 @@ routing = 1
 2, g74.com
 2, g768r.com
 2, g7c3wqc.cc
+2, g7w02h305n.com
 2, g80mx.com
 2, g82o.cn
 2, g89n.com
@@ -78638,6 +78644,7 @@ routing = 1
 2, locvps.com
 2, locvps.net
 2, lodashjs.com
+2, lodey15i1c6ia4k145h7.com
 2, lodop.net
 2, loexu.com
 2, loftcn.com
@@ -86720,16 +86727,6 @@ routing = 1
 2, nejuanwang.cn
 2, nejuwang.cn
 2, neko.pub
-2, nekoarch.cc
-2, nekoday.com
-2, nekuanwang.cn
-2, nekuwang.cn
-2, nel-cisp.cn
-2, nelanwang.cn
-2, nelcisp.cn
-2, nelcisp.com
-2, nelcisp.net
-2, neldtv.cn
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98173,6 +98170,7 @@ routing = 1
 1, 2a06:de02:727::/48
 1, 2a06:de02:728::/48
 1, 2a06:de02:72a::/48
+1, 2a06:de02:72c::/48
 1, 2a06:de02:72e::/47
 1, 2a06:de02:732::/48
 1, 2a06:de02:73c::/46
@@ -99958,8 +99956,10 @@ routing = 1
 1, 2a14:7581:5b80::/46
 1, 2a14:7581:5b84::/48
 1, 2a14:7583:8f10::/48
-1, 2a14:7583:8f20::/48
+1, 2a14:7583:8f20::/47
 1, 2a14:7583:8f23::/48
+1, 2a14:7583:8f41::/48
+1, 2a14:7583:8f42::/48
 1, 2a14:7583:e900::/48
 1, 2a14:7583:e99e::/48
 1, 2a14:7583:efb2::/48

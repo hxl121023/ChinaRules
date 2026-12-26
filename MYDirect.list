@@ -1,8 +1,8 @@
 # NAME: MY🐲Direct (Surge)
 # GENERATED-FOR: Surge RULE-SET
 # SOURCE: ChinaRules MYDirect.arrs + MYDirect2.arrs
-# UPDATED: 2026-12-26
-# RULES: 157804
+# UPDATED: 2026-12-27
+# RULES: 157817
 DOMAIN-KEYWORD,381209
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
@@ -5666,6 +5666,7 @@ DOMAIN-SUFFIX,4a8.cn
 DOMAIN-SUFFIX,4a9.cn
 DOMAIN-SUFFIX,4abb.com
 DOMAIN-SUFFIX,4ading.com
+DOMAIN-SUFFIX,4ae8xsq18s.com
 DOMAIN-SUFFIX,4anet.com
 DOMAIN-SUFFIX,4anovel.cn
 DOMAIN-SUFFIX,4apx.com
@@ -9809,6 +9810,7 @@ DOMAIN-SUFFIX,8gl.com
 DOMAIN-SUFFIX,8gn2i0i5fc.com
 DOMAIN-SUFFIX,8gov.com
 DOMAIN-SUFFIX,8gui.com
+DOMAIN-SUFFIX,8gynq2b.cc
 DOMAIN-SUFFIX,8gyu.com
 DOMAIN-SUFFIX,8h15725mm7.com
 DOMAIN-SUFFIX,8h87c8.cn
@@ -22472,6 +22474,7 @@ DOMAIN-SUFFIX,c2h4.org
 DOMAIN-SUFFIX,c2vl.com
 DOMAIN-SUFFIX,c30f.com
 DOMAIN-SUFFIX,c30tu.cn
+DOMAIN-SUFFIX,c31lyi3.cc
 DOMAIN-SUFFIX,c360dn.com
 DOMAIN-SUFFIX,c369a0f0611031.beer
 DOMAIN-SUFFIX,c3806.com
@@ -28173,6 +28176,7 @@ DOMAIN-SUFFIX,ciwei.net
 DOMAIN-SUFFIX,ciweimao.com
 DOMAIN-SUFFIX,ciweishixi.com
 DOMAIN-SUFFIX,ciweiyuedui.com
+DOMAIN-SUFFIX,ciweiyunyin.com
 DOMAIN-SUFFIX,ciwong.com
 DOMAIN-SUFFIX,ciwong.net
 DOMAIN-SUFFIX,ciwork.net
@@ -40993,6 +40997,7 @@ DOMAIN-SUFFIX,eportyun.com
 DOMAIN-SUFFIX,epower.cn
 DOMAIN-SUFFIX,eprcw.com
 DOMAIN-SUFFIX,eprezi.com
+DOMAIN-SUFFIX,eprintsw.com
 DOMAIN-SUFFIX,eps-tigermed.com
 DOMAIN-SUFFIX,epsea.com
 DOMAIN-SUFFIX,epstsoft.com
@@ -45876,6 +45881,7 @@ DOMAIN-SUFFIX,g6yhx.com
 DOMAIN-SUFFIX,g74.com
 DOMAIN-SUFFIX,g768r.com
 DOMAIN-SUFFIX,g7c3wqc.cc
+DOMAIN-SUFFIX,g7w02h305n.com
 DOMAIN-SUFFIX,g80mx.com
 DOMAIN-SUFFIX,g82o.cn
 DOMAIN-SUFFIX,g89n.com
@@ -78632,6 +78638,7 @@ DOMAIN-SUFFIX,loctek.com
 DOMAIN-SUFFIX,locvps.com
 DOMAIN-SUFFIX,locvps.net
 DOMAIN-SUFFIX,lodashjs.com
+DOMAIN-SUFFIX,lodey15i1c6ia4k145h7.com
 DOMAIN-SUFFIX,lodop.net
 DOMAIN-SUFFIX,loexu.com
 DOMAIN-SUFFIX,loftcn.com
@@ -89703,6 +89710,7 @@ DOMAIN-SUFFIX,oi-wiki.org
 DOMAIN-SUFFIX,oi3g.com
 DOMAIN-SUFFIX,oiapi.net
 DOMAIN-SUFFIX,oiaqye7985.com
+DOMAIN-SUFFIX,oibpawormg.com
 DOMAIN-SUFFIX,oicat.com
 DOMAIN-SUFFIX,oicp.io
 DOMAIN-SUFFIX,oicp.net
@@ -90995,6 +91003,7 @@ DOMAIN-SUFFIX,own75.com
 DOMAIN-SUFFIX,owo.cab
 DOMAIN-SUFFIX,owocloud.net
 DOMAIN-SUFFIX,owoit.com
+DOMAIN-SUFFIX,owpey1jjvm.com
 DOMAIN-SUFFIX,owseals.com
 DOMAIN-SUFFIX,owsgo.com
 DOMAIN-SUFFIX,owspace.com
@@ -107567,6 +107576,7 @@ DOMAIN-SUFFIX,songtsam.com
 DOMAIN-SUFFIX,songwo888.com
 DOMAIN-SUFFIX,songxiaocai.com
 DOMAIN-SUFFIX,songxiaojin.com
+DOMAIN-SUFFIX,songxichen.com
 DOMAIN-SUFFIX,songxing.net
 DOMAIN-SUFFIX,songyang.net
 DOMAIN-SUFFIX,songyangcn.com
@@ -108600,7 +108610,6 @@ DOMAIN-SUFFIX,statau.cn
 DOMAIN-SUFFIX,statau.net
 DOMAIN-SUFFIX,stateioc.cn
 DOMAIN-SUFFIX,static.cdnetworks.com
-DOMAIN-SUFFIX,static.eprintsw.com
 DOMAIN-SUFFIX,static.gc.apple.com
 DOMAIN-SUFFIX,static163.net
 DOMAIN-SUFFIX,staticaa.com
@@ -133609,6 +133618,7 @@ DOMAIN-SUFFIX,yh-test.com
 DOMAIN-SUFFIX,yh.cn
 DOMAIN-SUFFIX,yh0.com
 DOMAIN-SUFFIX,yh2000.com
+DOMAIN-SUFFIX,yh29228.com
 DOMAIN-SUFFIX,yh29798.com
 DOMAIN-SUFFIX,yh31.com
 DOMAIN-SUFFIX,yh598.com
@@ -155943,6 +155953,7 @@ IP-CIDR6,2a06:de02:724::/47,no-resolve
 IP-CIDR6,2a06:de02:727::/48,no-resolve
 IP-CIDR6,2a06:de02:728::/48,no-resolve
 IP-CIDR6,2a06:de02:72a::/48,no-resolve
+IP-CIDR6,2a06:de02:72c::/48,no-resolve
 IP-CIDR6,2a06:de02:72e::/47,no-resolve
 IP-CIDR6,2a06:de02:732::/48,no-resolve
 IP-CIDR6,2a06:de02:73c::/46,no-resolve
@@ -157727,8 +157738,10 @@ IP-CIDR6,2a14:7581:bcd::/48,no-resolve
 IP-CIDR6,2a14:7581:f5e::/47,no-resolve
 IP-CIDR6,2a14:7581:ffb::/48,no-resolve
 IP-CIDR6,2a14:7583:8f10::/48,no-resolve
-IP-CIDR6,2a14:7583:8f20::/48,no-resolve
+IP-CIDR6,2a14:7583:8f20::/47,no-resolve
 IP-CIDR6,2a14:7583:8f23::/48,no-resolve
+IP-CIDR6,2a14:7583:8f41::/48,no-resolve
+IP-CIDR6,2a14:7583:8f42::/48,no-resolve
 IP-CIDR6,2a14:7583:e900::/48,no-resolve
 IP-CIDR6,2a14:7583:e99e::/48,no-resolve
 IP-CIDR6,2a14:7583:efb2::/48,no-resolve
