@@ -1,12 +1,12 @@
 # NAME: MY🐲Direct
 # AUTHOR: hxl121023
 # REPO: https://github.com/hxl121023/ChinaRules
-# UPDATED: 2026-12-27
-# DOMAIN-SUFFIX: 144535
+# UPDATED: 2026-12-28
+# DOMAIN-SUFFIX: 144511
 # IP-CIDR: 8458
-# IP-CIDR6: 4823
+# IP-CIDR6: 4825
 # DOMAIN-KEYWORD: 1
-# TOTAL: 157817
+# TOTAL: 157795
 payload:
   - DOMAIN-KEYWORD,381209
   - DOMAIN-SUFFIX,0.zone
@@ -5901,6 +5901,7 @@ payload:
   - DOMAIN-SUFFIX,51106.cn
   - DOMAIN-SUFFIX,51110.com
   - DOMAIN-SUFFIX,51119.com
+  - DOMAIN-SUFFIX,51151.casacam.net
   - DOMAIN-SUFFIX,5117.com
   - DOMAIN-SUFFIX,511718.com
   - DOMAIN-SUFFIX,5117sell.com
@@ -16733,10 +16734,6 @@ payload:
   - DOMAIN-SUFFIX,azure.cc
   - DOMAIN-SUFFIX,azureflame.cloud
   - DOMAIN-SUFFIX,azureflying.com
-  - DOMAIN-SUFFIX,azuremigrate.download.prss.microsoft.com
-  - DOMAIN-SUFFIX,azuremigratetest.download.prss.microsoft.com
-  - DOMAIN-SUFFIX,azurestackhub.download.prss.microsoft.com
-  - DOMAIN-SUFFIX,azurestackhubuat.download.prss.microsoft.com
   - DOMAIN-SUFFIX,azuretouch.net
   - DOMAIN-SUFFIX,azureyun.com
   - DOMAIN-SUFFIX,azurpromilia.com
@@ -23382,7 +23379,6 @@ payload:
   - DOMAIN-SUFFIX,cbdcloud.cn
   - DOMAIN-SUFFIX,cbdcn.com
   - DOMAIN-SUFFIX,cbdio.com
-  - DOMAIN-SUFFIX,cbdstest.download.prss.microsoft.com
   - DOMAIN-SUFFIX,cbdz13.com
   - DOMAIN-SUFFIX,cbe21.com
   - DOMAIN-SUFFIX,cbea.com
@@ -30513,8 +30509,6 @@ payload:
   - DOMAIN-SUFFIX,colineapp.com
   - DOMAIN-SUFFIX,colinker.com
   - DOMAIN-SUFFIX,colipu.com
-  - DOMAIN-SUFFIX,collaborate.download.prss.microsoft.com
-  - DOMAIN-SUFFIX,collaborateppe.download.prss.microsoft.com
   - DOMAIN-SUFFIX,collect-med.com
   - DOMAIN-SUFFIX,college-ing.com
   - DOMAIN-SUFFIX,college.cn
@@ -37618,10 +37612,13 @@ payload:
   - DOMAIN-SUFFIX,download.jetbrains.com
   - DOMAIN-SUFFIX,download.microsoft.com
   - DOMAIN-SUFFIX,download.mlcc.google.com
+  - DOMAIN-SUFFIX,download.parallels.cn
+  - DOMAIN-SUFFIX,download.prss.microsoft.com
   - DOMAIN-SUFFIX,download.tensorflow.google.com
   - DOMAIN-SUFFIX,download.visualstudio.microsoft.com
   - DOMAIN-SUFFIX,download.windowsupdate.com
   - DOMAIN-SUFFIX,downloads.ltd
+  - DOMAIN-SUFFIX,downloads.prss.microsoft.com
   - DOMAIN-SUFFIX,downok.com
   - DOMAIN-SUFFIX,downos.com
   - DOMAIN-SUFFIX,downpp.com
@@ -37796,8 +37793,6 @@ payload:
   - DOMAIN-SUFFIX,dreams-travel.com
   - DOMAIN-SUFFIX,dreamshell.cc
   - DOMAIN-SUFFIX,dreamsmart.com
-  - DOMAIN-SUFFIX,dreamspark.download.prss.microsoft.com
-  - DOMAIN-SUFFIX,dreamsparkuat.download.prss.microsoft.com
   - DOMAIN-SUFFIX,dreamsxr.com
   - DOMAIN-SUFFIX,dreamxr.com
   - DOMAIN-SUFFIX,drearry.com
@@ -65471,8 +65466,6 @@ payload:
   - DOMAIN-SUFFIX,it9g.com
   - DOMAIN-SUFFIX,ita-alliance.com
   - DOMAIN-SUFFIX,itab.link
-  - DOMAIN-SUFFIX,itacademy.download.prss.microsoft.com
-  - DOMAIN-SUFFIX,itacademyuat.download.prss.microsoft.com
   - DOMAIN-SUFFIX,itaconicacid.com
   - DOMAIN-SUFFIX,itaic.org
   - DOMAIN-SUFFIX,itailai.com
@@ -75966,6 +75959,7 @@ payload:
   - DOMAIN-SUFFIX,lckfb.com
   - DOMAIN-SUFFIX,lckiss.com
   - DOMAIN-SUFFIX,lckkc.com
+  - DOMAIN-SUFFIX,lckmzx.com
   - DOMAIN-SUFFIX,lclawyer.net
   - DOMAIN-SUFFIX,lcloudcdn.com
   - DOMAIN-SUFFIX,lcmhbl.com
@@ -76720,7 +76714,6 @@ payload:
   - DOMAIN-SUFFIX,lewenxsw.com
   - DOMAIN-SUFFIX,lewifi.com
   - DOMAIN-SUFFIX,lewl88.com
-  - DOMAIN-SUFFIX,lex.download.prss.microsoft.com
   - DOMAIN-SUFFIX,lexar.com
   - DOMAIN-SUFFIX,lexed.org
   - DOMAIN-SUFFIX,lexfi.cn
@@ -76739,7 +76732,6 @@ payload:
   - DOMAIN-SUFFIX,lexinrongdan.com
   - DOMAIN-SUFFIX,lexmind.cn
   - DOMAIN-SUFFIX,lexoncloud.net
-  - DOMAIN-SUFFIX,lexuat.download.prss.microsoft.com
   - DOMAIN-SUFFIX,lexue-cloud.com
   - DOMAIN-SUFFIX,lexue.com
   - DOMAIN-SUFFIX,lexueke.cn
@@ -77415,6 +77407,7 @@ payload:
   - DOMAIN-SUFFIX,likingfit.com
   - DOMAIN-SUFFIX,likli.chat
   - DOMAIN-SUFFIX,likli.net
+  - DOMAIN-SUFFIX,likun.im
   - DOMAIN-SUFFIX,likuso.com
   - DOMAIN-SUFFIX,lilacbbs.com
   - DOMAIN-SUFFIX,lilaigroup.com
@@ -81508,7 +81501,6 @@ payload:
   - DOMAIN-SUFFIX,mbmdstalk.cn
   - DOMAIN-SUFFIX,mbo-china.com
   - DOMAIN-SUFFIX,mbokee.com
-  - DOMAIN-SUFFIX,mbs.download.prss.microsoft.com
   - DOMAIN-SUFFIX,mbsifu.com
   - DOMAIN-SUFFIX,mbti16cc.com
   - DOMAIN-SUFFIX,mbtibuilding.com
@@ -82473,6 +82465,7 @@ payload:
   - DOMAIN-SUFFIX,mesu-china.apple.com.akadns.net
   - DOMAIN-SUFFIX,mesu.apple.com
   - DOMAIN-SUFFIX,meta-card.cn
+  - DOMAIN-SUFFIX,meta-huanxuan.com
   - DOMAIN-SUFFIX,meta-stone.com
   - DOMAIN-SUFFIX,meta-verse.co
   - DOMAIN-SUFFIX,meta-xuantan.com
@@ -84683,9 +84676,6 @@ payload:
   - DOMAIN-SUFFIX,mpkns.top
   - DOMAIN-SUFFIX,mpmc-china.com
   - DOMAIN-SUFFIX,mpmw.com
-  - DOMAIN-SUFFIX,mpnbenefits.download.prss.microsoft.com
-  - DOMAIN-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com
-  - DOMAIN-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com
   - DOMAIN-SUFFIX,mpoa.vip
   - DOMAIN-SUFFIX,mpopkart.com
   - DOMAIN-SUFFIX,mps.live
@@ -84812,13 +84802,11 @@ payload:
   - DOMAIN-SUFFIX,msditcn.cn
   - DOMAIN-SUFFIX,msdkpass.com
   - DOMAIN-SUFFIX,msdmanuals.cn
-  - DOMAIN-SUFFIX,msdn.download.prss.microsoft.com
   - DOMAIN-SUFFIX,msdnwogaosuni.com
   - DOMAIN-SUFFIX,msdnxitong.com
   - DOMAIN-SUFFIX,msdp.cn
   - DOMAIN-SUFFIX,msdpmarathon.com
   - DOMAIN-SUFFIX,msdprc.com
-  - DOMAIN-SUFFIX,msdprod-ad.download.prss.microsoft.com
   - DOMAIN-SUFFIX,msdwechat.cn
   - DOMAIN-SUFFIX,msdwechat.com
   - DOMAIN-SUFFIX,msfpay.com
@@ -84871,7 +84859,6 @@ payload:
   - DOMAIN-SUFFIX,mspace.cc
   - DOMAIN-SUFFIX,mspcloud.cn
   - DOMAIN-SUFFIX,mspharm.com
-  - DOMAIN-SUFFIX,msproduct.download.prss.microsoft.com
   - DOMAIN-SUFFIX,mspsdpla.com
   - DOMAIN-SUFFIX,msr.ink
   - DOMAIN-SUFFIX,msrsyapei.com
@@ -85856,7 +85843,6 @@ payload:
   - DOMAIN-SUFFIX,myview007tech.top
   - DOMAIN-SUFFIX,myviewcloud.com
   - DOMAIN-SUFFIX,myvipsalon.com
-  - DOMAIN-SUFFIX,myvs.download.prss.microsoft.com
   - DOMAIN-SUFFIX,myvsoncloud.com
   - DOMAIN-SUFFIX,myvu.cn
   - DOMAIN-SUFFIX,myvwt.cn
@@ -87151,6 +87137,7 @@ payload:
   - DOMAIN-SUFFIX,nexanl.com
   - DOMAIN-SUFFIX,nexaparty.com
   - DOMAIN-SUFFIX,nexhome.cn
+  - DOMAIN-SUFFIX,nexitech.cn
   - DOMAIN-SUFFIX,nexmoe.com
   - DOMAIN-SUFFIX,nexprint.com
   - DOMAIN-SUFFIX,next-bei.com
@@ -89606,8 +89593,6 @@ payload:
   - DOMAIN-SUFFIX,oemnew.com
   - DOMAIN-SUFFIX,oempromo.com
   - DOMAIN-SUFFIX,oemresource.com
-  - DOMAIN-SUFFIX,oemsoc.download.prss.microsoft.com
-  - DOMAIN-SUFFIX,oemsocuat.download.prss.microsoft.com
   - DOMAIN-SUFFIX,oemssl.cn.cdn.cloudflare.net
   - DOMAIN-SUFFIX,oemucdn.com
   - DOMAIN-SUFFIX,oemxitong.com
@@ -89651,9 +89636,8 @@ payload:
   - DOMAIN-SUFFIX,officebai.com
   - DOMAIN-SUFFIX,officebay.net
   - DOMAIN-SUFFIX,officecdn.microsoft.com
+  - DOMAIN-SUFFIX,officecdnmac.microsoft.com
   - DOMAIN-SUFFIX,officectrl.com
-  - DOMAIN-SUFFIX,officemkt.download.prss.microsoft.com
-  - DOMAIN-SUFFIX,officemktuat.download.prss.microsoft.com
   - DOMAIN-SUFFIX,offices163.com
   - DOMAIN-SUFFIX,officese.com
   - DOMAIN-SUFFIX,officesoftcn.com
@@ -90712,7 +90696,6 @@ payload:
   - DOMAIN-SUFFIX,osr-tech.com
   - DOMAIN-SUFFIX,osrcwuvtq.com
   - DOMAIN-SUFFIX,osredm.com
-  - DOMAIN-SUFFIX,osrelease.download.prss.microsoft.com
   - DOMAIN-SUFFIX,oss-cn-beijing-aliyuncs.com
   - DOMAIN-SUFFIX,oss-srv-cn-tra.cn
   - DOMAIN-SUFFIX,oss-srv-intl-tra.cn
@@ -99571,7 +99554,6 @@ payload:
   - DOMAIN-SUFFIX,rskzgdgu.com
   - DOMAIN-SUFFIX,rsl.cc
   - DOMAIN-SUFFIX,rslg-china.com
-  - DOMAIN-SUFFIX,rsm.download.prss.microsoft.com
   - DOMAIN-SUFFIX,rsmods.cc
   - DOMAIN-SUFFIX,rsmods.me
   - DOMAIN-SUFFIX,rsmods.net
@@ -107391,7 +107373,6 @@ payload:
   - DOMAIN-SUFFIX,softsoso.cn
   - DOMAIN-SUFFIX,softsz.com
   - DOMAIN-SUFFIX,softtest.com
-  - DOMAIN-SUFFIX,software.download.prss.microsoft.com
   - DOMAIN-SUFFIX,softwarechn.com
   - DOMAIN-SUFFIX,softwarecn.com
   - DOMAIN-SUFFIX,softweek.net
@@ -108788,7 +108769,6 @@ payload:
   - DOMAIN-SUFFIX,store.storeimages.cdn-apple.com
   - DOMAIN-SUFFIX,store12.com
   - DOMAIN-SUFFIX,storeapi.net
-  - DOMAIN-SUFFIX,storecorefulfillment.download.prss.microsoft.com
   - DOMAIN-SUFFIX,storeedge.microsoft.com
   - DOMAIN-SUFFIX,storeedgefd.dsx.mp.microsoft.com
   - DOMAIN-SUFFIX,storkapp.me
@@ -109564,8 +109544,6 @@ payload:
   - DOMAIN-SUFFIX,surerp.cn
   - DOMAIN-SUFFIX,surerp.com
   - DOMAIN-SUFFIX,surface-microsoftstore.com
-  - DOMAIN-SUFFIX,surface.download.prss.microsoft.com
-  - DOMAIN-SUFFIX,surface.downloads.prss.microsoft.com
   - DOMAIN-SUFFIX,surfacetreatmentgroup.com
   - DOMAIN-SUFFIX,surfcg.com
   - DOMAIN-SUFFIX,surfreader.com
@@ -114297,6 +114275,7 @@ payload:
   - DOMAIN-SUFFIX,time.xtracloud.net
   - DOMAIN-SUFFIX,time163.com
   - DOMAIN-SUFFIX,timeandtimed.cn
+  - DOMAIN-SUFFIX,timebook.cc
   - DOMAIN-SUFFIX,timecha.com
   - DOMAIN-SUFFIX,timecloud.us
   - DOMAIN-SUFFIX,timecoo.com
@@ -115279,6 +115258,7 @@ payload:
   - DOMAIN-SUFFIX,tongoiltools.com
   - DOMAIN-SUFFIX,tongpaidang.com
   - DOMAIN-SUFFIX,tongpiao.com
+  - DOMAIN-SUFFIX,tongpubg.cloud
   - DOMAIN-SUFFIX,tongquee.com
   - DOMAIN-SUFFIX,tongquegame.com
   - DOMAIN-SUFFIX,tongquletao.com
@@ -120006,7 +119986,6 @@ payload:
   - DOMAIN-SUFFIX,vlms.cn
   - DOMAIN-SUFFIX,vlong.tv
   - DOMAIN-SUFFIX,vlongbiz.com
-  - DOMAIN-SUFFIX,vlportal.download.prss.microsoft.com
   - DOMAIN-SUFFIX,vlrzgf.sbs
   - DOMAIN-SUFFIX,vlss.com
   - DOMAIN-SUFFIX,vlssu.com
@@ -120292,7 +120271,6 @@ payload:
   - DOMAIN-SUFFIX,volcwaf001.com
   - DOMAIN-SUFFIX,voldp.com
   - DOMAIN-SUFFIX,voleai.com
-  - DOMAIN-SUFFIX,volic.download.prss.microsoft.com
   - DOMAIN-SUFFIX,volit.com
   - DOMAIN-SUFFIX,volkswagen-anhui.com
   - DOMAIN-SUFFIX,volkswagen-cea.com
@@ -120472,7 +120450,6 @@ payload:
   - DOMAIN-SUFFIX,vsbclub.com
   - DOMAIN-SUFFIX,vsbuys.com
   - DOMAIN-SUFFIX,vscenevideo.com
-  - DOMAIN-SUFFIX,vscode.download.prss.microsoft.com
   - DOMAIN-SUFFIX,vscops.com
   - DOMAIN-SUFFIX,vscube.cn
   - DOMAIN-SUFFIX,vsean.net
@@ -120681,7 +120658,6 @@ payload:
   - DOMAIN-SUFFIX,vyuan8.com
   - DOMAIN-SUFFIX,vyvda.top
   - DOMAIN-SUFFIX,vyymnahi.com
-  - DOMAIN-SUFFIX,vz.download.prss.microsoft.com
   - DOMAIN-SUFFIX,vzan.cc
   - DOMAIN-SUFFIX,vzan.com
   - DOMAIN-SUFFIX,vzhang.net
@@ -123667,7 +123643,6 @@ payload:
   - DOMAIN-SUFFIX,wind.ink
   - DOMAIN-SUFFIX,wind.moe
   - DOMAIN-SUFFIX,windaka.com
-  - DOMAIN-SUFFIX,windbg.download.prss.microsoft.com
   - DOMAIN-SUFFIX,windcoder.com
   - DOMAIN-SUFFIX,windesign.cc
   - DOMAIN-SUFFIX,windeyenergy.com
@@ -133986,6 +133961,7 @@ payload:
   - DOMAIN-SUFFIX,yihekf.com
   - DOMAIN-SUFFIX,yihengyt.com
   - DOMAIN-SUFFIX,yiherubber.com
+  - DOMAIN-SUFFIX,yihetang.com
   - DOMAIN-SUFFIX,yihexingyao.com
   - DOMAIN-SUFFIX,yihong001.com
   - DOMAIN-SUFFIX,yihong1718.com
@@ -155899,7 +155875,7 @@ payload:
   - IP-CIDR6,2a06:de02:591::/48,no-resolve
   - IP-CIDR6,2a06:de02:593::/48,no-resolve
   - IP-CIDR6,2a06:de02:597::/48,no-resolve
-  - IP-CIDR6,2a06:de02:59a::/48,no-resolve
+  - IP-CIDR6,2a06:de02:59a::/47,no-resolve
   - IP-CIDR6,2a06:de02:59c::/48,no-resolve
   - IP-CIDR6,2a06:de02:59e::/47,no-resolve
   - IP-CIDR6,2a06:de02:5a1::/48,no-resolve
@@ -156008,6 +155984,7 @@ payload:
   - IP-CIDR6,2a06:de02:7ac::/48,no-resolve
   - IP-CIDR6,2a06:de02:7ae::/47,no-resolve
   - IP-CIDR6,2a06:de02:7b0::/47,no-resolve
+  - IP-CIDR6,2a06:de02:7b5::/48,no-resolve
   - IP-CIDR6,2a06:de02:7b6::/47,no-resolve
   - IP-CIDR6,2a06:de02:7b8::/45,no-resolve
   - IP-CIDR6,2a06:de07:f800::/38,no-resolve
@@ -157776,8 +157753,9 @@ payload:
   - IP-CIDR6,2a14:7583:8f20::/47,no-resolve
   - IP-CIDR6,2a14:7583:8f23::/48,no-resolve
   - IP-CIDR6,2a14:7583:8f41::/48,no-resolve
-  - IP-CIDR6,2a14:7583:8f42::/48,no-resolve
+  - IP-CIDR6,2a14:7583:8f42::/47,no-resolve
   - IP-CIDR6,2a14:7583:e900::/48,no-resolve
+  - IP-CIDR6,2a14:7583:e936::/48,no-resolve
   - IP-CIDR6,2a14:7583:e99e::/48,no-resolve
   - IP-CIDR6,2a14:7583:efb2::/48,no-resolve
   - IP-CIDR6,2a14:7583:efe7::/48,no-resolve

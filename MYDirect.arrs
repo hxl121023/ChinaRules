@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-27
+# UPDATED: 2026-12-28
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -5902,6 +5902,7 @@ routing = 1
 2, 51106.cn
 2, 51110.com
 2, 51119.com
+2, 51151.casacam.net
 2, 5117.com
 2, 511718.com
 2, 5117sell.com
@@ -16734,10 +16735,6 @@ routing = 1
 2, azure.cc
 2, azureflame.cloud
 2, azureflying.com
-2, azuremigrate.download.prss.microsoft.com
-2, azuremigratetest.download.prss.microsoft.com
-2, azurestackhub.download.prss.microsoft.com
-2, azurestackhubuat.download.prss.microsoft.com
 2, azuretouch.net
 2, azureyun.com
 2, azurpromilia.com
@@ -23383,7 +23380,6 @@ routing = 1
 2, cbdcloud.cn
 2, cbdcn.com
 2, cbdio.com
-2, cbdstest.download.prss.microsoft.com
 2, cbdz13.com
 2, cbe21.com
 2, cbea.com
@@ -30514,8 +30510,6 @@ routing = 1
 2, colineapp.com
 2, colinker.com
 2, colipu.com
-2, collaborate.download.prss.microsoft.com
-2, collaborateppe.download.prss.microsoft.com
 2, collect-med.com
 2, college-ing.com
 2, college.cn
@@ -37619,10 +37613,13 @@ routing = 1
 2, download.jetbrains.com
 2, download.microsoft.com
 2, download.mlcc.google.com
+2, download.parallels.cn
+2, download.prss.microsoft.com
 2, download.tensorflow.google.com
 2, download.visualstudio.microsoft.com
 2, download.windowsupdate.com
 2, downloads.ltd
+2, downloads.prss.microsoft.com
 2, downok.com
 2, downos.com
 2, downpp.com
@@ -37797,8 +37794,6 @@ routing = 1
 2, dreams-travel.com
 2, dreamshell.cc
 2, dreamsmart.com
-2, dreamspark.download.prss.microsoft.com
-2, dreamsparkuat.download.prss.microsoft.com
 2, dreamsxr.com
 2, dreamxr.com
 2, drearry.com
@@ -65472,8 +65467,6 @@ routing = 1
 2, it9g.com
 2, ita-alliance.com
 2, itab.link
-2, itacademy.download.prss.microsoft.com
-2, itacademyuat.download.prss.microsoft.com
 2, itaconicacid.com
 2, itaic.org
 2, itailai.com
@@ -75967,6 +75960,7 @@ routing = 1
 2, lckfb.com
 2, lckiss.com
 2, lckkc.com
+2, lckmzx.com
 2, lclawyer.net
 2, lcloudcdn.com
 2, lcmhbl.com
@@ -76721,7 +76715,6 @@ routing = 1
 2, lewenxsw.com
 2, lewifi.com
 2, lewl88.com
-2, lex.download.prss.microsoft.com
 2, lexar.com
 2, lexed.org
 2, lexfi.cn
@@ -76740,7 +76733,6 @@ routing = 1
 2, lexinrongdan.com
 2, lexmind.cn
 2, lexoncloud.net
-2, lexuat.download.prss.microsoft.com
 2, lexue-cloud.com
 2, lexue.com
 2, lexueke.cn
@@ -77416,6 +77408,7 @@ routing = 1
 2, likingfit.com
 2, likli.chat
 2, likli.net
+2, likun.im
 2, likuso.com
 2, lilacbbs.com
 2, lilaigroup.com
@@ -81509,7 +81502,6 @@ routing = 1
 2, mbmdstalk.cn
 2, mbo-china.com
 2, mbokee.com
-2, mbs.download.prss.microsoft.com
 2, mbsifu.com
 2, mbti16cc.com
 2, mbtibuilding.com
@@ -82474,6 +82466,7 @@ routing = 1
 2, mesu-china.apple.com.akadns.net
 2, mesu.apple.com
 2, meta-card.cn
+2, meta-huanxuan.com
 2, meta-stone.com
 2, meta-verse.co
 2, meta-xuantan.com
@@ -84684,9 +84677,6 @@ routing = 1
 2, mpkns.top
 2, mpmc-china.com
 2, mpmw.com
-2, mpnbenefits.download.prss.microsoft.com
-2, mpnbenefitsrtl.download.prss.microsoft.com
-2, mpnbenefitsrtluat.download.prss.microsoft.com
 2, mpoa.vip
 2, mpopkart.com
 2, mps.live
@@ -84813,13 +84803,11 @@ routing = 1
 2, msditcn.cn
 2, msdkpass.com
 2, msdmanuals.cn
-2, msdn.download.prss.microsoft.com
 2, msdnwogaosuni.com
 2, msdnxitong.com
 2, msdp.cn
 2, msdpmarathon.com
 2, msdprc.com
-2, msdprod-ad.download.prss.microsoft.com
 2, msdwechat.cn
 2, msdwechat.com
 2, msfpay.com
@@ -84872,7 +84860,6 @@ routing = 1
 2, mspace.cc
 2, mspcloud.cn
 2, mspharm.com
-2, msproduct.download.prss.microsoft.com
 2, mspsdpla.com
 2, msr.ink
 2, msrsyapei.com
@@ -85857,7 +85844,6 @@ routing = 1
 2, myview007tech.top
 2, myviewcloud.com
 2, myvipsalon.com
-2, myvs.download.prss.microsoft.com
 2, myvsoncloud.com
 2, myvu.cn
 2, myvwt.cn
@@ -86727,6 +86713,18 @@ routing = 1
 2, nejuanwang.cn
 2, nejuwang.cn
 2, neko.pub
+2, nekoarch.cc
+2, nekoday.com
+2, nekuanwang.cn
+2, nekuwang.cn
+2, nel-cisp.cn
+2, nelanwang.cn
+2, nelcisp.cn
+2, nelcisp.com
+2, nelcisp.net
+2, neldtv.cn
+2, neldtv.org
+2, nelianwang.cn
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98082,7 +98080,7 @@ routing = 1
 1, 2a06:de02:591::/48
 1, 2a06:de02:593::/48
 1, 2a06:de02:597::/48
-1, 2a06:de02:59a::/48
+1, 2a06:de02:59a::/47
 1, 2a06:de02:59c::/48
 1, 2a06:de02:59e::/47
 1, 2a06:de02:5a1::/48
@@ -98191,6 +98189,7 @@ routing = 1
 1, 2a06:de02:7ac::/48
 1, 2a06:de02:7ae::/47
 1, 2a06:de02:7b0::/47
+1, 2a06:de02:7b5::/48
 1, 2a06:de02:7b6::/47
 1, 2a06:de02:7b8::/45
 1, 2a06:de07:f800::/38
@@ -99959,8 +99958,9 @@ routing = 1
 1, 2a14:7583:8f20::/47
 1, 2a14:7583:8f23::/48
 1, 2a14:7583:8f41::/48
-1, 2a14:7583:8f42::/48
+1, 2a14:7583:8f42::/47
 1, 2a14:7583:e900::/48
+1, 2a14:7583:e936::/48
 1, 2a14:7583:e99e::/48
 1, 2a14:7583:efb2::/48
 1, 2a14:7583:efe7::/48
