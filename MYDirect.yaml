@@ -1,12 +1,12 @@
 # NAME: MY🐲Direct
 # AUTHOR: hxl121023
 # REPO: https://github.com/hxl121023/ChinaRules
-# UPDATED: 2026-12-29
-# DOMAIN-SUFFIX: 144511
+# UPDATED: 2026-12-30
+# DOMAIN-SUFFIX: 144516
 # IP-CIDR: 8458
-# IP-CIDR6: 4825
+# IP-CIDR6: 4827
 # DOMAIN-KEYWORD: 1
-# TOTAL: 157795
+# TOTAL: 157802
 payload:
   - DOMAIN-KEYWORD,381209
   - DOMAIN-SUFFIX,0.zone
@@ -1789,6 +1789,7 @@ payload:
   - DOMAIN-SUFFIX,123huaiyun.com
   - DOMAIN-SUFFIX,123juzi.com
   - DOMAIN-SUFFIX,123juzi.net
+  - DOMAIN-SUFFIX,123jx.vip
   - DOMAIN-SUFFIX,123kaihui.com
   - DOMAIN-SUFFIX,123kailian.com
   - DOMAIN-SUFFIX,123kanfang.com
@@ -58144,6 +58145,7 @@ payload:
   - DOMAIN-SUFFIX,hnxljkj.com
   - DOMAIN-SUFFIX,hnxmht.com
   - DOMAIN-SUFFIX,hnxsadv.com
+  - DOMAIN-SUFFIX,hnxsl.top
   - DOMAIN-SUFFIX,hnxtkg.com
   - DOMAIN-SUFFIX,hnxttv.com
   - DOMAIN-SUFFIX,hnxunch.com
@@ -96754,6 +96756,7 @@ payload:
   - DOMAIN-SUFFIX,quanminfu.com
   - DOMAIN-SUFFIX,quanngb.com
   - DOMAIN-SUFFIX,quanoukeji.com
+  - DOMAIN-SUFFIX,quanpt.com
   - DOMAIN-SUFFIX,quanqinet.com
   - DOMAIN-SUFFIX,quanqiuwa.com
   - DOMAIN-SUFFIX,quanquanapp.net
@@ -106059,6 +106062,7 @@ payload:
   - DOMAIN-SUFFIX,sinochemoilmarketing.com
   - DOMAIN-SUFFIX,sinochempharma.com
   - DOMAIN-SUFFIX,sinochip.net
+  - DOMAIN-SUFFIX,sinocld.com
   - DOMAIN-SUFFIX,sinoclick.com
   - DOMAIN-SUFFIX,sinocoalchem.com
   - DOMAIN-SUFFIX,sinocopy.com
@@ -125581,6 +125585,7 @@ payload:
   - DOMAIN-SUFFIX,wwyuthgs.com
   - DOMAIN-SUFFIX,wx-api.net
   - DOMAIN-SUFFIX,wx-data.com
+  - DOMAIN-SUFFIX,wx-gascloud.com
   - DOMAIN-SUFFIX,wx-jsj.com
   - DOMAIN-SUFFIX,wx-xdxc.com
   - DOMAIN-SUFFIX,wx-yn.com
@@ -155885,7 +155890,7 @@ payload:
   - IP-CIDR6,2a06:de02:5a9::/48,no-resolve
   - IP-CIDR6,2a06:de02:5ab::/48,no-resolve
   - IP-CIDR6,2a06:de02:5ac::/48,no-resolve
-  - IP-CIDR6,2a06:de02:5ae::/48,no-resolve
+  - IP-CIDR6,2a06:de02:5ae::/47,no-resolve
   - IP-CIDR6,2a06:de02:5b1::/48,no-resolve
   - IP-CIDR6,2a06:de02:5b2::/47,no-resolve
   - IP-CIDR6,2a06:de02:5b5::/48,no-resolve
@@ -155945,6 +155950,7 @@ payload:
   - IP-CIDR6,2a06:de02:676::/47,no-resolve
   - IP-CIDR6,2a06:de02:679::/48,no-resolve
   - IP-CIDR6,2a06:de02:67a::/47,no-resolve
+  - IP-CIDR6,2a06:de02:67c::/48,no-resolve
   - IP-CIDR6,2a06:de02:67e::/48,no-resolve
   - IP-CIDR6,2a06:de02:701::/48,no-resolve
   - IP-CIDR6,2a06:de02:702::/48,no-resolve
@@ -157538,6 +157544,7 @@ payload:
   - IP-CIDR6,2a10:ccc0:ccc::/48,no-resolve
   - IP-CIDR6,2a10:ccc0:c0c2::/47,no-resolve
   - IP-CIDR6,2a10:fa80:13::/48,no-resolve
+  - IP-CIDR6,2a10:fa80:24::/48,no-resolve
   - IP-CIDR6,2a10:fa81:d00::/40,no-resolve
   - IP-CIDR6,2a10:fa86::/34,no-resolve
   - IP-CIDR6,2a10:fa86:c000::/34,no-resolve
@@ -157749,7 +157756,7 @@ payload:
   - IP-CIDR6,2a14:7581:5b40::/48,no-resolve
   - IP-CIDR6,2a14:7581:5b80::/46,no-resolve
   - IP-CIDR6,2a14:7581:5b84::/48,no-resolve
-  - IP-CIDR6,2a14:7583:8f10::/48,no-resolve
+  - IP-CIDR6,2a14:7583:8f10::/47,no-resolve
   - IP-CIDR6,2a14:7583:8f20::/47,no-resolve
   - IP-CIDR6,2a14:7583:8f23::/48,no-resolve
   - IP-CIDR6,2a14:7583:8f41::/48,no-resolve
