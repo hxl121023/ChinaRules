@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-30
+# UPDATED: 2026-12-31
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -2994,6 +2994,7 @@ routing = 1
 2, 1l1.cc
 2, 1lan.tv
 2, 1law.vip
+2, 1lg35zb.cc
 2, 1liantu.com
 2, 1ljx.com
 2, 1look.tv
@@ -13154,6 +13155,7 @@ routing = 1
 2, ainoc.cn
 2, ainocode.host
 2, ainol.com
+2, ainomam.com
 2, ainotes.com
 2, ainyi.com
 2, aioclinic.com
@@ -13171,6 +13173,7 @@ routing = 1
 2, aip-gz.com
 2, aip.net
 2, aip.org
+2, aipage.cn
 2, aipage.com
 2, aipai.com
 2, aipaike.com
@@ -17091,6 +17094,7 @@ routing = 1
 2, baiduxiaodai.com
 2, baiduxiaoshuo.com
 2, baiduyangguang.org
+2, baiduyijian.com
 2, baiduyun.com
 2, baiduyun.wiki
 2, baiduyuncdn.cn
@@ -23991,6 +23995,7 @@ routing = 1
 2, cddsgk.com
 2, cddtxd.com
 2, cddwlkj.com
+2, cddyjy.com
 2, cddzh.xyz
 2, cdea4d2cb10261.beer
 2, cdeaa.com
@@ -25020,6 +25025,7 @@ routing = 1
 2, cgris.net
 2, cgrpark.com
 2, cgrzzl.com
+2, cgsan.com
 2, cgsec.com
 2, cgsfusion.com
 2, cgsgame.com
@@ -33177,6 +33183,7 @@ routing = 1
 2, cyservice.cn
 2, cysq.com
 2, cystool.com
+2, cysuo.com
 2, cyswkj.com
 2, cyswxa.com
 2, cysy-cn.com
@@ -35551,6 +35558,7 @@ routing = 1
 2, dgk2n.com
 2, dgkfa.com
 2, dgkj888.com
+2, dgkux3v.cc
 2, dglpool.com
 2, dglyjx.com
 2, dglzd.com
@@ -37432,6 +37440,7 @@ routing = 1
 2, doubao-dev.com
 2, doubao.cn
 2, doubao.com
+2, doubao.link
 2, doubaoapps.com
 2, doubaocdn.com
 2, doubaozhidao.com
@@ -42275,6 +42284,7 @@ routing = 1
 2, fanbook.cn
 2, fanbook.mobi
 2, fancl-vip.com
+2, fanconn.com
 2, fancyapi.com
 2, fancydmp.com
 2, fancydsp.com
@@ -61644,6 +61654,7 @@ routing = 1
 2, hz-hospital.com
 2, hz-jsyg.com
 2, hz-kedi.com
+2, hz-lawyer.com
 2, hz-moon.com
 2, hz-oa.com
 2, hz-pharm.com
@@ -73128,6 +73139,7 @@ routing = 1
 2, kingdun.net
 2, kingexplorer.com
 2, kingfeer.com
+2, kingfinecn.com
 2, kingfu-china.com
 2, kingfulai.com
 2, kinggate.net
@@ -73150,6 +73162,7 @@ routing = 1
 2, kingmagic.co
 2, kingmagnet.com
 2, kingmb.com
+2, kingmocn.com
 2, kingmylab.com
 2, kingnet.com
 2, kingnetdc.com
@@ -80079,6 +80092,7 @@ routing = 1
 2, lynlzqy.com
 2, lynne.ink
 2, lynr.com
+2, lynywlkj.com
 2, lyobs.com
 2, lyou123.com
 2, lyouoa.com
@@ -83407,6 +83421,7 @@ routing = 1
 2, minimax-chat.com
 2, minimax.chat
 2, minimax.cloud
+2, minimax.cn
 2, minimax.io
 2, minimax.wiki
 2, minimaxabab.com
@@ -86708,21 +86723,6 @@ routing = 1
 2, neimenggugames.com
 2, neisha.cc
 2, neitui.com
-2, neituixiaowangzi.com
-2, neixin.cn
-2, neixiong8.net
-2, neiztcl.cn
-2, nejuanwang.cn
-2, nejuwang.cn
-2, neko.pub
-2, nekoarch.cc
-2, nekoday.com
-2, nekuanwang.cn
-2, nekuwang.cn
-2, nel-cisp.cn
-2, nelanwang.cn
-2, nelcisp.cn
-2, nelcisp.com
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98130,7 +98130,7 @@ routing = 1
 1, 2a06:de02:647::/48
 1, 2a06:de02:648::/47
 1, 2a06:de02:64d::/48
-1, 2a06:de02:64e::/48
+1, 2a06:de02:64e::/47
 1, 2a06:de02:650::/46
 1, 2a06:de02:655::/48
 1, 2a06:de02:65a::/48
@@ -99962,7 +99962,7 @@ routing = 1
 1, 2a14:7583:e900::/48
 1, 2a14:7583:e936::/48
 1, 2a14:7583:e99e::/48
-1, 2a14:7583:efb2::/48
+1, 2a14:7583:efb2::/47
 1, 2a14:7583:efe7::/48
 1, 2a14:7583:f220::/43
 1, 2a14:7583:f240::/42
