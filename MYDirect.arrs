@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2026-12-31
+# UPDATED: 2027-01-01
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -7633,6 +7633,7 @@ routing = 1
 2, 5dfsd2.com
 2, 5dgbgv941b.com
 2, 5dgz.com
+2, 5dinc.com
 2, 5ding.com
 2, 5dktv.com
 2, 5dmail.net
@@ -12121,6 +12122,7 @@ routing = 1
 2, advanced-microsemi.com
 2, advanced-pneumatics.com
 2, advancedcdn.com
+2, advantagex.co
 2, advertcn.com
 2, adveteran.com
 2, advich.com
@@ -16094,6 +16096,7 @@ routing = 1
 2, attri.mobi
 2, attribuly.com
 2, attributiongame.com
+2, attrifytech.com
 2, atuatp.com
 2, atuoyi.com
 2, atuwezphc.com
@@ -19280,6 +19283,7 @@ routing = 1
 2, bidianer.com
 2, bidingxing.com
 2, bidizhaobiao.com
+2, bidmatrixdsp.com
 2, bidns.cn
 2, bidns.com
 2, bidns.net
@@ -26012,6 +26016,7 @@ routing = 1
 2, chiefpharma.com
 2, chieftin.org
 2, chietom.com
+2, chiffonmai.cloud
 2, chifind.com
 2, chihao.com
 2, chihealbio.com
@@ -30606,6 +30611,7 @@ routing = 1
 2, comocloud.net
 2, compal.com
 2, companydns.com
+2, compass-fit.jp
 2, compass.cn
 2, compassedu.hk
 2, compassns.cn
@@ -40889,6 +40895,7 @@ routing = 1
 2, eoacme3.com
 2, eoaluminium.com
 2, eobuwieplonline.com
+2, eodeliver.com
 2, eoeandroid.com
 2, eoemarket.com
 2, eoemarket.net
@@ -54039,6 +54046,7 @@ routing = 1
 2, hainansukan.net
 2, hainanwangdai.com
 2, hainanyouxi.com
+2, hainanyuanyu.com
 2, hainanyuyue.com
 2, hainanyuyuepic.com
 2, hainanyuyuestatic.com
@@ -55799,6 +55807,7 @@ routing = 1
 2, healthcareyun.com
 2, healthcn.com
 2, healthjd.com
+2, healthlinkiot.com
 2, healthpoint.cn
 2, healthr.com
 2, healthweather.cn
@@ -56514,6 +56523,7 @@ routing = 1
 2, heytapimage.com
 2, heytapmobi.com
 2, heytapugc.com
+2, heytapvideomode.com
 2, heytea-co.com
 2, heytea-partner.com
 2, heytea.com
@@ -60257,6 +60267,7 @@ routing = 1
 2, huayun.com
 2, huayunfl.com
 2, huayuzj.com
+2, huazan.com
 2, huazhangautomation.com
 2, huazhanggroup.com
 2, huazhen-gs.com
@@ -72251,6 +72262,7 @@ routing = 1
 2, kanshuhai.com
 2, kanshushi.com
 2, kansp.com
+2, kantai8.com
 2, kantao.net
 2, kantianqi.net
 2, kantsuu.com
@@ -82917,6 +82929,8 @@ routing = 1
 2, micro-game-client.com
 2, micro-x.net
 2, microad-cn.com
+2, microad.jp
+2, microad.net
 2, microaiav.com
 2, microbeee.com
 2, microbell.com
@@ -83437,6 +83451,7 @@ routing = 1
 2, minippa.cn
 2, miniprogramadmin.com
 2, minirizhi.com
+2, miniscloud.com
 2, minisforum.com
 2, minishops.co
 2, miniso.cn
@@ -84639,6 +84654,7 @@ routing = 1
 2, moyann.com
 2, moyimo.com
 2, moyin.com
+2, moyincloud.com
 2, moyingongfang.com
 2, moyoyo.com
 2, moypk.com
@@ -86308,6 +86324,7 @@ routing = 1
 2, nasinet.com
 2, naslab.club
 2, nasplanet.cn
+2, nassch.com
 2, nastcorp.com
 2, nasuiyile.com
 2, nasyeo.com
@@ -86702,27 +86719,6 @@ routing = 1
 2, neeleatech.com
 2, neep.shop
 2, neeq.cc
-2, neets.cc
-2, neeu.com
-2, neffkb.com
-2, neguanwang.cn
-2, neguwang.cn
-2, nehongwang.cn
-2, nehuwang.cn
-2, nei.tm
-2, neigou.cc
-2, neigou.com
-2, neihancommunity.cn
-2, neihancommunity.com
-2, neihancommunity.net
-2, neihandiantai.com
-2, neihanfly.com
-2, neihang.net
-2, neihanshequ.com
-2, neimaowang.com
-2, neimenggugames.com
-2, neisha.cc
-2, neitui.com
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98073,6 +98069,7 @@ routing = 1
 1, 2a06:de02:583::/48
 1, 2a06:de02:584::/47
 1, 2a06:de02:586::/48
+1, 2a06:de02:589::/48
 1, 2a06:de02:58c::/47
 1, 2a06:de02:58f::/48
 1, 2a06:de02:591::/48
@@ -98154,6 +98151,7 @@ routing = 1
 1, 2a06:de02:702::/48
 1, 2a06:de02:705::/48
 1, 2a06:de02:707::/48
+1, 2a06:de02:708::/48
 1, 2a06:de02:70a::/47
 1, 2a06:de02:70d::/48
 1, 2a06:de02:710::/48
@@ -98177,6 +98175,7 @@ routing = 1
 1, 2a06:de02:788::/46
 1, 2a06:de02:78c::/47
 1, 2a06:de02:78e::/48
+1, 2a06:de02:793::/48
 1, 2a06:de02:794::/47
 1, 2a06:de02:798::/46
 1, 2a06:de02:79c::/48
@@ -99954,6 +99953,7 @@ routing = 1
 1, 2a14:7581:5b40::/48
 1, 2a14:7581:5b80::/46
 1, 2a14:7581:5b84::/48
+1, 2a14:7581:a601::/48
 1, 2a14:7583:8f10::/47
 1, 2a14:7583:8f20::/47
 1, 2a14:7583:8f23::/48
