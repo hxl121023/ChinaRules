@@ -2,7 +2,7 @@
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国域名与 IP 合集（上）：关键词 + 域名后缀前段 + 全部 IPv4/IPv6 段，直连
 # RULES: 99999
-# UPDATED: 2027-01-01
+# UPDATED: 2027-01-02
 # NOTE: Anywhere 官方上限单集 100,000 条，全集拆 MY🐲Direct + MY🐲Direct 2 两订阅。
 
 name = MY🐲Direct
@@ -5098,6 +5098,7 @@ routing = 1
 2, 3hmedicalgroup.com
 2, 3hmlg.com
 2, 3ili6.cn
+2, 3imx.cn
 2, 3incloud.com
 2, 3inm7.cn
 2, 3ino2.com
@@ -19344,6 +19345,7 @@ routing = 1
 2, bigdatasafe.org
 2, bigdatastudy.net
 2, bigdatawuhan.com
+2, bigdataxy.com
 2, bigddg.com
 2, bigdm.cn
 2, bige.show
@@ -23322,6 +23324,7 @@ routing = 1
 2, catalystplus.cn
 2, catarc-adc.com
 2, catarc.info
+2, catarc.tech
 2, catarcads.com
 2, catcat321.com
 2, catchingdoll.com
@@ -41981,6 +41984,7 @@ routing = 1
 2, ezhun.com
 2, ezhupei.com
 2, ezicwgrig.com
+2, ezijing.com
 2, eziot.com
 2, ezjf.cn
 2, ezjhw.com
@@ -63336,6 +63340,7 @@ routing = 1
 2, iflyops.top
 2, iflyops.work
 2, iflyos.cn
+2, iflypix.com
 2, iflyread.com
 2, iflyrec.cn
 2, iflyrec.com
@@ -72477,6 +72482,7 @@ routing = 1
 2, kchuang.com
 2, kchuhai.com
 2, kci-gz.com
+2, kcimg.cn
 2, kciptv.com
 2, kcjpharma.com
 2, kcloudidc.com
@@ -72521,6 +72527,7 @@ routing = 1
 2, kdeascloud.com
 2, kdehs.top
 2, kdf.ink
+2, kdfpy.com
 2, kdgalaxy.com
 2, kdgcsoft.com
 2, kdhaf.com
@@ -73140,6 +73147,7 @@ routing = 1
 2, kingdeeabc.com
 2, kingdeecn.cc
 2, kingdeecn.cn
+2, kingdeect.com
 2, kingdeepay.com
 2, kingdeestar.com
 2, kingdeeyun.com
@@ -83337,6 +83345,7 @@ routing = 1
 2, mingjuyoupin.com
 2, minglian.com
 2, minglixt.com
+2, mingluji.com
 2, minglunlaw.com
 2, minglv.cc
 2, minglv.com
@@ -86710,15 +86719,6 @@ routing = 1
 2, necuwang.cn
 2, nedfon.co
 2, nedigitals.com
-2, neea.cn
-2, neeca.net
-2, needou.cn
-2, neefood.com
-2, neegle.net
-2, neeinn.com
-2, neeleatech.com
-2, neep.shop
-2, neeq.cc
 0, 0.0.0.0/32
 0, 1.0.1.0/24
 0, 1.0.2.0/23
@@ -98134,7 +98134,7 @@ routing = 1
 1, 2a06:de02:65c::/47
 1, 2a06:de02:660::/47
 1, 2a06:de02:662::/48
-1, 2a06:de02:664::/48
+1, 2a06:de02:664::/47
 1, 2a06:de02:666::/48
 1, 2a06:de02:669::/48
 1, 2a06:de02:66b::/48
@@ -98167,7 +98167,7 @@ routing = 1
 1, 2a06:de02:72a::/48
 1, 2a06:de02:72c::/48
 1, 2a06:de02:72e::/47
-1, 2a06:de02:732::/48
+1, 2a06:de02:732::/47
 1, 2a06:de02:73c::/46
 1, 2a06:de02:782::/47
 1, 2a06:de02:785::/48
